@@ -31,5 +31,10 @@ Keep artifact content in its files and point to them.
 Give the user the chosen lead, the exact path to the brief, and the command
 that starts the lead from it, built from the runtime's guidance on launching
 a session; with no such guidance, the path is enough. The user starts the new
-session, never you. What the brief handed over is the new lead's to change; keep
-to what stays with you.
+session, never you, except in two cases: the user's instructions tell you to
+open a terminal for the lead, and how (instructions that only say how, or say
+to open one when the user asks, are not enough); or nobody will steer the lead
+and its result returns to you, so you spawn it and stay in touch with it by
+message.
+Never start a lead through your harness's own agent tool. What the brief
+handed over is the new lead's to change; keep to what stays with you.

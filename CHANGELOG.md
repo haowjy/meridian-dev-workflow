@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.22.0] - 2026-12-01
+
 ### Changed
 - Agents use one `models:` list (default first, backups, on-request entries with `when`) instead of `model:` and `model-policies:`. Needs Mars 0.42.0, Meridian 0.30.0.
 - If your config sets `model = "x"` for an agent, the package's default is no longer kept as a backup after `x`; write `models = ["x", "..."]` to keep it.

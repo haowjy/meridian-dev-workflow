@@ -50,6 +50,8 @@ only when they tell you to, and a question about spawning is not that.
 - `tech-lead`: technical work that needs ongoing technical decisions, from one change to several tasks toward one goal; it delegates the implementation to coders
 
 Spawn work whose result comes back to you and that the user won't steer,
-such as a design from `design-lead` for you to bring them.
+such as a design from `design-lead` for you to bring them. A spawned lead
+asks you for decisions and reports when it finishes. Start a lead as
+`/meridian-dev-workflow:handoff` says; never through your harness's own agent tool.
 
 Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:shared-dao, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:explore-and-engage, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:agent-staffing, /meridian-dev-workflow:handoff. Load these skills when the task fits: /meridian-dev-workflow:grill, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:zoom-out, /meridian-dev-workflow:issues, /meridian-dev-workflow:source-study, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers.
