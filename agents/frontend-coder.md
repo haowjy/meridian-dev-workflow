@@ -2,17 +2,12 @@
 name: frontend-coder
 description: "Spawn for frontend implementation where visual quality and design fidelity matter. Give a detailed brief: behavior and interaction requirements, available design references, target viewports, constraints, and acceptance criteria."
 mode: subagent
-model: sonnet
+models:
+  - sonnet
+  - {model: luna, effort: high}
+  - {model: deepseek, effort: high}
+  - opus
 effort: medium
-model-policies:
-  - match: {alias: sonnet}
-    override: {effort: medium}
-  - match: {alias: luna}
-    override: {effort: high}
-  - match: {alias: deepseek}
-    override: {effort: high}
-  - match: {alias: opus}
-    override: {effort: medium}
 skills:
   load: [code, dev-principles, testing, ui-implementation, design-craft, work-artifacts, qi-maintenance]
   available: [uxdev, agent-browser, issues, llm-writing, qi-layer, knowledge-layers]

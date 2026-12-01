@@ -2,17 +2,12 @@
 name: web-researcher
 description: "Spawn when a decision hinges on external facts: library docs, upstream issues, changelogs, usage patterns."
 mode: subagent
-model: luna
+models:
+  - luna
+  - deepseek
+  - hydrogen
+  - haiku
 effort: high
-model-policies:
-  - match: {alias: luna}
-    override: {effort: high}
-  - match: {alias: deepseek}
-    override: {effort: high}
-  - match: {alias: hydrogen}
-    override: {effort: high}
-  - match: {alias: haiku}
-    override: {effort: high}
 skills:
   load: [research-web]
 tools:

@@ -2,15 +2,11 @@
 name: coder
 description: "Spawn for implementation work: features, refactors, fixes. Give a detailed brief: target behavior, relevant source and design context, constraints, acceptance criteria, and verification expectations. Split work between coders by independent objective, not file count. It keeps a new test only when the user asked for one; pass that request on in the brief. Returns what changed, the failure modes it exercised, and verification by type."
 mode: subagent
-model: sonnet
+models:
+  - sonnet
+  - sol
+  - opus
 effort: medium
-model-policies:
-  - match: {alias: sonnet}
-    override: {effort: medium}
-  - match: {alias: sol}
-    override: {effort: medium}
-  - match: {alias: opus}
-    override: {effort: medium}
 skills:
   load: [code, dev-principles, testing, work-artifacts, qi-maintenance]
   available: [issues, llm-writing, qi-layer, knowledge-layers]

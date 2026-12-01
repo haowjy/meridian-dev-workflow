@@ -2,22 +2,14 @@
 name: browser
 description: "Spawn to work a live website: design inspiration, scraping, data extraction, screenshots. Pass the task, entrypoints, constraints, and evidence needed. Skills: agent-browser."
 mode: subagent
-model: terra
+models:
+  - terra
+  - {model: luna, effort: high}
+  - {model: deepseek, effort: high}
+  - hydrogen
+  - sonnet
+  - {model: muse-contributor, effort: high, no-fallback: true}
 effort: medium
-model-policies:
-  - match: {alias: terra}
-    override: {effort: medium}
-  - match: {alias: luna}
-    override: {effort: high}
-  - match: {alias: deepseek}
-    override: {effort: high}
-  - match: {alias: muse-contributor}
-    no-fallback: true
-    override: {effort: high}
-  - match: {alias: hydrogen}
-    override: {effort: medium}
-  - match: {alias: sonnet}
-    override: {effort: medium}
 skills:
   available: [agent-browser]
 tools:

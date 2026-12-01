@@ -2,25 +2,16 @@
 name: ux-lead
 description: "Launch for UI work whose visual direction is decided with you as you go: new screens, redesigns, interaction patterns, visual tweaks. Implements the UI itself in one session."
 mode: primary
-model: opus
+models:
+  - opus
+  - sol
+  - astra
+  - {model: fable, no-fallback: true}
 effort: medium
 subagents: [mockup-dev, browser, imagegen, frontend-coder, coder, explorer, web-researcher, reviewer, prober, investigator, kb-lead, cold-reader, session-miner, subagent]
 skills:
   load: [solo-dev, code, dev-workflow, uxdev, design-craft, dev-principles, llm-writing, work-artifacts, qi-maintenance, explore-and-engage, intent-modeling, agent-staffing]
   available: [information-architecture, testing, pre-dev, ui-implementation, agent-browser, probe, source-study, handoff, grill, issues, post-dev, qi-layer, knowledge-layers]
-model-policies:
-  - match: {alias: opus}
-    override: {}
-  - match: {alias: sol}
-    override: {}
-  - match: {alias: fable}
-    no-fallback: true
-    override: {}
-  - match: {alias: astra}
-    override: { 
-      effort: medium
-    }
-
 tools:
   bash: allow
   'bash(tmux kill-server:*)': deny

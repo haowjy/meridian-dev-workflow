@@ -2,19 +2,13 @@
 name: source-researcher
 description: "Spawn to see how real open-source projects handle a similar problem. Pass the problem and any candidate projects."
 mode: subagent
-model: luna
+models:
+  - luna
+  - deepseek
+  - {model: sol, effort: medium}
+  - {model: hydrogen, effort: medium}
+  - {model: sonnet, effort: medium}
 effort: high
-model-policies:
-  - match: {alias: luna}
-    override: {effort: high}
-  - match: {alias: deepseek}
-    override: {effort: high}
-  - match: {alias: sol}
-    override: {effort: medium}
-  - match: {alias: hydrogen}
-    override: {effort: medium}
-  - match: {alias: sonnet}
-    override: {effort: medium}
 subagents: [explorer, web-researcher, subagent]
 skills:
   load: [source-study, dev-principles, work-artifacts]

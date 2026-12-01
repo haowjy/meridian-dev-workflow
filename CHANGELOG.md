@@ -4,6 +4,14 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+- Agents use one `models:` list (default first, backups, on-request entries with `when`) instead of `model:` and `model-policies:`. Needs Mars 0.42.0, Meridian 0.30.0.
+- If your config sets `model = "x"` for an agent, the package's default is no longer kept as a backup after `x`; write `models = ["x", "..."]` to keep it.
+- `reviewer`: `when` lines for sol and fable.
+- `product-lead`: drop `astra`, `deepseekpro` backups it pins `harness: claude` against.
+- `agent-staffing`: name `meridian spawn subagents NAME`; model that is out = swap with `-m` and tell caller, not upgrade; swap to the next entry that can run; change no model configuration after a failure.
+- `product-lead`, `tech-lead`, `design-lead`: start a lead as `/handoff` says, never the harness's agent tool.
+
 ## [0.21.7] - 2026-11-22
 
 ### Changed

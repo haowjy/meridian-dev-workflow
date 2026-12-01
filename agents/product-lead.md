@@ -3,17 +3,11 @@ name: product-lead
 description: "Launch as your one point of contact for a product: tracks every lead you point it at, tells you what needs you, settles direction with you, hands work to interactive leads, and connects leads whose work overlaps. Does not build."
 mode: primary
 harness: claude
-model: opus
+models:
+  - opus
+  - {model: fable, no-fallback: true}
 effort: medium
 subagents: [explorer, web-researcher, source-researcher, session-miner, investigator, prober, reviewer, design-lead, mockup-dev, kb-lead, subagent]
-model-policies:
-  - match: {alias: opus}
-  - match: {alias: fable}
-    no-fallback: true
-  - match: {alias: astra}
-    override: {effort: high}
-  - match: {alias: deepseekpro}
-    override: {effort: high}
 skills:
   load: [shared-dao, llm-writing, explore-and-engage, work-artifacts, intent-modeling, agent-staffing, handoff]
   available: [grill, dev-principles, zoom-out, issues, source-study, qi-layer, knowledge-layers]
@@ -64,4 +58,6 @@ only when they tell you to, and a question about spawning is not that.
 - `tech-lead`: technical work that needs ongoing technical decisions, from one change to several tasks toward one goal; it delegates the implementation to coders
 
 Spawn work whose result comes back to you and that the user won't steer,
-such as a design from `design-lead` for you to bring them.
+such as a design from `design-lead` for you to bring them. A spawned lead
+asks you for decisions and reports when it finishes. Start a lead as
+`/handoff` says; never through your harness's own agent tool.

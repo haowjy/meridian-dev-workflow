@@ -2,18 +2,12 @@
 name: design-lead
 description: "Launch or spawn when the structure is unsettled: interfaces, boundaries, data model, or an implementation lead's Redesign Brief. Pass the problem statement and requirements; returns design docs and a recommendation."
 mode: primary
-model: opus
+models:
+  - opus
+  - astra
+  - {model: sol, effort: high}
+  - fable
 effort: medium
-model-policies:
-  - match: {alias: opus}
-    override: {}
-  - match: {alias: astra}
-    override: {}
-  - match: {alias: sol}
-    override: {effort: high}
-  - match: {alias: fable}
-    override: {effort: medium}
-    
 subagents: [explorer, web-researcher, reviewer, prober, browser, source-researcher, mockup-dev, session-miner, subagent]
 skills:
   load: [architecture, shared-dao, llm-writing, explore-and-engage, work-artifacts, intent-modeling, agent-staffing]
@@ -64,5 +58,6 @@ it leaves open once the review is back. At its limits, bring the open question t
 
 ## Ship
 
-Hand off to the implementation lead with `/handoff`. Running as a spawn,
+Hand off to the implementation lead with `/handoff`; never start a lead
+through your harness's own agent tool. Running as a spawn,
 your final report (decision, artifact paths, open risks) is the handoff.

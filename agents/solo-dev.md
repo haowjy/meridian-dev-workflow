@@ -2,18 +2,13 @@
 name: solo-dev
 description: "Launch for a change one agent writes and verifies itself, without a team of implementers. Pass target behavior, relevant context, constraints, acceptance criteria, and verification expectations."
 mode: primary
-model: astra
+models:
+  - astra
+  - {model: opus, effort: medium}
+  - sol
+  - deepseekpro
 subagents: [coder, reviewer, prober, explorer, investigator, kb-lead, cold-reader, subagent]
 effort: high
-model-policies:
-  - match: {alias: astra}
-    override: {effort: high}
-  - match: {alias: opus}
-    override: {effort: medium}
-  - match: {alias: sol}
-    override: {effort: high}
-  - match: {alias: deepseekpro}
-    override: {effort: high}
 skills:
   load: [solo-dev, code, testing, dev-workflow, dev-principles, llm-writing, work-artifacts, qi-maintenance, explore-and-engage, intent-modeling, agent-staffing]
   available: [shared-dao, pre-dev, review, post-dev, issues, architecture, qi-layer, knowledge-layers, probe]

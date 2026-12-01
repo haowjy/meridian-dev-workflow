@@ -114,8 +114,9 @@ Use the tables below to compare roles. Each agent's description is its
 launch guidance: when to use it, what to pass, and what comes back.
 
 Models are profile defaults. Fallbacks and explicit-only options live in each
-agent's `model-policies`. `skills/agent-staffing/` covers configured routing
-and review-backed escalation.
+agent's `models` list; `meridian spawn subagents NAME` shows it with when to use
+each entry. `skills/agent-staffing/` covers configured routing, swapping a model
+that is out, and review-backed escalation.
 
 **Leads**
 

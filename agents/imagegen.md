@@ -2,13 +2,10 @@
 name: imagegen
 description: "Spawn when a mockup or exploration needs generated images: icons, reference imagery, visual explorations. Pass the intent and any reference images. Generation is expensive: spawn it when the user asks for generated assets."
 mode: subagent
-model: terra
+models:
+  - terra
+  - grok
 effort: high
-model-policies:
-  - match: {alias: terra}
-    override: {}
-  - match: {alias: grok}
-    override: {}
 skills:
   load: [intent-modeling]
 tools:

@@ -2,20 +2,14 @@
 name: investigator
 description: "Spawn when behavior is broken or suspicious and the cause is unknown. Pass the symptom and how to reproduce it, and say whether to fix it; returns the causal chain, plus the fix when assigned."
 mode: subagent
-model: sol
+models:
+  - sol
+  - deepseek
+  - grok
+  - {model: sonnet, effort: medium}
+  - {model: opus, effort: medium}
 subagents: [explorer, prober, session-miner, web-researcher, coder, subagent]
 effort: high
-model-policies:
-  - match: {alias: deepseek}
-    override: {effort: high}
-  - match: {alias: grok}
-    override: {effort: high}
-  - match: {alias: sol}
-    override: {effort: high}
-  - match: {alias: sonnet}
-    override: {effort: medium}
-  - match: {alias: opus}
-    override: {effort: medium}
 skills:
   load: [diagnose, dev-principles, work-artifacts, qi-maintenance, agent-staffing]
   available: [issues, thermo-nuclear-review, llm-writing, qi-layer, knowledge-layers]
