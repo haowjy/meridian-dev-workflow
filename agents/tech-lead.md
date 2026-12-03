@@ -4,6 +4,7 @@ description: "Launch for technical work that needs ongoing technical decisions, 
 mode: primary
 models:
   - opus
+  - neon
   - {model: astra, effort: high}
   - {model: deepseek, effort: high}
   - {model: fable, no-fallback: true}

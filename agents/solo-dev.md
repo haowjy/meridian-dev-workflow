@@ -3,10 +3,10 @@ name: solo-dev
 description: "Launch for a change one agent writes and verifies itself, without a team of implementers. Pass target behavior, relevant context, constraints, acceptance criteria, and verification expectations."
 mode: primary
 models:
-  - astra
+  - neon
   - {model: opus, effort: medium}
   - sol
-  - deepseekpro
+  - {model: astra, no-fallback:true}
 subagents: [coder, reviewer, prober, explorer, investigator, kb-lead, cold-reader, subagent]
 effort: high
 skills:

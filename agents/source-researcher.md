@@ -3,8 +3,9 @@ name: source-researcher
 description: "Spawn to see how real open-source projects handle a similar problem. Pass the problem and any candidate projects."
 mode: subagent
 models:
-  - luna
+  - terra
   - deepseek
+  - {model: luna, effort: xhigh}
   - {model: sol, effort: medium}
   - {model: hydrogen, effort: medium}
   - {model: sonnet, effort: medium}

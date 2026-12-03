@@ -4,8 +4,8 @@ description: "Launch for UI work whose visual direction is decided with you as y
 mode: primary
 models:
   - opus
+  - neon
   - sol
-  - astra
   - {model: fable, no-fallback: true}
 effort: medium
 subagents: [mockup-dev, browser, imagegen, frontend-coder, coder, explorer, web-researcher, reviewer, prober, investigator, kb-lead, cold-reader, session-miner, subagent]
