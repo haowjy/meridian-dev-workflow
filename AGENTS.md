@@ -22,6 +22,24 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
 
 ## Watching
 
+- **Reviewers and coders judge by the project's own rules (`/review`,
+  `/dev-principles`, `/thermo-nuclear-review`).** On the next Flow review
+  (or any repo whose `AGENTS.md` accepts rare edge cases or timing races):
+  the reviewer still looks for races and security bugs where the code
+  touches them, grades severity by the project's rules and stakes (leaving
+  accepted timing windows as notes instead of blockers), challenges
+  half-built guards for unneeded guarantees as deletion candidates, and
+  still blocks on structural debt (duplicate ledgers, repeated selection
+  logic). Watch for reviewers softening real bugs or skipping `security.md`
+  / `concurrency.md` on product code.
+- **Codebase postures and craft resources (`/dev-principles/resources/`,
+  `/code`).** On the next coder runs in repos whose `AGENTS.md` states no
+  posture: the posture opened matches the repo (`greenfield`, `production`,
+  or `legacy-org`), and craft resources (`state-machines`, `type-discipline`,
+  `low-friction-design`, etc.) open when their trigger fires rather than on
+  every run. Watch for `legacy-org.md` making coders timid in single-owner
+  repos and for `low-friction-design.md` dropping confirmations on
+  irreversible actions.
 - **Structure before style (`/information-architecture`, `/uxdev`
   `resources/direction.md`).** On the next UI run where the structure is
   open: the agent loads `/information-architecture` without being told,

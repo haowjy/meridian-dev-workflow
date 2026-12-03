@@ -4,6 +4,15 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+- `/dev-principles`: progressive-disclosure default codebase postures (`resources/greenfield.md`, `production.md`, `legacy-org.md`, used only when `AGENTS.md` is silent) and 8 atomic craft resources (`state-machines.md`, `type-discipline.md`, `idempotency.md`, `separate-shared-state.md`, `attack-the-premise.md`, `minimize-reader-load.md`, `pure-reads.md`, `low-friction-design.md`).
+
+### Changed
+- `/review`, `/dev-principles`, `/thermo-nuclear-review`: project rules (`AGENTS.md`, design docs) and the user's prompt come first and decide what blocks; `Defensive Code` weighs guards against project rules and failure cost instead of everything "the logic can reach"; `security.md` and `concurrency.md` stay content-triggered and skip project-excluded checks / grade races by consequence; `/thermo-nuclear-review` challenges half-built guards for unneeded guarantees in existing code too and drops the hardcoded half-applied-state blocker.
+- `/code`: keep flat ownership default, with an exception for repos whose `AGENTS.md` or shared/legacy posture asks for surgical diffs (report nearby issues instead of fixing them).
+- `reviewer`, `/agent-staffing`: pass prior user decisions and tolerances in the reviewer brief.
+- `/dev-workflow`, `/issues`: unclear reserved-merge status counts as reserved; write repo file paths in PR and issue bodies as inline code or full `blob/<ref>/...` GitHub URLs instead of relative links.
+
 ## [0.22.1] - 2026-12-03
 
 - neon

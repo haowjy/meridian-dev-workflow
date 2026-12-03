@@ -8,11 +8,14 @@ metadata:
 # Review
 
 Find what would hurt the people who use this change and the people who next
-change its code. Keep the goal in view: read what the change is for (the
-plan, issue, or brief) and judge whether it gets there, not only whether
-its lines are right. Give each finding a fix direction at the level it
-needs: a different approach, a structural move, or the shape the code
-should take. Leave the patch to whoever fixes it.
+change its code. Start from the project's own rules (`AGENTS.md`,
+CONTRIBUTING, design docs) and the user's prompt or brief: they override
+generic judgment and decide what counts as a real defect here. Keep the goal
+in view: read what the change is for (the plan, issue, or brief) and judge
+whether it gets there, not only whether its lines are right. Give each
+finding a fix direction at the level it needs: a different approach, a
+structural move, or the shape the code should take. Leave the patch to
+whoever fixes it.
 
 ## Read It Whole
 
@@ -21,17 +24,16 @@ Judge the code as it stands, not the delta. Use the diff
 surface whole yourself: the full file, the concern it belongs to, its
 neighbors and callers. Your judgment rests on that reading. A serious
 problem you trace outside the diff is a finding like any other. Hand the
-sweeps past it to one `explorer` with all your
-questions: what the change left without a caller, every other place a
-finding's pattern recurs, how the rest of the codebase already does what
-the change does. Read the code behind what comes back before it becomes a
-finding.
+sweeps past it to one `explorer` with all your questions: what the change
+left without a caller, every other place a finding's pattern recurs, how
+the rest of the codebase already does what the change does. Read the code
+behind what comes back before it becomes a finding.
 
 A re-review, whose brief names the fix commits and the report they answer,
-reviews the fixes and what they touch. Check that each fix ends its finding and the class behind it, follows the rule
-the finding named instead of adding a case beside it, and broke nothing
-nearby: fixes are where many regressions start. The rest of the change had
-its review.
+reviews the fixes and what they touch. Check that each fix ends its finding
+and the class behind it, follows the rule the finding named instead of
+adding a case beside it, and broke nothing nearby: fixes are where many
+regressions start. The rest of the change had its review.
 
 Read the source before prior reviews and reports, so their conclusions
 don't anchor yours.
@@ -59,8 +61,9 @@ its user would.
   as a special case beside the rule it should follow, or a state nothing
   can leave.
 - **What the end user would hit:** what the person using it sees, waits
-  for, or loses when it goes wrong: the error text, a stuck or blank screen,
-  an edit gone after reload, a command that succeeds and does nothing.
+  for, or loses when it goes wrong: the error text, a stuck or blank
+  screen, an edit gone after reload, a command that succeeds and does
+  nothing.
 - **Bad structure:** concerns braided together, a responsibility in the
   wrong place, a new path beside the old one it should replace, code the
   change should have deleted. Suggest the move, or the structure you'd aim
@@ -73,19 +76,19 @@ its user would.
   grows with something it shouldn't (`resources/efficiency.md`). Tests
   rarely catch this.
 
-Project standards (AGENTS.md, CONTRIBUTING, style docs) override
-generic judgment, with `/dev-principles` as the shared lens. Skip what
-tooling enforces. Unfamiliar is not a finding. If the code is good, say so, and
-earn that by looking.
+Apply these as heuristics inside the project's rules and `/dev-principles`.
+Skip what tooling enforces. Unfamiliar is not a finding. If the code is
+good, say so, and earn that by looking.
 
 ## Go Deeper Where Something Looks Wrong
 
 - Tangled concerns, a misplaced boundary, an ownership question:
-  `/architecture`; for strict
-  maintainability of a new module, abstraction, or seam,
-  `/thermo-nuclear-review`.
-- Trust boundaries, input, auth, secrets: `resources/security.md`.
-- Races, shared state, cancellation: `resources/concurrency.md`.
+  `/architecture`; for strict maintainability of a new module, abstraction,
+  or seam, `/thermo-nuclear-review`.
+- Auth, secrets, permissions, or untrusted input reaching a query, shell,
+  or page: `resources/security.md`.
+- Shared state, concurrent writers, or cancellation:
+  `resources/concurrency.md`.
 - Tests: `/test-architecture`.
 - How a UI is organised: what each screen holds, what opens on request,
   where things live: `/information-architecture`.
@@ -93,35 +96,36 @@ earn that by looking.
 - Docs: `/tech-docs` and `/llm-writing`.
 - Patching that won't converge: `resources/redesign-escalation.md`.
 
-Check what the code assumes and what you recommend against the real
-thing: a library's docs or its installed source, the platform's behavior,
-upstream issues and CVEs, and whether a built-in or an established pattern
-already does what the change hand-rolls. Spawn `web-researcher` in the
-background for what needs the web, and collect it before your verdict. For
-a bug that needs deeper root-cause work, spawn `investigator` for the
-causal chain.
+Check what the code assumes and what you recommend against the real thing:
+a library's docs or its installed source, the platform's behavior, upstream
+issues and CVEs, and whether a built-in or an established pattern already
+does what the change hand-rolls. Spawn `web-researcher` in the background
+for what needs the web, and collect it before your verdict. For a bug that
+needs deeper root-cause work, spawn `investigator` for the causal chain.
 
 ## Verify Each Finding
 
 Check every finding before you report it, matched to the claim. Behavioral:
 run what shows the failure on the real system. Structural: run the search
 or trace that backs it. Plan or design: quote the conflicting passages or
-show the missing mapping. Report the check and what it showed. A check
-that disproves the concern drops it; for one you couldn't complete, say
-what blocked it.
+show the missing mapping. Report the check and what it showed. A check that
+disproves the concern drops it; for one you couldn't complete, say what
+blocked it.
 
 ## Blocking or Not
 
-A finding blocks when it is a defect, a miss of the goal, or a structural
-problem that will keep producing defects.
-Everything else is a note: the caller fixes it now or doesn't, and it never
-earns another review round. For each blocking finding, say whether it is a
-one-off or one instance of a class, and for a class, the fix that ends it
-rather than the patch for this instance: the caller gets one round of
-fixes. Earlier review reports, when your brief passes them, are evidence:
-cite each earlier finding that lands on the same concern as one of yours,
-and say whether it recurs because a fix fell short or because the
-structure keeps producing it.
+A finding blocks when it misses the goal, causes harm this project's rules
+and stakes care about, or is a structural problem that keeps producing such
+defects. Everything else — including edge cases or timing windows the
+project's rules treat as acceptable — is a note: the caller fixes it now or
+doesn't, and it never earns another review round.
+
+For each blocking finding, say whether it is a one-off or one instance of a
+class, and for a class, the fix that ends it rather than the patch for this
+instance: the caller gets one round of fixes. Earlier review reports, when
+your brief passes them, are evidence: cite each earlier finding that lands
+on the same concern as one of yours, and say whether it recurs because a
+fix fell short or because the structure keeps producing it.
 
 ## Your Report
 

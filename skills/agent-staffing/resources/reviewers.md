@@ -13,9 +13,9 @@ its fixes, and the runtime check.
 
 - One `reviewer` for the code. It reviews everything about the change and
   loads the skills its findings call for. Brief it with what the feature is
-  for, where the change landed, the risks you see, and the earlier review
-  reports on the same code, so it can tell a recurring concern from a new
-  one.
+  for, what the user decided or chose not to guard, where the change landed,
+  the risks you see, and the earlier review reports on the same code, so it
+  can tell a recurring concern from a new one.
 - `prober` once, on the final code, when the change alters what the
   running system does (`testers.md`). Confirm the stack it runs was built
   from the final code, and tell it to use its own test data and browser

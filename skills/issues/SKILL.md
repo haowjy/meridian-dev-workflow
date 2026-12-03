@@ -31,4 +31,5 @@ can't apply.
 
 Attach screenshots and videos with `gh issue create --attach`, as a PR does
 (`/dev-workflow` `resources/ship.md`); never commit them. Leave out spawn
-and chat IDs and local paths, which mean nothing outside your session.
+and chat IDs, local paths, and relative repo links (they 404 on GitHub;
+write repo paths as inline code or full `blob/<ref>/...` URLs).

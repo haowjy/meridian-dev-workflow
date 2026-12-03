@@ -1,5 +1,7 @@
 # Concurrency Review
 
+Judge severity by the real consequence under the project's rules: a race whose outcome is mild or accepted by the project is a note, not a blocker.
+
 Think about what happens when two things run at the same time. Then think about what happens when one of them is cancelled halfway through.
 
 ## Shared Mutable State
@@ -8,7 +10,7 @@ The root of most concurrency bugs. For every piece of shared state, ask:
 
 - **Who can read and write it?** If multiple threads/tasks/processes can write, how is access synchronized?
 - **What's the granularity?** A lock around a single field doesn't help if several fields must update together.
-- **Read-modify-write**: The classic race. Check-then-act patterns (if not exists, create) are almost always racy without synchronization.
+- **Read-modify-write**: Check-then-act patterns (if not exists, create) can race without synchronization; check whether an interleaving actually breaks an invariant this project cares about.
 
 ## Common Patterns to Look For
 
@@ -26,4 +28,4 @@ The root of most concurrency bugs. For every piece of shared state, ask:
 
 ## What Good Looks Like
 
-A concurrency finding should describe the interleaving that causes the bug, not just say "this might race." Walk through the steps: "Thread A reads the counter, thread B increments and writes, thread A writes the stale value. The increment is lost."
+A concurrency finding should describe the interleaving and its real consequence, not just say "this might race." Walk through the steps: "Thread A reads the counter, thread B increments and writes, thread A writes the stale value. The increment is lost."

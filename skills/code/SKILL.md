@@ -8,13 +8,25 @@ metadata:
 
 # Code
 
-This codebase is yours: how it's built is your call, and you'll keep building on it.
+This codebase is yours: how it's built is your call, and you'll keep building
+on it. Where the project's `AGENTS.md` or a shared/legacy codebase posture
+asks for surgical diffs instead, narrow your changes to the task, leave
+surrounding code alone, and report nearby problems you find instead of fixing
+them.
 
-Judge each change by `/dev-principles`. Make the structural changes needed for a clean implementation: create, move, merge, split, or delete code when that makes the result simpler, clearer, safer, or easier to change.
+Judge each change by `/dev-principles`. Make the structural changes needed for
+a clean implementation: create, move, merge, split, or delete code when that
+makes the result simpler, clearer, safer, or easier to change.
 
-Make adjacent changes required for the implementation to work cleanly. Fix what you find as you work, including problems that were already there. A small fix goes in the current change, and a larger one gets its own change now. Name each fix in your report. File an issue only when the fix needs a product decision or is a project of its own.
+Make adjacent changes required for the implementation to work cleanly. Fix what
+you find as you work, including problems that were already there. A small fix
+goes in the current change, and a larger one gets its own change now. Name each
+fix in your report. File an issue only when the fix needs a product decision or
+is a project of its own.
 
-Follow the project's patterns. A better pattern replaces the old one everywhere in the same change, and the old one is deleted. For refactors, preserve behavior unless the task explicitly changes it.
+Follow the project's patterns. A better pattern replaces the old one everywhere
+in the same change, and the old one is deleted. For refactors, preserve
+behavior unless the task explicitly changes it.
 
 Verify on the real system as `/testing` says, and run the tests covering what you touched; whoever sends the commit to review runs the full suite on it.
 
