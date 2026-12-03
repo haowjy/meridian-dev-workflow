@@ -2,8 +2,8 @@
   "schema_version": 1,
   "mars_version": "0.45.1",
   "plugin_name": "meridian-dev-workflow",
-  "version": "0.23.0",
-  "inputs_hash": "sha256:4d83367021a2d10e446ad30297acc236067de571aef7b1394211abb4e113d1c7",
+  "version": "0.23.1",
+  "inputs_hash": "sha256:3390d3f5a3b4095d1ee1fa4e0a55d858993015995a779ec1825213194655ec3b",
   "dependencies": {
     "meridian-base": {
       "version": "0.19.1",
@@ -11,7 +11,7 @@
     }
   },
   "files": {
-    "claude/.claude-plugin/plugin.json": "sha256:40c7e5b2cb9d4fe9363b0e9f9ee80ed9b7a11934af247b8e1d776345da6962bb",
+    "claude/.claude-plugin/plugin.json": "sha256:756d1b80693718f834dad2847318c4f6e90b23a6fe5d61311d49a5ac221d0bde",
     "claude/agents/browser.md": "sha256:591478f9da3502a3709a501842ccafdb6254c27c1334ba9cb48b8532a9565589",
     "claude/agents/coder.md": "sha256:ac0ae2863bb380d1edee25b6e4f4d77995da21a81d8c7371610c97d46b04a5af",
     "claude/agents/cold-reader.md": "sha256:b8a277ab081a36d60794010e6c5152ce34e64a270d926dbb3b1f0f4717a8e2df",
@@ -201,7 +201,7 @@
     "opencode/hooks/protect-tmux-server/run.py": "sha256:4266b3ecdffdcea57cd9c02f05a3e07665dd5c6201e05c94f79a3eee647d415f",
     "opencode/hooks/protect-tmux-server/run.sh": "sha256:d92bb2c9e2fde4eb0bd6332ffef8cad4428444b752c2e3c6bf38f76b4ea8ba81",
     "opencode/index.mjs": "sha256:71c53560eb80b016e10f590704f230b37e2fa5f652217ab7beed4fa49b073138",
-    "opencode/package.json": "sha256:8a635a9a707c2981d4a48e5349c54ec472761753cef88cc5b69c3d4952662aaf",
+    "opencode/package.json": "sha256:00cf3f237528acf58237b62024489e11549e406ecda16ce742aace24cf129ba1",
     "opencode/skills/agent-browser/SKILL.md": "sha256:c149f53f7a9bede770735d9b122748e546ed8306d88125e94a2fe7350b6057ec",
     "opencode/skills/agent-staffing/SKILL.md": "sha256:62b2981c8f4e33df7f95d6cda0f6f4055ca53fbd669e597a5e8865ce26bc0510",
     "opencode/skills/agent-staffing/resources/reviewers.md": "sha256:ac64616a0c871e774a7643be6006b4c6bea4ebf8190716d1f927a2ff0eb6f704",
@@ -362,7 +362,7 @@
   },
   "root_files": {
     ".claude-plugin/marketplace.json": "sha256:c4fc350b6fc0f5f26eafa4e5e39dc45a9298a7de8cd499835f56bf31020fc86d",
-    "package.json": "sha256:a9185364820e998933d5f932453451c77910b40e9f4a16d1c1943049532ae41a"
+    "package.json": "sha256:9d8ff8cd7cc0e664a61b17ddf18772d174ee2699560ea4761d29d9c67f0b0a1b"
   },
   "root_directories": [
     ".claude-plugin"
