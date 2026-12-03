@@ -1,8 +1,11 @@
 .agents/skills
 .agents/agents
+.agents/plugins.json
+.agy/
 .claude/skills
 .claude/agents
 .claude/hooks
+.claude/settings.local.json
 
 mars.lock
 .mars/
