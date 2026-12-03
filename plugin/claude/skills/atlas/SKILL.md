@@ -1,22 +1,39 @@
 ---
 name: atlas
-description: 'Load when the human wants a clickable top-down map of parts and relationships (codebase, design, story cast): Markdown pages with one Mermaid diagram each, viewer, and check. Its `resources/diagrams.md` holds diagram craft for any page.'
+description: 'Load when the human wants a clickable top-down map or interactive walkthrough (codebase, design, migration, postmortem, story world): durable Markdown pages with a viewer and check, or a standalone offline HTML walkthrough. Its `resources/diagrams.md` holds diagram craft for any page.'
 metadata:
   type: reference
 ---
 
 # Atlas
 
+## Pick the Mode
+
+- **Markdown Atlas** (below): Choose this when the map is durable, lives in the
+  repo beside what it describes (codebase architecture, design tree, story
+  cast), and agents will keep editing it over time. Markdown pages with one
+  Mermaid diagram each, served and checked by `assets/atlas/`.
+- **Standalone Walkthrough** (`resources/walkthrough.md` +
+  `assets/walkthrough/index.html`): Choose this for a point-in-time briefing,
+  review, or proposal the reader wants to browse and decide on now — especially
+  when mixing clickable diagrams, state machines, open decisions, and
+  screenshots. Zero-server offline `file://` HTML.
+- **One diagram on another page:** Open `resources/diagrams.md` (diagram craft,
+  labels, framing, keyboard access).
+- **Custom React node graph:** Open `resources/react-flow.md`.
+- **Mostly prose or tables without clickable maps:** Use `/meridian-dev-workflow:structured-artifact`
+  directly instead of `/meridian-dev-workflow:atlas`.
+
+## Markdown Atlas
+
 An atlas is a set of Markdown pages, one Mermaid diagram each, that a reader
 explores from the top down: an overview, then a page for each part that has
 parts of its own. The diagrams are what the reader looks at; the words are
 detail one click away. Each page reads on its own on GitHub or in an editor,
 so the pages are the one source, and agents edit them like any other doc.
-The engine in `assets/atlas/` draws them and checks them. For one diagram
-on a page that isn't an atlas, open `resources/diagrams.md` instead; the
-rest of this skill is for building an atlas.
+The engine in `assets/atlas/` draws them and checks them.
 
-## Draw Each Page
+### Draw Each Page
 
 - **One diagram, about ten boxes.** Draw the relationships the reader
   follows, not every link that exists: a diagram with every import or every
@@ -49,7 +66,7 @@ rest of this skill is for building an atlas.
   let the engine spotlight the region. The explanation goes in the page, not
   on the image.
 
-## Build It
+### Build It
 
 Copy `assets/atlas/` into the project as `tools/atlas/`, unchanged, and
 follow its `README.md`, which holds the page format, the config and what the
@@ -63,14 +80,10 @@ browser, at desktop and phone width: a label that collides, a page whose
 diagram you can't take in at a glance, a box whose role doesn't read without
 the panel. Run the check and fix the pages until it passes.
 
-## Keep It True
+### Keep It True
 
 Change the pages in the same commit as what they describe, and say so in
 the project's `AGENTS.md`, beside the check in the project's gate. The check
 catches pages that break apart, and for a codebase, pages that drift from
 the code; it is a tripwire, not a proof. Whether each word and arrow is
 still true is yours to read.
-
-For craft the page format leaves to you (framing a large diagram, labels,
-keyboard access), open `resources/diagrams.md`. For connected custom React
-components or an explorable node graph, open `resources/react-flow.md`.

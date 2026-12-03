@@ -33,7 +33,7 @@ const DATA = {
     {
       "directory": "atlas",
       "name": "atlas",
-      "description": "Load when the human wants a clickable top-down map of parts and relationships (codebase, design, story cast): Markdown pages with one Mermaid diagram each, viewer, and check. Its `resources/diagrams.md` holds diagram craft for any page."
+      "description": "Load when the human wants a clickable top-down map or interactive walkthrough (codebase, design, migration, postmortem, story world): durable Markdown pages with a viewer and check, or a standalone offline HTML walkthrough. Its `resources/diagrams.md` holds diagram craft for any page."
     },
     {
       "directory": "code",

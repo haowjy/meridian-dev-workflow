@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "mars_version": "0.42.1",
+  "mars_version": "0.45.1",
   "plugin_name": "meridian-dev-workflow",
-  "version": "0.22.0",
-  "inputs_hash": "sha256:5811cc7c3be494688cc66b3ba97bd024c871e30cb291db605ca8a6dfd3dcde3c",
+  "version": "0.22.1",
+  "inputs_hash": "sha256:1f8d877e3fce5dfca3e838f38fa3ca7a07347353a260e1728421da54fd46905c",
   "dependencies": {
     "meridian-base": {
-      "version": "0.19.0",
-      "commit": "b3810ca8e9bf046eeca329e4dda79df628ef79f7"
+      "version": "0.19.1",
+      "commit": "a67a6ae9e3dc1bdaf97a8e75d3ee16d98f761f46"
     }
   },
   "files": {
-    "claude/.claude-plugin/plugin.json": "sha256:fa9adfaec6a4ef0e83af89548de6ef1add6836300001a01aff6228d9ea03a654",
+    "claude/.claude-plugin/plugin.json": "sha256:c29d249028bcb12870d3876182769faee3a20bac389bd5aa5037bfa583ab0ad8",
     "claude/agents/browser.md": "sha256:591478f9da3502a3709a501842ccafdb6254c27c1334ba9cb48b8532a9565589",
     "claude/agents/coder.md": "sha256:ac0ae2863bb380d1edee25b6e4f4d77995da21a81d8c7371610c97d46b04a5af",
     "claude/agents/cold-reader.md": "sha256:b8a277ab081a36d60794010e6c5152ce34e64a270d926dbb3b1f0f4717a8e2df",
@@ -50,7 +50,7 @@
     "claude/skills/architecture-map/resources/systems.md": "sha256:a2c2b3f880c7ccd03388fc766a840cfe3763baa143ab6e2906442c2251954a83",
     "claude/skills/architecture-map/resources/views.md": "sha256:d0152273b8ee952776b20bea7823df0aa9937e45145d1b0df172af23da825891",
     "claude/skills/architecture/SKILL.md": "sha256:7c4ec2f3964d417833d5a7d46daed423fdf25ee4ffe0bf819d6d31550e001a1b",
-    "claude/skills/atlas/SKILL.md": "sha256:b25f6cc9efe7cfe70988661a43ac94aa3e34678acaafc5b7547cd6fb914b407d",
+    "claude/skills/atlas/SKILL.md": "sha256:05e8f5342b55f67329e098ef271ac8bef9954c4477b1a4faffbe10ac9461279e",
     "claude/skills/atlas/assets/atlas/.context/CONTEXT.md": "sha256:fb1e53f71971306f71dc9e34cd56b318fda0726ab35eef6e7e87c17d8d333cdc",
     "claude/skills/atlas/assets/atlas/AGENTS.md": "sha256:fd7efff4ee1e7c05a1319e2c7be00ad664da3288471ca33d89f056e85cb24f42",
     "claude/skills/atlas/assets/atlas/README.md": "sha256:345e16ca2232a3638a8dceeb6a0d383b4a3d0df1a1353516acb7d337ac66a525",
@@ -95,8 +95,10 @@
     "claude/skills/atlas/assets/atlas/vendor/xyflow-react-12.12.0-base.css": "sha256:b69da557aa2e694151c0d037fd289dee67106797c7f3d0ca769646db6be126a4",
     "claude/skills/atlas/assets/atlas/vite-plugin.d.mts": "sha256:132eb5081357c3560846b18c7e41d4264f4150ad39d810d0e04658fb4678b0c5",
     "claude/skills/atlas/assets/atlas/vite-plugin.mjs": "sha256:befc85318ba7bb878267746b3136031250048617dd5a08034c35739bf8cb62c9",
+    "claude/skills/atlas/assets/walkthrough/index.html": "sha256:3c8cf3df3772edd56c2db739b3c5bf2b05ccacb9f1af7be733789c68975321ae",
     "claude/skills/atlas/resources/diagrams.md": "sha256:391837140be8b04115090f7f3a732c9db0b447ded2f79f363d681cec894a099d",
     "claude/skills/atlas/resources/react-flow.md": "sha256:b7ea65428b16330239968505abf0ad9b38b15df82ceeeacf29f1399a0889cffe",
+    "claude/skills/atlas/resources/walkthrough.md": "sha256:c7179e64465bfc1b2184f6d82db336b8063a2e3083599ee6306f189e9aeae3b5",
     "claude/skills/code/SKILL.md": "sha256:494484009e7225196bc1a81c4bef9dfe99a280294e111b9e2e25a5551a6c3dbd",
     "claude/skills/correct/SKILL.md": "sha256:14fde9da17c92d2d3fb5bca07c12fc7469ee0117a3674fd3a561593549133fd4",
     "claude/skills/design-craft/SKILL.md": "sha256:dbc08571957d4c64b021a84e3cfadfc0b27e5b61c38d4da42da02dd953798350",
@@ -187,8 +189,8 @@
     "opencode/hooks/protect-tmux-server/mars-protect-tmux-server.hooks.ts": "sha256:2bffcd523840af1034bc717b78b539779ad79d951745c38030750baa44260088",
     "opencode/hooks/protect-tmux-server/run.py": "sha256:4266b3ecdffdcea57cd9c02f05a3e07665dd5c6201e05c94f79a3eee647d415f",
     "opencode/hooks/protect-tmux-server/run.sh": "sha256:d92bb2c9e2fde4eb0bd6332ffef8cad4428444b752c2e3c6bf38f76b4ea8ba81",
-    "opencode/index.mjs": "sha256:776daed84aa683ef3485ada8979749fbf12f886e8aa3ddb4fa5fceafe808d1c6",
-    "opencode/package.json": "sha256:884a45e7a8b0f312e22b73e49a7510e2dbe8f3931617ed6bf3646b8faec2f532",
+    "opencode/index.mjs": "sha256:a35bdda0c1a361643dd4ece424a8020106e6518bf43e498228af087d199e23fa",
+    "opencode/package.json": "sha256:34e287f0b95520aa65e90b9e55b0ce529892e7cb9b9bfbd5d89a3abadb5b3a3a",
     "opencode/skills/agent-browser/SKILL.md": "sha256:c149f53f7a9bede770735d9b122748e546ed8306d88125e94a2fe7350b6057ec",
     "opencode/skills/agent-staffing/SKILL.md": "sha256:62b2981c8f4e33df7f95d6cda0f6f4055ca53fbd669e597a5e8865ce26bc0510",
     "opencode/skills/agent-staffing/resources/reviewers.md": "sha256:b8181fbbf7fd485545d3c9b64e669c0bc8b645a0307e3628ab10481965d8aa57",
@@ -200,7 +202,7 @@
     "opencode/skills/architecture-map/resources/systems.md": "sha256:a2c2b3f880c7ccd03388fc766a840cfe3763baa143ab6e2906442c2251954a83",
     "opencode/skills/architecture-map/resources/views.md": "sha256:d0152273b8ee952776b20bea7823df0aa9937e45145d1b0df172af23da825891",
     "opencode/skills/architecture/SKILL.md": "sha256:7c4ec2f3964d417833d5a7d46daed423fdf25ee4ffe0bf819d6d31550e001a1b",
-    "opencode/skills/atlas/SKILL.md": "sha256:b25f6cc9efe7cfe70988661a43ac94aa3e34678acaafc5b7547cd6fb914b407d",
+    "opencode/skills/atlas/SKILL.md": "sha256:05e8f5342b55f67329e098ef271ac8bef9954c4477b1a4faffbe10ac9461279e",
     "opencode/skills/atlas/assets/atlas/.context/CONTEXT.md": "sha256:fb1e53f71971306f71dc9e34cd56b318fda0726ab35eef6e7e87c17d8d333cdc",
     "opencode/skills/atlas/assets/atlas/AGENTS.md": "sha256:fd7efff4ee1e7c05a1319e2c7be00ad664da3288471ca33d89f056e85cb24f42",
     "opencode/skills/atlas/assets/atlas/README.md": "sha256:345e16ca2232a3638a8dceeb6a0d383b4a3d0df1a1353516acb7d337ac66a525",
@@ -245,8 +247,10 @@
     "opencode/skills/atlas/assets/atlas/vendor/xyflow-react-12.12.0-base.css": "sha256:b69da557aa2e694151c0d037fd289dee67106797c7f3d0ca769646db6be126a4",
     "opencode/skills/atlas/assets/atlas/vite-plugin.d.mts": "sha256:132eb5081357c3560846b18c7e41d4264f4150ad39d810d0e04658fb4678b0c5",
     "opencode/skills/atlas/assets/atlas/vite-plugin.mjs": "sha256:befc85318ba7bb878267746b3136031250048617dd5a08034c35739bf8cb62c9",
+    "opencode/skills/atlas/assets/walkthrough/index.html": "sha256:3c8cf3df3772edd56c2db739b3c5bf2b05ccacb9f1af7be733789c68975321ae",
     "opencode/skills/atlas/resources/diagrams.md": "sha256:391837140be8b04115090f7f3a732c9db0b447ded2f79f363d681cec894a099d",
     "opencode/skills/atlas/resources/react-flow.md": "sha256:b7ea65428b16330239968505abf0ad9b38b15df82ceeeacf29f1399a0889cffe",
+    "opencode/skills/atlas/resources/walkthrough.md": "sha256:c7179e64465bfc1b2184f6d82db336b8063a2e3083599ee6306f189e9aeae3b5",
     "opencode/skills/code/SKILL.md": "sha256:494484009e7225196bc1a81c4bef9dfe99a280294e111b9e2e25a5551a6c3dbd",
     "opencode/skills/correct/SKILL.md": "sha256:4bdbaa59b98316d6e20bd9091133aeec271309d2a7606e23c4daaf1c925af0cb",
     "opencode/skills/design-craft/SKILL.md": "sha256:dbc08571957d4c64b021a84e3cfadfc0b27e5b61c38d4da42da02dd953798350",
@@ -336,7 +340,7 @@
   },
   "root_files": {
     ".claude-plugin/marketplace.json": "sha256:c4fc350b6fc0f5f26eafa4e5e39dc45a9298a7de8cd499835f56bf31020fc86d",
-    "package.json": "sha256:4cd9d75e0e4a7ba26610d15e347af2af04eba2abb499a41efca9586d153cdaa5"
+    "package.json": "sha256:f0917fa215a63d9eb7eb2402db9d5a100a3563d851770fbcf940abebfe18a7c9"
   },
   "root_directories": [
     ".claude-plugin"
