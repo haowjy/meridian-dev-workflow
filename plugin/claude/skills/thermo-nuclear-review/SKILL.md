@@ -22,15 +22,18 @@ complexity without reducing what a reader must hold is not a fix. Where
 `AGENTS.md` or `.context/` describes the architecture, check that the code
 still matches; a claim that no longer holds is a finding.
 
-For a design or plan, ask of each mechanism it adds (a mode, a flag, a
-retry, a lock, a second writer) what the system loses without it: an
-unneeded mechanism is the largest deletion available. Look for an enabling
-refactor in the existing code that shrinks the design. A new path beside one it should replace is a finding. The blockers below
-wait for the code.
+Ask of each mechanism — existing or proposed (a mode, a flag, a retry, a lock,
+a guard, a snapshot, a second writer) — what the system loses without it under
+the project's rules: an unneeded mechanism, or a half-built guard for a
+guarantee the project does not require, is the largest deletion available. For
+a design or plan, also look for an enabling refactor in the existing code that
+shrinks the design; a new path beside one it should replace is a finding. The
+blockers below wait for the code.
 
 ## Blockers
 
-Block unless the author justifies it:
+Block on structural debt that violates the project's rules or `/meridian-dev-workflow:dev-principles`,
+unless the author justifies it:
 
 - the change keeps a group of edge cases a simpler structure would delete;
 - ad-hoc conditionals, one-off flags or nullable modes bolted into an
@@ -39,7 +42,6 @@ Block unless the author justifies it:
 - dead code, including what the change left without a caller;
 - casts, needless optionality or silent fallbacks hiding an unclear
   contract;
-- related updates that can leave state half-applied;
 - test cases that multiply without covering new risk.
 
 Load `/meridian-dev-workflow:test-architecture` when tests are in scope.

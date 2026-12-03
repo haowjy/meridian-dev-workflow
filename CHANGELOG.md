@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.23.0] - 2026-12-03
+
 ### Added
 - `/dev-principles`: progressive-disclosure default codebase postures (`resources/greenfield.md`, `production.md`, `legacy-org.md`, used only when `AGENTS.md` is silent) and 8 atomic craft resources (`state-machines.md`, `type-discipline.md`, `idempotency.md`, `separate-shared-state.md`, `attack-the-premise.md`, `minimize-reader-load.md`, `pure-reads.md`, `low-friction-design.md`).
 

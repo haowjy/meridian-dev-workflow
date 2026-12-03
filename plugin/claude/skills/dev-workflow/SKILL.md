@@ -35,7 +35,8 @@ comment fixes, and work already approved need no permission: do them. Only
 these go to the human, now: a product decision the project's principles and
 their earlier decisions leave open, a departure from an instruction they
 gave for this work (`/meridian-dev-workflow:intent-modeling`), and the merges the project reserves
-for them; meanwhile work on what doesn't depend on it. A project can narrow or widen this in its
+for them (a merge whose reserved status is unclear counts as reserved);
+meanwhile work on what doesn't depend on it. A project can narrow or widen this in its
 `AGENTS.md`.
 
 Stop early only for: (a) a scope problem, sent to your caller as a Redesign

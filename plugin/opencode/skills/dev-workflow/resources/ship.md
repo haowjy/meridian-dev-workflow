@@ -20,6 +20,9 @@ updates the PR and exits non-zero; attach the missing file again with
 `gh pr edit --attach`. Uploads can't be deleted, and on a public repo anyone
 with the link can open them.
 
+Write repository file paths in PR bodies as inline code or full
+`blob/<ref>/...` GitHub URLs; relative links 404 on GitHub.
+
 ## Branch Cleanup
 
 Clean up everything a branch's work claimed the moment it merges anywhere —

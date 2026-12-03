@@ -1,5 +1,7 @@
 # Security Review
 
+Skip checks the project's rules explicitly leave out (such as anti-abuse checks on trusted inputs).
+
 Think like an attacker. What can be abused?
 
 ## Trust Boundaries
@@ -12,7 +14,7 @@ Every place where data crosses a trust boundary is a potential vulnerability. Id
 - Inter-service communication (is the caller authenticated?)
 - Database content (was it validated on write, or do you trust it on read?)
 
-Data that crosses a trust boundary should be validated, sanitized, or escaped before use. If it's not, that's a finding.
+Data crossing a trust boundary should be validated, sanitized, or escaped before use.
 
 ## Common Patterns to Look For
 
