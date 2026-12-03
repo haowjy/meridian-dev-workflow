@@ -6,7 +6,7 @@ models:
   - neon
   - {model: opus, effort: medium}
   - sol
-  - {model: astra, no-fallback:true}
+  - {model: astra, no-fallback: true}
 subagents: [coder, reviewer, prober, explorer, investigator, kb-lead, cold-reader, subagent]
 effort: high
 skills:
