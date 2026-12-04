@@ -35,7 +35,7 @@ parallel. When the structure is open, settle the product's things and how
 they nest with the human first (`/meridian-dev-workflow:information-architecture`) and pass them
 in every brief, so the directions differ in where things live and what each
 screen opens with, not in what the things are. Use
-`browser` for live design references; `imagegen` for generated assets;
+`browser` for live design references;
 `/meridian-dev-workflow:source-study` when other codebases could inform the design.
 
 Do incremental changes and most refactors yourself; that keeps your visual

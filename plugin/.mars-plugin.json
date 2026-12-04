@@ -2,8 +2,8 @@
   "schema_version": 1,
   "mars_version": "0.45.1",
   "plugin_name": "meridian-dev-workflow",
-  "version": "0.23.1",
-  "inputs_hash": "sha256:3390d3f5a3b4095d1ee1fa4e0a55d858993015995a779ec1825213194655ec3b",
+  "version": "0.24.0",
+  "inputs_hash": "sha256:9cff0c6ba8692366d6613778119f8a111827f3f93c15bdceb1d2cea4fb00d166",
   "dependencies": {
     "meridian-base": {
       "version": "0.19.1",
@@ -11,14 +11,13 @@
     }
   },
   "files": {
-    "claude/.claude-plugin/plugin.json": "sha256:756d1b80693718f834dad2847318c4f6e90b23a6fe5d61311d49a5ac221d0bde",
+    "claude/.claude-plugin/plugin.json": "sha256:b4224112e1aa5b0edb42a29efe1f29cc0df82f5cc2d2141dd7d577254adfc1a8",
     "claude/agents/browser.md": "sha256:591478f9da3502a3709a501842ccafdb6254c27c1334ba9cb48b8532a9565589",
-    "claude/agents/coder.md": "sha256:ac0ae2863bb380d1edee25b6e4f4d77995da21a81d8c7371610c97d46b04a5af",
+    "claude/agents/coder.md": "sha256:d920384d9e97738ae5058173be974c8095d99b10e2c54b587de7f9b087b41dd5",
     "claude/agents/cold-reader.md": "sha256:b8a277ab081a36d60794010e6c5152ce34e64a270d926dbb3b1f0f4717a8e2df",
     "claude/agents/design-lead.md": "sha256:1b904621b1715a52ad4eb1a38f2ff3a235fbb39cc860ebbac6c8546207026df9",
     "claude/agents/explorer.md": "sha256:dfeb0e8bbc6fea34e134a0ce784c46f8b24862caca707bb16d143add6ddc3c96",
     "claude/agents/frontend-coder.md": "sha256:41598b35a3c5127e69032c0be5afc50fdf50aeebb5a437e7d8cafb66f4c361c1",
-    "claude/agents/imagegen.md": "sha256:4f4d3ae6c8add5ecda92ffbff1ed7790a718ad3da87cd1393adc1e5fe4343bf5",
     "claude/agents/investigator.md": "sha256:cf7e8cc0d153fe4b0b14907480eda38d6312e3ccbccd4103f2fb9141679cad82",
     "claude/agents/kb-lead.md": "sha256:6b8a241f6e828e70909acb63a934fc320af161c24a5491cd3f73d296704cdead",
     "claude/agents/kb-maintainer.md": "sha256:9953e502db78b93750cb3ac260f3f7f2173771050beffbce29fe1abb6f0315c7",
@@ -31,7 +30,7 @@
     "claude/agents/source-researcher.md": "sha256:f4fe4fcc4ba2bdadf7774917fcc4156d88858a9f8e8d0553a113df1825179a8b",
     "claude/agents/subagent.md": "sha256:00d77926eb974797e977b40d9849f99b1ea2eee3a2fdef9e7a638cfeb74ad3b5",
     "claude/agents/tech-lead.md": "sha256:8709efc0128bf1f6995e8bceb7a7dd91208f43cf9f993b28fd6abe25264bcb4f",
-    "claude/agents/ux-lead.md": "sha256:b9849c1cafb03b5c9b0fdc7534a85fa0c3e3e40d4d20e165cdeb35949d688aec",
+    "claude/agents/ux-lead.md": "sha256:b89704efdf2d9f1f08f11231fd9672eaa191476c1f7062b099ebf30c2def854d",
     "claude/agents/web-researcher.md": "sha256:7ad4fc110cdb5fbe522d056de3dc8527df5dca064c3fbeb38b8ae0d5b979d4f9",
     "claude/hooks/context-autosync/hook.toml": "sha256:5b3bcd2f817958b9ca909b9252e6c57c8f0120c4c33adc0aaf64f5b434e5180e",
     "claude/hooks/context-autosync/run.sh": "sha256:28d3110073c457b6d7aaa88f0a500a3d95561406057bcd1fd4009b8fb8c646d3",
@@ -200,8 +199,8 @@
     "opencode/hooks/protect-tmux-server/mars-protect-tmux-server.hooks.ts": "sha256:2bffcd523840af1034bc717b78b539779ad79d951745c38030750baa44260088",
     "opencode/hooks/protect-tmux-server/run.py": "sha256:4266b3ecdffdcea57cd9c02f05a3e07665dd5c6201e05c94f79a3eee647d415f",
     "opencode/hooks/protect-tmux-server/run.sh": "sha256:d92bb2c9e2fde4eb0bd6332ffef8cad4428444b752c2e3c6bf38f76b4ea8ba81",
-    "opencode/index.mjs": "sha256:71c53560eb80b016e10f590704f230b37e2fa5f652217ab7beed4fa49b073138",
-    "opencode/package.json": "sha256:00cf3f237528acf58237b62024489e11549e406ecda16ce742aace24cf129ba1",
+    "opencode/index.mjs": "sha256:458cd1c8fb097161c074118e5c2d4175986cb759130f32face4674a04bdcdece",
+    "opencode/package.json": "sha256:ac2a6871648cd00fca80e5c27ccf38ebedb0d27dc06456fd49f8684a5ec8d0be",
     "opencode/skills/agent-browser/SKILL.md": "sha256:c149f53f7a9bede770735d9b122748e546ed8306d88125e94a2fe7350b6057ec",
     "opencode/skills/agent-staffing/SKILL.md": "sha256:62b2981c8f4e33df7f95d6cda0f6f4055ca53fbd669e597a5e8865ce26bc0510",
     "opencode/skills/agent-staffing/resources/reviewers.md": "sha256:ac64616a0c871e774a7643be6006b4c6bea4ebf8190716d1f927a2ff0eb6f704",
@@ -362,7 +361,7 @@
   },
   "root_files": {
     ".claude-plugin/marketplace.json": "sha256:c4fc350b6fc0f5f26eafa4e5e39dc45a9298a7de8cd499835f56bf31020fc86d",
-    "package.json": "sha256:9d8ff8cd7cc0e664a61b17ddf18772d174ee2699560ea4761d29d9c67f0b0a1b"
+    "package.json": "sha256:7e68e78e4e2eb1f2125feb53eef80fa28d08d6a878d42e1a096f942313c09f35"
   },
   "root_directories": [
     ".claude-plugin"

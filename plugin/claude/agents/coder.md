@@ -11,7 +11,7 @@ skills:
 disallowedTools:
 - Workflow
 - AskUserQuestion
-effort: medium
+effort: high
 ---
 
 # Coder

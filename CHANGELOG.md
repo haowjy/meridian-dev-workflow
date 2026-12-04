@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.24.0] - 2026-12-04
+
 ### Changed
 - `coder`, `design-lead`, `frontend-coder`, `investigator`, `mockup-dev`, `prober`, `reviewer`: add `neon` and/or `hydrogen` to `models:` (`coder` default effort `high`, `opus` stays `medium`; `reviewer` and `prober` carry `when:` guidance for `neon`).
 - `web-researcher`: add `terra` after `luna`.
