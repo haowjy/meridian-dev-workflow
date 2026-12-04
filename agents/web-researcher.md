@@ -4,6 +4,7 @@ description: "Spawn when a decision hinges on external facts: library docs, upst
 mode: subagent
 models:
   - luna
+  - terra
   - deepseek
   - hydrogen
   - haiku
