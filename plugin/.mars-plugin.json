@@ -2,7 +2,7 @@
   "schema_version": 1,
   "mars_version": "0.45.1",
   "plugin_name": "meridian-dev-workflow",
-  "version": "0.24.0",
+  "version": "0.24.1",
   "inputs_hash": "sha256:a4d935b1f9e42daf120132609b3f959bdbf8159932fac808eb37204e96b4b9de",
   "dependencies": {
     "meridian-base": {
@@ -11,7 +11,7 @@
     }
   },
   "files": {
-    "claude/.claude-plugin/plugin.json": "sha256:b4224112e1aa5b0edb42a29efe1f29cc0df82f5cc2d2141dd7d577254adfc1a8",
+    "claude/.claude-plugin/plugin.json": "sha256:bfd272e6fd66f25df24d42701153f18550d71c9694cd80a246458be742316a33",
     "claude/agents/browser.md": "sha256:591478f9da3502a3709a501842ccafdb6254c27c1334ba9cb48b8532a9565589",
     "claude/agents/coder.md": "sha256:d920384d9e97738ae5058173be974c8095d99b10e2c54b587de7f9b087b41dd5",
     "claude/agents/cold-reader.md": "sha256:b8a277ab081a36d60794010e6c5152ce34e64a270d926dbb3b1f0f4717a8e2df",
@@ -216,7 +216,7 @@
     "opencode/hooks/protect-tmux-server/run.py": "sha256:4266b3ecdffdcea57cd9c02f05a3e07665dd5c6201e05c94f79a3eee647d415f",
     "opencode/hooks/protect-tmux-server/run.sh": "sha256:d92bb2c9e2fde4eb0bd6332ffef8cad4428444b752c2e3c6bf38f76b4ea8ba81",
     "opencode/index.mjs": "sha256:9964f916b0afbb4a72e8ce8ea510d56983fa7addb156f2773ac8df6ca75e11a2",
-    "opencode/package.json": "sha256:ac2a6871648cd00fca80e5c27ccf38ebedb0d27dc06456fd49f8684a5ec8d0be",
+    "opencode/package.json": "sha256:fb84d69275f99ef110ca6b83b93c6d6690095fcd4e667035319ffa05c65da124",
     "opencode/skills/agent-browser/SKILL.md": "sha256:c149f53f7a9bede770735d9b122748e546ed8306d88125e94a2fe7350b6057ec",
     "opencode/skills/agent-staffing/SKILL.md": "sha256:62b2981c8f4e33df7f95d6cda0f6f4055ca53fbd669e597a5e8865ce26bc0510",
     "opencode/skills/agent-staffing/resources/reviewers.md": "sha256:ac64616a0c871e774a7643be6006b4c6bea4ebf8190716d1f927a2ff0eb6f704",
@@ -393,7 +393,7 @@
   },
   "root_files": {
     ".claude-plugin/marketplace.json": "sha256:c4fc350b6fc0f5f26eafa4e5e39dc45a9298a7de8cd499835f56bf31020fc86d",
-    "package.json": "sha256:7e68e78e4e2eb1f2125feb53eef80fa28d08d6a878d42e1a096f942313c09f35"
+    "package.json": "sha256:cd688a27de3d3f13b45d6c81a1e1aac367fd923f257ae725829a6d274518dff4"
   },
   "root_directories": [
     ".claude-plugin"
