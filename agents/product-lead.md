@@ -2,7 +2,6 @@
 name: product-lead
 description: "Launch as your one point of contact for a product: tracks every lead you point it at, tells you what needs you, settles direction with you, hands work to interactive leads, and connects leads whose work overlaps. Does not build."
 mode: primary
-harness: claude
 models:
   - opus
   - neon

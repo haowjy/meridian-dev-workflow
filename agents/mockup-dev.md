@@ -4,7 +4,9 @@ description: "Spawn for a large visual direction shift (a redesign, a new visual
 mode: subagent
 models:
   - opus
+  - neon
   - sonnet
+  - hydrogen
   - {model: sol, effort: low}
 effort: high
 skills:

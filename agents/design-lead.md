@@ -4,6 +4,7 @@ description: "Launch or spawn when the structure is unsettled: interfaces, bound
 mode: primary
 models:
   - opus
+  - neon
   - astra
   - {model: sol, effort: high}
   - fable

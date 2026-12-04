@@ -4,6 +4,7 @@ description: "Spawn to review a plan before code is written, a finished change, 
 mode: subagent
 models:
   - opus
+  - {model: neon, when: "Cutting bloat and unnecessary guardrails, user-facing simplicity and feel, gray-area tradeoffs, and model-facing copy"}
   - {model: astra}
   - {model: sol, when: "Proving invariants, brute-forcing edge cases"}
   - {model: fable, no-fallback: true, when: "Rare full step-back review: is this the right design at all"}

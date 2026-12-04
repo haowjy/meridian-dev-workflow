@@ -4,9 +4,12 @@ description: "Spawn for implementation work: features, refactors, fixes. Give a 
 mode: subagent
 models:
   - sonnet
+  - hydrogen
   - sol
-  - opus
-effort: medium
+  - { model: opus, effort: medium }
+  - { model: neon, effort: medium }
+  - { model: deepseek, effort: high, no-fallback: true }
+effort: high
 skills:
   load: [code, dev-principles, testing, work-artifacts, qi-maintenance]
   available: [issues, llm-writing, qi-layer, knowledge-layers]

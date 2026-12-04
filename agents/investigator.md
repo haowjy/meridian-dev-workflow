@@ -6,7 +6,9 @@ models:
   - sol
   - deepseek
   - grok
+  - hydrogen
   - {model: sonnet, effort: medium}
+  - {model: neon, effort: medium}
   - {model: opus, effort: medium}
 subagents: [explorer, prober, session-miner, web-researcher, coder, subagent]
 effort: high

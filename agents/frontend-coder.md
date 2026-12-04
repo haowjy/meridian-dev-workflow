@@ -4,9 +4,11 @@ description: "Spawn for frontend implementation where visual quality and design 
 mode: subagent
 models:
   - sonnet
+  - neon
+  - opus
+  - {model: hydrogen, effort: high}
   - {model: luna, effort: high}
   - {model: deepseek, effort: high}
-  - opus
 effort: medium
 skills:
   load: [code, dev-principles, testing, ui-implementation, design-craft, work-artifacts, qi-maintenance]
