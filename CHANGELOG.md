@@ -4,6 +4,10 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+- Bump `meridian-base` to `>=0.25.0, <0.26.0` (upgraded `/atlas` walkthrough compiler & media scripts; removes superseded `/structured-artifact`).
+- `design-lead`: drop removed `structured-artifact` from `skills.available` (`atlas` covers it).
+
 ## [0.24.0] - 2026-12-04
 
 ### Changed
