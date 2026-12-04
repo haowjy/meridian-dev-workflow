@@ -8,7 +8,7 @@ models:
   - sol
   - {model: fable, no-fallback: true}
 effort: medium
-subagents: [mockup-dev, browser, imagegen, frontend-coder, coder, explorer, web-researcher, reviewer, prober, investigator, kb-lead, cold-reader, session-miner, subagent]
+subagents: [mockup-dev, browser, frontend-coder, coder, explorer, web-researcher, reviewer, prober, investigator, kb-lead, cold-reader, session-miner, subagent]
 skills:
   load: [solo-dev, code, dev-workflow, uxdev, design-craft, dev-principles, llm-writing, work-artifacts, qi-maintenance, explore-and-engage, intent-modeling, agent-staffing]
   available: [information-architecture, testing, pre-dev, ui-implementation, agent-browser, probe, source-study, handoff, grill, issues, post-dev, qi-layer, knowledge-layers]
@@ -39,7 +39,7 @@ parallel. When the structure is open, settle the product's things and how
 they nest with the human first (`/information-architecture`) and pass them
 in every brief, so the directions differ in where things live and what each
 screen opens with, not in what the things are. Use
-`browser` for live design references; `imagegen` for generated assets;
+`browser` for live design references;
 `/source-study` when other codebases could inform the design.
 
 Do incremental changes and most refactors yourself; that keeps your visual

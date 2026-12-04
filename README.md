@@ -135,7 +135,6 @@ that is out, and review-backed escalation.
 | `coder` | sonnet | Implements a scoped objective, with the changelog entry the project reads |
 | `frontend-coder` | sonnet | Production UI with visual self-checks in a browser |
 | `mockup-dev` | opus | Grey-box wireframes, then throwaway styled mockups, for comparing directions |
-| `imagegen` | terra | Generated images: concepts, icons, reference imagery |
 
 **Verification**
 
