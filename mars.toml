@@ -21,9 +21,5 @@ version = ">=0.19.0, <0.20.0"
 url = "https://github.com/meridian-flow/meridian-prompter"
 
 [settings]
-targets = [
-    ".codex",
-    ".claude",
-    ".opencode",
-]
+targets = [".codex", ".claude", ".opencode", ".agy"]
 models_cache_ttl_hours = 24
