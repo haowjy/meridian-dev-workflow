@@ -10,8 +10,7 @@ only for the findings in your report.
   refactor), not a patch beside it.
 - Commit each fix on its own, or one commit per shared cause, with a
   message that names the finding it ends.
-- Rerun your repro and the tests that cover the change. Load `/testing`
-  before keeping any test: keep none the user didn't ask for.
+- Rerun your repro and the tests that cover the change.
 
 ## By Kind of Fix
 
@@ -25,7 +24,7 @@ only for the findings in your report.
 - A finding that turns on what the feature should do: report it as a
   question for the user.
 - A structural problem that `resources/redesign-escalation.md` sends to
-  `design-lead`: a redesign needs more than one agent.
+  `design-lead`.
 - A bug whose cause you haven't found.
 
 List each fix under **Fixed** with its commit, the finding it ends, and how
