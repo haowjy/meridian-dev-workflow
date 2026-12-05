@@ -1,6 +1,6 @@
 ---
 name: routine-coder
-description: "Spawn for routine non-UI implementation (server, data, CLI, tooling) where the brief settles the approach. Anything touching UI, hard work, and every merge or rebase go to `coder`; never split an objective's server part off from its UI. Pass the settled approach, relevant files, constraints, acceptance criteria, and verification expectations. It keeps a new test only when the user asked for one, so pass that request on. Returns what changed, the failure modes it exercised, and verification by type."
+description: "Spawn for routine non-UI implementation (server, data, CLI, tooling) where the brief settles the approach. Anything touching UI, anything that needs design or structural judgment, and every merge or rebase go to `coder`; never split an objective's server part off from its UI. Pass the settled approach, relevant files, constraints, acceptance criteria, and verification expectations. It keeps a new test only when the user asked for one, so pass that request on. Returns what changed, the failure modes it exercised, and verification by type."
 mode: subagent
 models:
   - hydrogen

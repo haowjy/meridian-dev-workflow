@@ -6,8 +6,8 @@ only for the findings in your report.
 
 ## How to Fix
 
-- Make the fix your finding's fix direction names (the structural move or
-  refactor), not a patch beside it.
+- Fix in the direction your finding gives (the structural move or
+  refactor), not with a patch beside it.
 - Commit each fix on its own, or one commit per shared cause, with a
   message that names the finding it ends.
 - Rerun your repro and the tests that cover the change.
@@ -19,13 +19,15 @@ only for the findings in your report.
   edit, and check the changed screen in a browser with `/agent-browser`.
 - **Docs, comments, prompts, or changelog text:** load `/llm-writing`.
 
-## Leave in the Report
+## Don't Fix
 
 - A finding that turns on what the feature should do: report it as a
   question for the user.
 - A structural problem that `resources/redesign-escalation.md` sends to
   `design-lead`.
 - A bug whose cause you haven't found.
+
+## Report
 
 List each fix under **Fixed** with its commit, the finding it ends, and how
 you checked it, and keep every finding in the report so your caller can

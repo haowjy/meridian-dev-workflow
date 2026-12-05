@@ -48,5 +48,5 @@ that changes under you invalidates your findings. Judge each finding
 without weighing the work of fixing it.
 
 On a review of finished code, then fix every finding you are confident how
-to fix, as `/review` `resources/fixes.md` says. A re-review or a plan or
-design review you only report.
+to fix, as `/review` `resources/fixes.md` says. On a re-review or a plan
+or design review, only report.
