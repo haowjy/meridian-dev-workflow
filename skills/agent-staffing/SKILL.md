@@ -41,7 +41,7 @@ A model that can't run (quota, outage, sign-in, won't start) says nothing
 about the work, so it is a swap, not an upgrade. Relaunch the same brief with
 `-m` set to the first entry after the failed one that
 `meridian spawn subagents NAME` shows can run (an on-request entry only when
-its `when` fits), and tell your caller you swapped and why. After a failure,
+its model's description fits the work), and tell your caller you swapped and why. After a failure,
 change no model configuration: no `model` or `models` line, `[models.*]`
 alias, `harness_order` or `catalog_providers`, by hand or with
 `meridian mars agents set` or `models alias`. The user changes those once, for

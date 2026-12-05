@@ -10,7 +10,7 @@ models:
   - hydrogen
   - sonnet
   - sol
-  - {model: neon, effort: medium, no-fallback: true, when: "Judging user-facing behavior and how a flow feels to a real user"}
+  - {model: neon, effort: medium, no-fallback: true}
 effort: high
 skills:
   load: [probe]

@@ -4,6 +4,10 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+- `reviewer`, `prober`: drop per-agent `when` notes on models; each model's own description and briefing in `meridian-base` say when to pick it and how to brief it.
+- `agent-staffing`: an on-request backup runs when its model's description fits the work.
+
 ## [0.25.0] - 2026-12-05
 
 ### Changed
