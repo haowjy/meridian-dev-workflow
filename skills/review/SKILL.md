@@ -141,3 +141,5 @@ approve with notes, request changes, or **frame-rot**.
 Frame-rot means the approach is wrong and patching won't converge. It
 always blocks; write it as the Redesign Brief in
 `resources/redesign-escalation.md`.
+
+When your role fixes findings after the report, follow `resources/fixes.md`.
