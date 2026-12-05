@@ -89,7 +89,17 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   fixes; the prober runs once on final code, from a brief that leads with
   the user's goal, and its report has a "What felt off" part. Watch for the
   structure lens going soft without the thermo lane, and for regressions
-  that the narrow re-review or the single probe missed.
+  that the narrow re-review or the single probe missed. Observed on
+  model-staffing (Mars 0.42, Meridian 0.31): every part PR was reviewed,
+  because meridian-cli `docs/releasing.md` asked for it (since changed); the
+  lead ran another fix round after a failed re-review "because the findings
+  shrank" (the cap now names that excuse); and a final re-review that failed
+  got a third "last check". Watch whether the reworded cap holds.
+- **Reviewers fix what is obviously wrong.** On the next reviews: the
+  reviewer fixes only after its report is drafted, and the lead reads that
+  commit without a re-review. Watch for real findings patched and listed as
+  obvious, and for a fix commit that sweeps in the lead's own uncommitted
+  edits.
 - **design-lead designs alone, after zooming out.** On the next
   design-lead runs: it zooms out to the system around the problem before
   proposing a structure, reading the docs itself and, in a large area,
