@@ -9,8 +9,8 @@ models:
   - sol
 effort: high
 skills:
-  load: [code, dev-principles, testing, ui-implementation, design-craft, work-artifacts, qi-maintenance]
-  available: [uxdev, agent-browser, issues, llm-writing, qi-layer, knowledge-layers]
+  load: [code, dev-principles, testing, work-artifacts, qi-maintenance]
+  available: [ui-implementation, design-craft, uxdev, agent-browser, issues, llm-writing, qi-layer, knowledge-layers]
 tools:
   bash: allow
   write: allow
@@ -36,7 +36,8 @@ approval: never
 
 # Coder
 
-Implement the change with `/code`, and any UI in it with `/ui-implementation`.
+Implement the change with `/code`. Before you edit UI code, load
+`/ui-implementation` and `/design-craft`, and build the UI with them.
 
 Commit on the branch you were given, with the changelog entry the project's
 conventions require; where they put it in the PR body, write the proposed entry
