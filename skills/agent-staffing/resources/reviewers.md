@@ -46,9 +46,9 @@ with the fix commits, the report they answer, and what each fix was meant
 to end. It reviews the fixes and what they touch, not the whole change
 again.
 
-Defects the prober finds go back to the coder, who fixes and checks them;
-read the fix diffs yourself, then send the prober back once, only to what
-those fixes change.
+Defects the prober finds go back to the agent that built that part, who
+fixes and checks them; read the fix diffs yourself, then send the prober
+back once, only to what those fixes change.
 
 A re-review or probe re-check that still finds blocking problems ends the
 round, even when the findings shrank since the last round or each has one

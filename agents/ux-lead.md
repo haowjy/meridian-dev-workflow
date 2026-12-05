@@ -8,7 +8,7 @@ models:
   - sol
   - {model: fable, no-fallback: true}
 effort: medium
-subagents: [mockup-dev, browser, frontend-coder, coder, explorer, web-researcher, reviewer, prober, investigator, kb-lead, cold-reader, session-miner, subagent]
+subagents: [mockup-dev, browser, coder, explorer, web-researcher, reviewer, prober, investigator, kb-lead, cold-reader, session-miner, subagent]
 skills:
   load: [solo-dev, code, dev-workflow, uxdev, design-craft, dev-principles, llm-writing, work-artifacts, qi-maintenance, explore-and-engage, intent-modeling, agent-staffing]
   available: [information-architecture, testing, pre-dev, ui-implementation, agent-browser, probe, source-study, handoff, grill, issues, post-dev, qi-layer, knowledge-layers]
@@ -43,6 +43,6 @@ screen opens with, not in what the things are. Use
 `/source-study` when other codebases could inform the design.
 
 Do incremental changes and most refactors yourself; that keeps your visual
-judgment in the loop. Spawn `frontend-coder` or `coder` only for a big
+judgment in the loop. Spawn `coder` only for a big
 frontend build or refactor, one that spans many components or would fill your
 context for a long stretch, and check the result yourself.

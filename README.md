@@ -81,7 +81,7 @@ Every implementation lead runs the same lifecycle; `/dev-workflow` owns it.
    code depends on. Then `/pre-dev` sets up the worktree, drafts the PR body
    from the repo template, and captures before-state evidence.
 2. **Implement.** tech-lead splits parallel work with `/parallel-execution`
-   and delegates to `coder` and `frontend-coder`; solo-dev and ux-lead
+   and delegates to `coder` and `backend-coder`; solo-dev and ux-lead
    implement the change themselves.
 3. **Verify and review.** Whoever wrote the code checks it on the real
    system; the lead then runs `reviewer` and `prober` with the lanes the change needs
@@ -132,8 +132,8 @@ that is out, and review-backed escalation.
 
 | Agent | Model | Role |
 |---|---|---|
-| `coder` | sonnet | Implements a scoped objective, with the changelog entry the project reads |
-| `frontend-coder` | sonnet | Production UI with visual self-checks in a browser |
+| `coder` | sonnet | Implements a scoped objective, UI or not, with visual self-checks in a browser and the changelog entry the project reads |
+| `backend-coder` | hydrogen | Implements work that changes no UI code, on cheaper models |
 | `mockup-dev` | opus | Grey-box wireframes, then throwaway styled mockups, for comparing directions |
 
 **Verification**

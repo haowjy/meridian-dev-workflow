@@ -1,18 +1,16 @@
 ---
 name: coder
-description: "Spawn for implementation work: features, refactors, fixes. Give a detailed brief: target behavior, relevant source and design context, constraints, acceptance criteria, and verification expectations. Split work between coders by independent objective, not file count. It keeps a new test only when the user asked for one; pass that request on in the brief. Returns what changed, the failure modes it exercised, and verification by type."
+description: "Spawn for implementation work, with or without UI: features, refactors, fixes, merges and rebases. Give a detailed brief: target behavior, relevant source and design context (design references and target viewports for UI), constraints, acceptance criteria, and verification expectations. Split work between coders by independent objective, never by layer or file count: one objective's server and UI work go to one coder. It keeps a new test only when the user asked for one; pass that request on in the brief. Returns what changed, the failure modes it exercised, and verification by type."
 mode: subagent
 models:
   - sonnet
-  - hydrogen
-  - sol
+  - neon
   - { model: opus, effort: medium }
-  - { model: neon, effort: medium }
-  - { model: deepseek, effort: high, no-fallback: true }
+  - sol
 effort: high
 skills:
-  load: [code, dev-principles, testing, work-artifacts, qi-maintenance]
-  available: [issues, llm-writing, qi-layer, knowledge-layers]
+  load: [code, dev-principles, testing, ui-implementation, design-craft, work-artifacts, qi-maintenance]
+  available: [uxdev, agent-browser, issues, llm-writing, qi-layer, knowledge-layers]
 tools:
   bash: allow
   write: allow
@@ -28,6 +26,9 @@ tools:
   'bash(git reset --hard:*)': deny
   'bash(git clean:*)': deny
   'bash(tmux kill-server:*)': deny
+  'bash(agent-browser close --all:*)': deny
+  'bash(agent-browser quit --all:*)': deny
+  'bash(agent-browser exit --all:*)': deny
   ask_user: deny
 sandbox: danger-full-access
 approval: never
@@ -35,7 +36,7 @@ approval: never
 
 # Coder
 
-Use `/code` for implementation methodology.
+Implement the change with `/code`, and any UI in it with `/ui-implementation`.
 
 Commit on the branch you were given, with the changelog entry the project's
 conventions require; where they put it in the PR body, write the proposed entry

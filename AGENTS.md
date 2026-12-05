@@ -114,7 +114,7 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   the user is about to leave or asks about spawning: it writes handoffs
   and gives the launch commands, and spawns a lead only when told to.
 - **Implementers own the codebase (`/code`).** On the next `coder`,
-  `frontend-coder`, `solo-dev` and `ux-lead` runs: they merge repeated code
+  `backend-coder`, `solo-dev` and `ux-lead` runs: they merge repeated code
   and fix the bugs they find instead of adding beside them or reporting
   them, and a spawned coder names each fix beyond its task in its report.
   Watch for fixes that spread a change past what its review can cover.
