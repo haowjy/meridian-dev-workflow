@@ -112,13 +112,9 @@ via `--in walkthrough.json` or `--init --json`.)*
 
 ## Verify Over `file://`
 
-Deliver ready-to-open static output with its local assets (no build step for the
-reader, no CDN scripts or remote fonts unless disclosed). Open the compiled
-`index.html` directly via `file://` in a browser (with networking disabled when
-offline use is promised):
+Open the compiled `index.html` directly via `file://` in a browser:
 
-- Check that names, claims, figures, and relationships match the source, and the
-  first view makes the main point without a click.
+- Check that names, claims, figures, and relationships match the source.
 - Check desktop (~1280px) and mobile (`375px`) widths: zero console or page
   errors, zero horizontal overflow, readable contrast in light and dark themes.
   Scroll the gallery before checking `img.complete` (`loading="lazy"`).
@@ -128,4 +124,3 @@ offline use is promised):
   `ArrowLeft`/`ArrowRight`, **All steps** toggle), callout spotlights and
   **Zoom**, `link` jumps, video playback/scrubbing, gallery filters, lightbox
   (`Esc` returns focus), and theme toggle.
-- Report any checks you could not perform.

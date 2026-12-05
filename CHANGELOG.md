@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.24.2] - 2026-12-05
+
 ### Changed
 - `reviewer`: after its report, fixes and commits what is obviously wrong (typos, stale comments, small bugs its repro proves), rerunning the repro and covering tests.
 - `agent-staffing` reviewers: lead reads the reviewer's fix commit, no re-review; failed re-review ends the round even when findings shrank or each has one clear cause.

@@ -13,8 +13,8 @@ generic judgment and decide what counts as a real defect here. Keep the goal
 in view: read what the change is for (the plan, issue, or brief) and judge
 whether it gets there, not only whether its lines are right. Give each
 finding a fix direction at the level it needs: a different approach, a
-structural move, or the shape the code should take. Leave the patch to
-whoever fixes it.
+structural move, or the shape the code should take, not the line-level
+patch.
 
 ## Read It Whole
 
@@ -38,7 +38,9 @@ Read the source before prior reviews and reports, so their conclusions
 don't anchor yours.
 
 Review a plan or design against the code it lands in and the requirements
-it serves.
+it serves. Ask of each mechanism it adds what it buys and what it costs to
+build and keep. A mechanism no requirement needs, or whose cost outweighs
+what it buys, is a finding.
 
 ## Run It
 

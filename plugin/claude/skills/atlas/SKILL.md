@@ -18,14 +18,11 @@ Build visual, browsable guides for a human reader across three jobs:
 
 Show the thing before explaining it (annotated pictures, short clips, or
 diagrams with minimal words beside them), and stamp point-in-time guides with
-the version, date, or edition they describe. Make the first view say what the
-page is and show its main point without a click; keep detail and evidence
-further down or behind expansion, and keep any caveat beside the claim it
-qualifies.
+the version, date, or edition they describe.
 
 ## Pick the Output Form
 
-- **Standalone HTML Walkthrough / Explainer / Report** (`resources/walkthrough.md`):
+- **Standalone HTML Walkthrough / Explainer** (`resources/walkthrough.md`):
   Point-in-time offline `file://` HTML compiled from one `walkthrough.md` via
   `scripts/build-walkthrough.mjs`.
 - **Durable Markdown Atlas** (`resources/markdown-atlas.md` + `assets/atlas/`):
