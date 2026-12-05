@@ -13,10 +13,19 @@ For software-specific atlas config (`arrows.imports`, `Paths`, `services`,
 
 ## Build and Serve It
 
-Copy `assets/atlas/` into the project (e.g. `tools/atlas/`), unchanged, and
-follow `assets/atlas/README.md`, which holds the page format (box sections,
-items, frames, positions), config keys and check rules; `assets/atlas/example/`
-is a working toy.
+Copy `assets/atlas/` into the project (e.g. `tools/atlas/`), unchanged. Then
+write an `atlas.config.mjs` (`<config>` below) beside a folder of pages, starting
+from `assets/atlas/example/atlas.config.mjs` and its `architecture/` folder. The
+config names the pages directory, maps the viewer's colors to the project's own
+tokens, and turns on checks; drop the example's checks (`services`, `coverage`,
+`imports`, `arrows`, `screens`, `dependencies`) until the project has what they read.
+`assets/atlas/README.md` holds the page format (box sections, items, frames,
+positions), the config keys and the check rules.
+
+Fix the engine in the `/meridian-dev-workflow:atlas` skill, never in the project's copy, and copy it
+again in the same change that upgrades the skill. If the project installs this
+skill at `.mars/skills/atlas/`, `tools/atlas/check.mjs` compares the two and
+fails until they match.
 
 Serve it (`node tools/atlas/serve.mjs <config>`) and inspect every page in a
 browser at desktop and phone width: check for colliding labels, diagrams you

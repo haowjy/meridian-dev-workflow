@@ -32,9 +32,11 @@ A `<script type="text/atlas-map" data-id="...">` block defines one React Flow
 map. Use the [Markdown Atlas format](../assets/atlas/README.md#the-pages):
 one fenced Mermaid flowchart, a `:::kind` on each box, quoted arrow labels, and
 `## <box-id>` sections for what the details panel shows. In an explainer, `- Opens:` names
-another block's `data-id`, not a Markdown file. Keep the starter's map mount
-and its map ID in sync. A child map only needs a script block, not a second
-mount.
+another block's `data-id`, not a Markdown file. A child map needs only its
+script block. Where a map shows depends on the starter: in **editorial**,
+**tabbed**, **doc** and **multidoc**, a `<div class="map-frame" data-map="id">`
+shows the block whose `data-id` matches; **canvas** opens the first map block on
+the page, and **scrolly** the block with `data-id="system"`, else the first.
 
 ````html
 <script type="text/atlas-map" data-id="overview" data-title="Request path">
@@ -88,22 +90,24 @@ ID in a step or evidence entry:
   `EXPLAINER_EVIDENCE`. Give each item a title and enough context to tell
   what its image or video proves.
 
-## Refresh the Map Engine and Shared Modules
+## Refresh After the Skill Updates
 
-After changing the shared map engine or starter modules (`assets/explainer/`),
-rebuild the classic-script map bundle if the engine changed, then refresh the
-explainer's vendored files without replacing its HTML, styles, data, or media.
-`--refresh-assets` copies only the optional shared modules (`marked.min.js`,
-`explainer-base.*`, `explainer-docs.*`, `explainer-shell.*`, `explainer-media.*`)
-that the page's `index.html` references or already has in `assets/`. It also
-copies `atlas-map.css`, the map's styles. A page scaffolded before v0.25.6 doesn't
-link that file yet: add `<link rel="stylesheet" href="assets/atlas-map.css" />` to
-its `<head>` before `style.css`, or its dotted arrows draw solid.
+An explainer keeps the copies of the map engine and shared modules it was made
+with. To take a newer skill's fixes, refresh them:
 
 ```sh
-node <skill-dir>/scripts/bundle-map.mjs
 node <skill-dir>/scripts/init-explainer.mjs --refresh-assets my-explainer/
 ```
+
+It replaces the map's runtime (React, React Flow, ELK, the map bundle, and
+`atlas-map.css`, the map's styles), and the shared modules (`marked.min.js`, `explainer-base.*`, `explainer-docs.*`,
+`explainer-shell.*`, `explainer-media.*`) that the page's `index.html` uses or
+already has in `assets/`. It leaves your HTML, styles, data and media alone.
+
+If the page's `<head>` doesn't link `assets/atlas-map.css`, add
+`<link rel="stylesheet" href="assets/atlas-map.css" />` before `style.css`.
+Explainers made before the map's styles moved into that file don't link it, and
+their dotted arrows draw solid until they do.
 
 ## Verify Over `file://`
 

@@ -32,17 +32,17 @@ When adopting `assets/atlas/` as `tools/atlas/` in a software repo, these config
 keys in `atlas.config.mjs` hold the map to the source tree (full reference in
 `assets/atlas/README.md`):
 
-- `arrows: { imports: true }` — requires every solid arrow between code boxes
+- `arrows: { imports: true }`: requires every solid arrow between code boxes
   (`domain`, `feature`, `module`, `package`) to be backed by a real value import
   from the `from` box's `Paths` to the `to` box's `Paths`. Draw injected ports,
   callbacks, or type-only relations with dotted arrows (`-.->`).
-- `coverage` and `services` — fail when a matching source directory or service
+- `coverage` and `services`: fail when a matching source directory or service
   is not covered by any box's `Paths` or `Opens`.
-- `dependencies` — checks module and file import rules against the table in
+- `dependencies`: checks module and file import rules against the table in
   `dependencies.md`.
-- `stateMachines` — ensures every state machine doc matching the configured
+- `stateMachines`: ensures every state machine doc matching the configured
   pathspec is indexed and linked from a box.
-- `screens` — checks that every `Shot` image, pixel bound, `map` route, and
+- `screens`: checks that every `Shot` image, pixel bound, `map` route, and
   `code` path resolves.
 
 To migrate an older project-local copy of the engine, replace it with
