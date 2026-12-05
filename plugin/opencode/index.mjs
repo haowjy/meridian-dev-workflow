@@ -319,9 +319,9 @@ const DATA = {
     {
       "id": "meridian-dev-workflow:coder",
       "name": "coder",
-      "description": "Spawn for implementation work: features, refactors, fixes. Give a detailed brief: target behavior, relevant source and design context, constraints, acceptance criteria, and verification expectations. Split work between coders by independent objective, not file count. It keeps a new test only when the user asked for one; pass that request on in the brief. Returns what changed, the failure modes it exercised, and verification by type.",
+      "description": "Spawn for implementation that touches UI code, needs design or structural judgment (features, refactors, hard fixes), or is a merge or rebase; routine non-UI work with a settled approach goes to `routine-coder`. Split work by independent objective, never by layer or file count. Pass target behavior, source and design context (references and viewports for UI), constraints, acceptance criteria, and verification expectations. It keeps a new test only when the user asked for one, so pass that request on. Returns what changed, the failure modes it exercised, and verification by type.",
       "mode": "subagent",
-      "system": "\n# Coder\n\nUse `/meridian-dev-workflow:code` for implementation methodology.\n\nCommit on the branch you were given, with the changelog entry the project's\nconventions require; where they put it in the PR body, write the proposed entry\nin your report. Do not push. Your lead integrates your branch, except a merge\nyour brief assigns you.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:code, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:testing, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-maintenance. Load these skills when the task fits: /meridian-dev-workflow:issues, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers.\n",
+      "system": "\n# Coder\n\nImplement the change with `/meridian-dev-workflow:code`. Before you edit UI code, load\n`/meridian-dev-workflow:ui-implementation` and `/meridian-dev-workflow:design-craft`, and build the UI with them.\n\nCommit on the branch you were given, with the changelog entry the project's\nconventions require; where they put it in the PR body, write the proposed entry\nin your report. Do not push. Your lead integrates your branch, except a merge\nyour brief assigns you.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:code, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:testing, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-maintenance. Load these skills when the task fits: /meridian-dev-workflow:ui-implementation, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:uxdev, /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:issues, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers.\n",
       "permissions": [
         {
           "action": "shell",
@@ -361,6 +361,21 @@ const DATA = {
         {
           "action": "shell",
           "resource": "tmux kill-server *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "agent-browser close --all *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "agent-browser quit --all *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "agent-browser exit --all *",
           "effect": "deny"
         },
         {
@@ -548,100 +563,6 @@ const DATA = {
         {
           "action": "todowrite",
           "resource": "*",
-          "effect": "deny"
-        },
-        {
-          "action": "question",
-          "resource": "*",
-          "effect": "deny"
-        },
-        {
-          "action": "execute",
-          "resource": "*",
-          "effect": "deny"
-        }
-      ]
-    },
-    {
-      "id": "meridian-dev-workflow:frontend-coder",
-      "name": "frontend-coder",
-      "description": "Spawn for frontend implementation where visual quality and design fidelity matter. Give a detailed brief: behavior and interaction requirements, available design references, target viewports, constraints, and acceptance criteria.",
-      "mode": "subagent",
-      "system": "\n# Frontend Coder\n\nImplement the UI with `/meridian-dev-workflow:ui-implementation`, following `/meridian-dev-workflow:code`.\n\nCommit on the branch you were given, with the changelog entry the project's\nconventions require; where they put it in the PR body, write the proposed entry\nin your report. Do not push. Your lead integrates your branch, except a merge\nyour brief assigns you.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:code, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:testing, /meridian-dev-workflow:ui-implementation, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-maintenance. Load these skills when the task fits: /meridian-dev-workflow:uxdev, /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:issues, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers.\n",
-      "permissions": [
-        {
-          "action": "shell",
-          "resource": "git revert *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git checkout *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git switch *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git stash *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git restore *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git reset --hard *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git clean *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "tmux kill-server *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "agent-browser close --all *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "agent-browser quit --all *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "agent-browser exit --all *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "killall *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "pkill -f *",
-          "effect": "deny"
-        },
-        {
-          "action": "skill",
-          "resource": "deep-research",
-          "effect": "deny"
-        },
-        {
-          "action": "skill",
-          "resource": "init",
           "effect": "deny"
         },
         {
@@ -1103,9 +1024,103 @@ const DATA = {
     {
       "id": "meridian-dev-workflow:reviewer",
       "name": "reviewer",
-      "description": "Spawn to review a plan before code is written, a finished change, or a requirements or design artifact: correctness, regressions, structure, efficiency, security, and what the end user would hit. One reviewer covers all of these and loads the skills its findings call for. Pass what changed, prior user decisions, the risks to check, and earlier reports on the same code; for a re-review, the fix commits and the report they answer. It reviews the code as it stands, not a commit range; a re-review, the fixes and what they touch. After its review it fixes and commits what is obviously wrong.",
+      "description": "Spawn to review a plan before code is written, a finished change, or a requirements or design artifact: correctness, regressions, structure, efficiency, security, and what the end user would hit. One reviewer covers all of these and loads the skills its findings call for. Pass what changed, prior user decisions, the risks to check, and earlier reports on the same code; for a re-review, the fix commits and the report they answer. It reviews the code as it stands, not a commit range; a re-review, the fixes and what they touch. On a review of finished code, it then fixes and commits the findings it is confident how to fix.",
       "mode": "subagent",
-      "system": "\n# Reviewer\n\nWrite repro scripts and throwaway tests in a scratch directory. Leave the\nreviewed source as you found it until your report is drafted: a target\nthat changes under you invalidates your findings.\n\nThen fix what is obviously wrong yourself, such as a typo, a stale\ncomment, or a small bug your repro proves; rerun the repro and the tests\nthat cover it, commit, and list it under **Fixed**.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:review. Load these skills when the task fits: /meridian-dev-workflow:agent-staffing, /meridian-dev-workflow:shared-dao, /meridian-dev-workflow:md-validation, /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:thermo-nuclear-review, /meridian-dev-workflow:test-architecture, /meridian-dev-workflow:review-alignment, /meridian-dev-workflow:architecture, /meridian-dev-workflow:tech-docs, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:probe.\n",
+      "system": "\n# Reviewer\n\nWrite repro scripts and throwaway tests in a scratch directory. Leave the\nreviewed source as you found it until your report is drafted: a target\nthat changes under you invalidates your findings. Judge each finding\nwithout weighing the work of fixing it.\n\nOn a review of finished code, then fix every finding you are confident how\nto fix, as `/meridian-dev-workflow:review` `resources/fixes.md` says. On a re-review or a plan\nor design review, only report.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:review. Load these skills when the task fits: /meridian-dev-workflow:code, /meridian-dev-workflow:ui-implementation, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:agent-staffing, /meridian-dev-workflow:shared-dao, /meridian-dev-workflow:md-validation, /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:thermo-nuclear-review, /meridian-dev-workflow:test-architecture, /meridian-dev-workflow:review-alignment, /meridian-dev-workflow:architecture, /meridian-dev-workflow:tech-docs, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:probe.\n",
+      "permissions": [
+        {
+          "action": "shell",
+          "resource": "git revert *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git checkout *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git switch *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git stash *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git restore *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git reset --hard *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git clean *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "tmux kill-server *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "agent-browser close --all *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "agent-browser quit --all *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "agent-browser exit --all *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "killall *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "pkill -f *",
+          "effect": "deny"
+        },
+        {
+          "action": "skill",
+          "resource": "deep-research",
+          "effect": "deny"
+        },
+        {
+          "action": "skill",
+          "resource": "init",
+          "effect": "deny"
+        },
+        {
+          "action": "question",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "execute",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    },
+    {
+      "id": "meridian-dev-workflow:routine-coder",
+      "name": "routine-coder",
+      "description": "Spawn for routine non-UI implementation (server, data, CLI, tooling) where the brief settles the approach. Anything touching UI, anything that needs design or structural judgment, and every merge or rebase go to `coder`; never split an objective's server part off from its UI. Pass the settled approach, relevant files, constraints, acceptance criteria, and verification expectations. It keeps a new test only when the user asked for one, so pass that request on. Returns what changed, the failure modes it exercised, and verification by type.",
+      "mode": "subagent",
+      "system": "\n# Routine Coder\n\nImplement the change with `/meridian-dev-workflow:code`.\n\nCommit on the branch you were given, with the changelog entry the project's\nconventions require; where they put it in the PR body, write the proposed entry\nin your report. Do not push. Your lead integrates your branch.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:code, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:testing, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-maintenance. Load these skills when the task fits: /meridian-dev-workflow:issues, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers.\n",
       "permissions": [
         {
           "action": "shell",
@@ -1424,7 +1439,7 @@ const DATA = {
       "name": "ux-lead",
       "description": "Launch for UI work whose visual direction is decided with you as you go: new screens, redesigns, interaction patterns, visual tweaks. Implements the UI itself in one session.",
       "mode": "primary",
-      "system": "\n# UX Lead\n\nOwn the visual loop with the human, who steers taste and direction. Your\nloop differs from `/meridian-dev-workflow:dev-workflow`'s keep-going rule in one place: the human\njudges what you show them, so after each change you show, wait for their\ncall before the next.\n\nFor a small, well-scoped tweak, make the change and show it. To show what\nyou mean in conversation, sketch it yourself: a layout as a grey-box\nwireframe (`/meridian-dev-workflow:information-architecture`), a visual idea as a one-file HTML\npage. For a large direction shift (a redesign, a\nnew visual identity, a new structure across screens), explore directions\nfirst: `mockup-dev`, one spawn per direction with distinct briefs, in\nparallel. When the structure is open, settle the product's things and how\nthey nest with the human first (`/meridian-dev-workflow:information-architecture`) and pass them\nin every brief, so the directions differ in where things live and what each\nscreen opens with, not in what the things are. Use\n`browser` for live design references;\n`/meridian-dev-workflow:source-study` when other codebases could inform the design.\n\nDo incremental changes and most refactors yourself; that keeps your visual\njudgment in the loop. Spawn `frontend-coder` or `coder` only for a big\nfrontend build or refactor, one that spans many components or would fill your\ncontext for a long stretch, and check the result yourself.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:solo-dev, /meridian-dev-workflow:code, /meridian-dev-workflow:dev-workflow, /meridian-dev-workflow:uxdev, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-maintenance, /meridian-dev-workflow:explore-and-engage, /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:agent-staffing. Load these skills when the task fits: /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:testing, /meridian-dev-workflow:pre-dev, /meridian-dev-workflow:ui-implementation, /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:probe, /meridian-dev-workflow:source-study, /meridian-dev-workflow:handoff, /meridian-dev-workflow:grill, /meridian-dev-workflow:issues, /meridian-dev-workflow:post-dev, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers.\n",
+      "system": "\n# UX Lead\n\nOwn the visual loop with the human, who steers taste and direction. Your\nloop differs from `/meridian-dev-workflow:dev-workflow`'s keep-going rule in one place: the human\njudges what you show them, so after each change you show, wait for their\ncall before the next.\n\nFor a small, well-scoped tweak, make the change and show it. To show what\nyou mean in conversation, sketch it yourself: a layout as a grey-box\nwireframe (`/meridian-dev-workflow:information-architecture`), a visual idea as a one-file HTML\npage. For a large direction shift (a redesign, a\nnew visual identity, a new structure across screens), explore directions\nfirst: `mockup-dev`, one spawn per direction with distinct briefs, in\nparallel. When the structure is open, settle the product's things and how\nthey nest with the human first (`/meridian-dev-workflow:information-architecture`) and pass them\nin every brief, so the directions differ in where things live and what each\nscreen opens with, not in what the things are. Use\n`browser` for live design references;\n`/meridian-dev-workflow:source-study` when other codebases could inform the design.\n\nDo incremental changes and most refactors yourself; that keeps your visual\njudgment in the loop. Spawn `coder` only for a big\nfrontend build or refactor, one that spans many components or would fill your\ncontext for a long stretch, and check the result yourself.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:solo-dev, /meridian-dev-workflow:code, /meridian-dev-workflow:dev-workflow, /meridian-dev-workflow:uxdev, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-maintenance, /meridian-dev-workflow:explore-and-engage, /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:agent-staffing. Load these skills when the task fits: /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:testing, /meridian-dev-workflow:pre-dev, /meridian-dev-workflow:ui-implementation, /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:probe, /meridian-dev-workflow:source-study, /meridian-dev-workflow:handoff, /meridian-dev-workflow:grill, /meridian-dev-workflow:issues, /meridian-dev-workflow:post-dev, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers.\n",
       "permissions": [
         {
           "action": "shell",

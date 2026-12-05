@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.25.0] - 2026-12-05
+
 ### Changed
 - `coder`: now the one implementer for any change, UI or not; absorbs `frontend-coder` (`ui-implementation`, `design-craft` now `available`, loaded before editing UI code; browser-close denies). Models: opus, neon, sol, hydrogen; astra on request. Only models strong at UI. Split by objective, never by layer. Leads defaulted to `coder` for UI work anyway.
 - `tech-lead`: `subagents` swap `frontend-coder` for `routine-coder`; `ux-lead` drops `frontend-coder` (builds whole changes itself or via `coder`, no layer split).

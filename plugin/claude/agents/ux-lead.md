@@ -39,7 +39,7 @@ screen opens with, not in what the things are. Use
 `/meridian-dev-workflow:source-study` when other codebases could inform the design.
 
 Do incremental changes and most refactors yourself; that keeps your visual
-judgment in the loop. Spawn `frontend-coder` or `coder` only for a big
+judgment in the loop. Spawn `coder` only for a big
 frontend build or refactor, one that spans many components or would fill your
 context for a long stretch, and check the result yourself.
 

@@ -6,22 +6,21 @@ relationship map is software or a codebase.
 ## Explaining Code Mechanics (Standalone Walkthrough)
 
 - **Stamp the commit:** Show the branch and short commit SHA (e.g.
-  `main @ 5f63f868bb`) in the `stamp` frontmatter field so readers know
-  exactly what code the explainer describes.
+  `main @ 5f63f868bb`) on the page so readers know exactly what code
+  the explainer describes.
 - **Start from what the user sees, then drop to the code:** Put the user-facing
   step sequence (screenshots with callout overlays and short MP4 clips) beside
-  or before internal module maps. Link steps to map boxes with
-  `link=<map-id>/<box-id>` so a reader can jump from a UI action to the
-  component or server handler behind it.
-- **Reuse existing Markdown Atlas pages:** Point `:::map id=... page=<relative/atlas.md>`
-  straight at the repo's `.context/system-architecture/` page to compile its
-  diagram, inspectors, and `- Opens:` drill-down tree automatically.
-- **Code references on callouts and inspectors:** Populate `code` on `screens`
+  or before internal module maps. Use a step's map link to jump from a UI
+  action to the component or server handler behind it.
+- **Reuse existing Markdown Atlas pages:** Copy the Mermaid and the box
+  sections into [map blocks](walkthrough.md#write-maps-in-html), then change
+  `- Opens:` links to the embedded child map IDs.
+- **Code references on callouts and boxes:** Populate `code` on `screens`
   manifest regions (`resources/media.md`) and `- Paths:` lines with backticked
   repo paths in a box's `## id` section, verified against the current tree.
 - **State machines from source:** Draw every state, transition, and failure exit
   that exists in the code (not an idealized version). Put short transition names
-  on arrows and conditions/guards in a companion table or inspector
+  on arrows and conditions/guards in a table under the diagram
   (`resources/diagrams.md`).
 - **Mock or fast local backends for video:** Record with `agent-browser` against
   a mock or fast local backend so clips stay crisp and repeatable, then prepare

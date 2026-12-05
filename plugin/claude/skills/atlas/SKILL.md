@@ -14,7 +14,7 @@ Build visual, browsable guides for a human reader across three jobs:
 - **Explanations** — start from what the reader already knows, show the real
   thing, then explain why it works that way.
 - **Relationship maps** — who or what connects to what and how: a system's
-  parts, a story's characters, an organisation, a family, or ideas.
+  parts, a story's characters, an organization, a family, or ideas.
 
 Show the thing before explaining it (annotated pictures, short clips, or
 diagrams with minimal words beside them), and stamp point-in-time guides with
@@ -23,11 +23,15 @@ the version, date, or edition they describe.
 ## Pick the Output Form
 
 - **Standalone HTML Walkthrough / Explainer** (`resources/walkthrough.md`):
-  Point-in-time offline `file://` HTML compiled from one `walkthrough.md` via
-  `scripts/build-walkthrough.mjs`.
+  Copy an `editorial`, `tabbed`, `canvas`, `scrolly`, `doc`, or `multidoc`
+  starter with `scripts/init-explainer.mjs`, then edit it directly. Opens
+  offline over `file://`; React Flow maps use `<script type="text/atlas-map">`
+  blocks.
 - **Durable Markdown Atlas** (`resources/markdown-atlas.md` + `assets/atlas/`):
   Markdown pages with one Mermaid diagram each, living beside what they
-  describe when people or agents will keep editing them over time.
+  describe when people or agents will keep editing them over time. A page
+  much past a dozen or so boxes usually reads better split: a box that opens
+  its own page, rather than one huge diagram.
 - **Making media** (`resources/media.md` + `scripts/`): `screens.json` region
   manifests, web capture (`capture-regions.mjs`), image callout baking
   (`annotate-image.mjs`), and video prep (`prep-video.mjs`).
