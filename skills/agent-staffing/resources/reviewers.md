@@ -39,9 +39,10 @@ question about what the feature should do goes to the user.
 
 Each fix is committed, the tests that cover it rerun, and the fix checked on the real
 system, on what it changes and the screens or commands next to it. Read
-small fixes yourself, including the reviewer's own fix commit; neither
-gets a re-review. Send fixes that restructure code or change behavior
-to one re-review, all fixes from the report together: a `reviewer` briefed
+small fixes yourself, the reviewer's own included; they get no re-review.
+Send fixes that restructure code or change behavior, the reviewer's own
+included, to one re-review, all fixes from the report together: a fresh
+`reviewer` briefed
 with the fix commits, the report they answer, and what each fix was meant
 to end. It reviews the fixes and what they touch, not the whole change
 again.

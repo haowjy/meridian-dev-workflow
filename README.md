@@ -140,7 +140,7 @@ that is out, and review-backed escalation.
 
 | Agent | Model | Role |
 |---|---|---|
-| `reviewer` | opus | Finds risks in a commit: correctness, maintainability, efficiency, security. Fixes what is obviously wrong; reports the rest |
+| `reviewer` | opus | Finds risks in a commit: correctness, maintainability, efficiency, security. Fixes every finding it is confident about; reports the rest |
 | `prober` | luna | Runtime evidence: exercises workflows, reproduces bugs, runs feasibility spikes |
 | `investigator` | luna | Root cause of broken behavior; fixes only when the brief assigns it |
 

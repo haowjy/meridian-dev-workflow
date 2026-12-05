@@ -7,7 +7,9 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Changed
 - `coder`: now the one implementer for any change, UI or not; absorbs `frontend-coder` (`ui-implementation`, `design-craft` now `available`, loaded before editing UI code; browser-close denies). Models: opus, neon, sol, hydrogen; astra on request. Only models strong at UI. Split by objective, never by layer. Leads defaulted to `coder` for UI work anyway.
 - `tech-lead`: `subagents` swap `frontend-coder` for `routine-coder`; `ux-lead` drops `frontend-coder` (builds whole changes itself or via `coder`, no layer split).
-- `agent-staffing` reviewers: prober defects go back to the agent that built that part, not to `coder`.
+- `agent-staffing` reviewers: prober defects go back to the agent that built that part, not to `coder`; the reviewer's larger fixes get the one re-review by a fresh `reviewer`.
+- `reviewer`: fixes every finding it is confident how to fix, not only obvious ones (an unwanted fix costs a revert, an unfixed one a round); gains `write`/`edit` and `available` skills for fixing (`code`, `testing`, `diagnose`, `ui-implementation`, `design-craft`, `agent-browser`).
+- `review`: new `resources/fixes.md`: which skills to load for which fix, what stays in the report (product questions, redesign-level structure).
 
 ### Added
 - `routine-coder`: routine non-UI work where the brief settles the approach, on cheaper models (hydrogen, terra, luna, deepseek). Merges stay with `coder`.
