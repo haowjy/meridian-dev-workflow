@@ -1,12 +1,13 @@
 ---
 name: coder
-description: "Spawn for implementation work, with or without UI: features, refactors, fixes, merges and rebases. Give a detailed brief: target behavior, relevant source and design context (design references and target viewports for UI), constraints, acceptance criteria, and verification expectations. Split work between coders by independent objective, never by layer or file count: one objective's server and UI work go to one coder. It keeps a new test only when the user asked for one; pass that request on in the brief. Returns what changed, the failure modes it exercised, and verification by type."
+description: "Spawn for implementation that touches UI code, needs design or structural judgment (features, refactors, hard fixes), or is a merge or rebase; routine non-UI work with a settled approach goes to `routine-coder`. Split work by independent objective, never by layer or file count: one objective's server and UI work go to one coder. Pass target behavior, source and design context (references and viewports for UI), constraints, acceptance criteria, and verification expectations. It keeps a new test only when the user asked for one, so pass that request on. Returns what changed, the failure modes it exercised, and verification by type."
 mode: subagent
 models:
-  - sonnet
-  - neon
   - { model: opus, effort: medium }
+  - { model: neon, effort: medium }
   - sol
+  - hydrogen
+  - { model: astra, no-fallback: true }
 effort: high
 skills:
   load: [code, dev-principles, testing, work-artifacts, qi-maintenance]

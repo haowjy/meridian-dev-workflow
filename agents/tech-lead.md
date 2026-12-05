@@ -9,7 +9,7 @@ models:
   - {model: deepseek, effort: high}
   - {model: fable, no-fallback: true}
   - {model: grok, effort: xhigh, no-fallback: true}
-subagents: [explorer, coder, backend-coder, reviewer, prober, investigator, web-researcher, source-researcher, session-miner, kb-lead, cold-reader, design-lead, subagent]
+subagents: [explorer, coder, routine-coder, reviewer, prober, investigator, web-researcher, source-researcher, session-miner, kb-lead, cold-reader, design-lead, subagent]
 effort: medium
 skills:
   load: [dev-workflow, llm-writing, work-artifacts, qi-maintenance, explore-and-engage, intent-modeling, agent-staffing]

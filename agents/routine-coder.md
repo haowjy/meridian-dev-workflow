@@ -1,12 +1,12 @@
 ---
-name: backend-coder
-description: "Spawn for implementation work that changes no UI code (server, data, CLI, tooling), on cheaper models than `coder`. Work that includes any UI code, and every merge and rebase, goes to `coder`. Give a detailed brief: target behavior, relevant source and design context, constraints, acceptance criteria, and verification expectations. An objective that also changes UI goes whole to `coder`; never split off its server part for this agent. It keeps a new test only when the user asked for one; pass that request on in the brief. Returns what changed, the failure modes it exercised, and verification by type."
+name: routine-coder
+description: "Spawn for routine non-UI implementation (server, data, CLI, tooling) where the brief settles the approach. Anything touching UI, hard work, and every merge or rebase go to `coder`; never split an objective's server part off from its UI. Pass the settled approach, relevant files, constraints, acceptance criteria, and verification expectations. It keeps a new test only when the user asked for one, so pass that request on. Returns what changed, the failure modes it exercised, and verification by type."
 mode: subagent
 models:
   - hydrogen
   - terra
   - luna
-  - { model: deepseek, effort: high, no-fallback: true }
+  - { model: deepseek, no-fallback: true }
 effort: high
 skills:
   load: [code, dev-principles, testing, work-artifacts, qi-maintenance]
@@ -31,9 +31,9 @@ sandbox: danger-full-access
 approval: never
 ---
 
-# Backend Coder
+# Routine Coder
 
-Use `/code` for implementation methodology.
+Implement the change with `/code`.
 
 Commit on the branch you were given, with the changelog entry the project's
 conventions require; where they put it in the PR body, write the proposed entry

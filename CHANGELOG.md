@@ -5,15 +5,15 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
-- `coder`: now the one implementer for any change, UI or not; absorbs `frontend-coder` (`ui-implementation`, `design-craft` now `available`, loaded before editing UI code; browser-close denies). Models: sonnet, neon, opus, sol: only models strong at both UI and backend. Split by objective, never by layer. Leads defaulted to `coder` for UI work anyway.
-- `tech-lead`: `subagents` swap `frontend-coder` for `backend-coder`; `ux-lead` drops `frontend-coder` (builds whole changes itself or via `coder`, no layer split).
+- `coder`: now the one implementer for any change, UI or not; absorbs `frontend-coder` (`ui-implementation`, `design-craft` now `available`, loaded before editing UI code; browser-close denies). Models: opus, neon, sol, hydrogen; astra on request. Only models strong at UI. Split by objective, never by layer. Leads defaulted to `coder` for UI work anyway.
+- `tech-lead`: `subagents` swap `frontend-coder` for `routine-coder`; `ux-lead` drops `frontend-coder` (builds whole changes itself or via `coder`, no layer split).
 - `agent-staffing` reviewers: prober defects go back to the agent that built that part, not to `coder`.
 
 ### Added
-- `backend-coder`: work with no UI code on cheaper models (hydrogen, terra, luna, deepseek). Merges stay with `coder`.
+- `routine-coder`: routine non-UI work where the brief settles the approach, on cheaper models (hydrogen, terra, luna, deepseek). Merges stay with `coder`.
 
 ### Removed
-- `frontend-coder`: merged into `coder`. Delete `[agents.frontend-coder]` config; check any `[agents.coder]` pin names a model strong at UI (sonnet, neon, opus, sol), and move a cheaper pin to `[agents.backend-coder]`.
+- `frontend-coder`: merged into `coder`. Delete `[agents.frontend-coder]` config; check any `[agents.coder]` pin names a model in its new list (opus, neon, sol, hydrogen, astra), and move a cheaper pin to `[agents.routine-coder]`.
 
 ## [0.24.2] - 2026-12-05
 
