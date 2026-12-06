@@ -48,11 +48,12 @@ Each fix is committed, the tests that cover it rerun, and the fix checked on the
 system, on what it changes and the screens or commands next to it. Read
 small fixes yourself, the reviewer's own included; they get no re-review.
 Send fixes that restructure code or change behavior to one re-review, all
-fixes from the report together: a fresh `reviewer` on a lab other than the
-first review's (pick `-m` from `meridian spawn subagents reviewer` when the
-default would repeat that lab), briefed with the fix commits, the report they
-answer, and what each fix was meant to end. It reviews the fixes and what
-they touch, not the whole change again.
+fixes from the report together: a fresh `reviewer`, briefed with the fix
+commits, the report they answer, and what each fix was meant to end. It
+reviews the fixes and what they touch, not the whole change again. When the
+fixes reshape the change, or the first review missed a kind of problem it
+should have caught, put the re-review on a different lab from the first
+(`-m` from `meridian spawn subagents reviewer`).
 
 Defects the prober finds go back to the agent that built that part, who
 fixes and checks them; read the fix diffs yourself, then send the prober

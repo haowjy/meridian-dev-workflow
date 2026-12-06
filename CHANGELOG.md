@@ -3,6 +3,8 @@
 Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/). Versions before 0.0.14 in git history only.
 
 ## [Unreleased]
+
+## [0.26.3] - 2026-12-06
 - `agent-staffing`: a re-review moves to a different lab only when the fixes reshape the change or the first review missed a kind of problem, not every time.
 
 ## [0.26.2] - 2026-12-06
