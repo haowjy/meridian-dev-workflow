@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.26.0] - 2026-12-06
+
 ### Added
 - `simplify-audit`: mode-shift skill replacing `thermo-nuclear-review`. Shared lenses in `SKILL.md` (user surface/concept, monkeypatches/rule sprawl, obsolete weight, code-judo/data/one-path, evidence-backed cost, no clever-compression); reviewer rubric in `resources/review-rubric.md`; lead path adds report-only second-family reviewer (`/agent-staffing`) and act/recommend/escalate split. `available` on leads, `reviewer`, `investigator`.
 

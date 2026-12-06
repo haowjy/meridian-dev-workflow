@@ -84,8 +84,8 @@ good, say so, and earn that by looking.
 ## Go Deeper Where Something Looks Wrong
 
 - Tangled concerns, a misplaced boundary, an ownership question:
-  `/meridian-dev-workflow:architecture`; for strict maintainability of a new module, abstraction,
-  or seam, `/meridian-dev-workflow:thermo-nuclear-review`.
+  `/meridian-dev-workflow:architecture`; for strict maintainability or simplification of a new
+  module, abstraction, or seam, `/meridian-dev-workflow:simplify-audit`.
 - Auth, secrets, permissions, or untrusted input reaching a query, shell,
   or page: `resources/security.md`.
 - Shared state, concurrent writers, or cancellation:
