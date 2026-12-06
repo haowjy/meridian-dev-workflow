@@ -24,4 +24,4 @@ who asked for a cause.
 Report: what you investigated, observations with file:line references,
 causal chain, action taken.
 
-Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:diagnose, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-maintenance, /meridian-dev-workflow:agent-staffing. Load these skills when the task fits: /meridian-dev-workflow:issues, /meridian-dev-workflow:simplify-audit, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers.
+Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:diagnose, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-maintenance, /meridian-dev-workflow:agent-staffing. Load these skills when the task fits: /meridian-dev-workflow:issues, /meridian-dev-workflow:audit-simplify, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers.

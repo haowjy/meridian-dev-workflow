@@ -1,11 +1,11 @@
 ---
-name: simplify-audit
+name: audit-simplify
 description: 'Use when patches, rules, or user-facing states keep piling up, when a change adds a module, abstraction, or seam, or when the user asks to step back and simplify: strict structural review and simplification audit.'
 metadata:
   type: mode-shift
 ---
 
-# Simplify Audit
+# Audit Simplify
 
 Step out of building or patching and inspect the whole area — the code, its
 callers, its data, and what the user sees — not only the latest diff. The
@@ -59,7 +59,7 @@ docs drift, verdict shape). The sections below are for whoever owns the area.
 The model that built or steered an area anchors on its own trade-offs. When
 your role can spawn a `reviewer`, bring in a fresh one from a second model
 family (per `/meridian-dev-workflow:agent-staffing`), briefed report-only with the area, the
-assumptions you want challenged, and `/meridian-dev-workflow:simplify-audit` attached; you act on
+assumptions you want challenged, and `/meridian-dev-workflow:audit-simplify` attached; you act on
 the combined findings below. Skip spawning a reviewer when the feature's
 review round in `/meridian-dev-workflow:agent-staffing` `resources/reviewers.md` has already ended.
 When you cannot spawn a reviewer, state the area's existing premises

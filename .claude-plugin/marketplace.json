@@ -1,7 +1,8 @@
 {
   "name": "meridian-dev-workflow",
   "owner": {
-    "name": "meridian-dev-workflow"
+    "name": "Jimmy Yao",
+    "email": "dev.jimm.py@gmail.com"
   },
   "plugins": [
     {

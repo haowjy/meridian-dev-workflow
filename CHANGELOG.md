@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.26.1] - 2026-12-06
+
 ### Changed
 - Rename `simplify-audit` → `audit-simplify` (beats Claude Code's built-in `/simplify` on tab-complete via `/au<Tab>`).
 - `mars.toml`: set `[package].authors`.

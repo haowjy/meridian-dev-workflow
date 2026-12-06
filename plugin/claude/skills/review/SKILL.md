@@ -85,7 +85,7 @@ good, say so, and earn that by looking.
 
 - Tangled concerns, a misplaced boundary, an ownership question:
   `/meridian-dev-workflow:architecture`; for strict maintainability or simplification of a new
-  module, abstraction, or seam, `/meridian-dev-workflow:simplify-audit`.
+  module, abstraction, or seam, `/meridian-dev-workflow:audit-simplify`.
 - Auth, secrets, permissions, or untrusted input reaching a query, shell,
   or page: `resources/security.md`.
 - Shared state, concurrent writers, or cancellation:
