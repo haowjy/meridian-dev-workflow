@@ -3,6 +3,7 @@
 Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/). Versions before 0.0.14 in git history only.
 
 ## [Unreleased]
+- `agent-staffing`: a re-review moves to a different lab only when the fixes reshape the change or the first review missed a kind of problem, not every time.
 
 ## [0.26.2] - 2026-12-06
 - reviewer, design-lead: `cross-family: lab`. Spawned from a session on a model from the same lab as their default (an Opus lead, for reviewer), they run on their first backup from another lab, usually neon. Needs Mars 0.46.0 and a Meridian that passes the spawner's model; older versions ignore the key and run the default.
