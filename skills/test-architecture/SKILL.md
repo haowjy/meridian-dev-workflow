@@ -26,6 +26,6 @@ Each finding: what (file paths, line ranges), why it matters (what change is har
 
 Prioritize by structural cost: flaky > implementation-pinned > deletion targets > mock rot > sprawl > fixtures.
 
-When production code has testability problems, flag them but hand off to `/thermo-nuclear-review`; your focus is the test code.
+When production code has testability problems, flag them but hand off to `/simplify-audit`; your focus is the test code.
 
 Load `resources/smells.md` for detailed smell catalogs and examples.

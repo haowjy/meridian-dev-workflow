@@ -23,7 +23,7 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
 ## Watching
 
 - **Reviewers and coders judge by the project's own rules (`/review`,
-  `/dev-principles`, `/thermo-nuclear-review`).** On the next Flow review
+  `/dev-principles`, `/simplify-audit`).** On the next Flow review
   (or any repo whose `AGENTS.md` accepts rare edge cases or timing races):
   the reviewer still looks for races and security bugs where the code
   touches them, grades severity by the project's rules and stakes (leaving
@@ -82,7 +82,7 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   for a small local change.
 - **One reviewer, one round, one probe per feature.** On the next lead run
   that builds a feature in phases or part PRs: one code review of the whole
-  feature, not one per part; the reviewer loads `/thermo-nuclear-review` or
+  feature, not one per part; the reviewer loads `/simplify-audit` or
   `/architecture` on its own when structure looks wrong, and still reports
   structure findings; blocking structure findings and shared causes go to
   `design-lead` instead of a second round; the re-review stays on the
@@ -127,6 +127,19 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   instead of probing again; the full suite runs on the commit sent to
   review and the commit shipped, and a review fix reruns only its tests;
   `/post-dev` catches user docs the change made stale.
+- **Simplification audits (`/simplify-audit`).** On the next runs where a
+  user invokes `/simplify-audit`, a lead loads it after patches or states
+  pile up, or a reviewer/design-review loads it for structural scrutiny:
+  leads audit user surface/concept and code/data workarounds, spawn a
+  report-only `reviewer` from a second model family (`/agent-staffing`),
+  do/delegate code-only cuts directly, send new boundaries/data models to
+  `design-lead`, and bring user-facing cuts as recommendations; reviewers
+  stop at the role line, open `resources/review-rubric.md`, and keep
+  user-facing cuts as recommendations rather than silent edits or blockers.
+  Watch for leads changing user-visible behavior without asking, stopping at
+  a list of code-only refactors without doing them, running an extra reviewer
+  after a review round ended, or `reviewer`/`investigator` editing code from
+  the Act section.
 - **PR media goes up with `gh --attach` (`/agent-browser`, `/dev-workflow`
   ship).** On the next PR with visible changes: screenshots, plus one short
   video of the main flow from the browser run that showed it works, are

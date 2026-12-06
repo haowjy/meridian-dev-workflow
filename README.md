@@ -162,7 +162,7 @@ decisions), `kb-lead` (knowledge capture), `kb-maintainer` (doc structure),
 
 | Skill | What it covers |
 |---|---|
-| `pre-dev` | Before the first edit: thermo review of the plan, worktree, PR body draft, before-state evidence |
+| `pre-dev` | Before the first edit: worktree, PR body draft, before-state evidence |
 | `solo-dev` | Single-session implementation: when to review and probe, verification, when to stop patching |
 | `parallel-execution` | DAG planning, worktree lanes, merge and verify, phase gates |
 | `dev-workflow` | Commits, opening PRs, branch cleanup |
@@ -187,7 +187,7 @@ decisions), `kb-lead` (knowledge capture), `kb-maintainer` (doc structure),
 | Skill | What it covers |
 |---|---|
 | `review` | Base review method: code as it stands, standards and design, maintainability, efficiency, redesign escalation |
-| `thermo-nuclear-review` | Strict maintainability: the code-judo move that makes a change, a plan, or the system around it dramatically simpler |
+| `simplify-audit` | Simplification audit and strict structural review: step back to concept, user surface, workarounds, obsolete weight, and model/module shape, with cross-model check and review rubric |
 | `test-architecture` | Tests that pin implementation, mock rot, sprawl worth deleting |
 | `review-alignment` | Systematic check that one artifact matches another |
 

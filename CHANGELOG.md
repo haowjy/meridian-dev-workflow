@@ -4,6 +4,16 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+- `simplify-audit`: mode-shift skill replacing `thermo-nuclear-review`. Shared lenses in `SKILL.md` (user surface/concept, monkeypatches/rule sprawl, obsolete weight, code-judo/data/one-path, evidence-backed cost, no clever-compression); reviewer rubric in `resources/review-rubric.md`; lead path adds report-only second-family reviewer (`/agent-staffing`) and act/recommend/escalate split. `available` on leads, `reviewer`, `investigator`.
+
+### Changed
+- `agent-staffing`: cross-model rule picks first non-matching-family alternative, skipping on-request entries; design reviews (`resources/reviewers.md`) also challenge simplicity and enabling refactors (`/simplify-audit`).
+- `review`, `diagnose`, `test-architecture`, `README.md`: point to `/simplify-audit` instead of `/thermo-nuclear-review`.
+
+### Removed
+- `thermo-nuclear-review`: merged into `simplify-audit`.
+
 ## [0.25.1] - 2026-12-05
 
 ### Changed
