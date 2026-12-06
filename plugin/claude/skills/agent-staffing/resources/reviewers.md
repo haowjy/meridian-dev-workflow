@@ -11,11 +11,18 @@ its fixes, and the runtime check.
 
 ## Who Reviews
 
-- One `reviewer` for the code. It reviews everything about the change and
-  loads the skills its findings call for. Brief it with what the feature is
-  for, what the user decided or chose not to guard, where the change landed,
-  the risks you see, and the earlier review reports on the same code, so it
-  can tell a recurring concern from a new one.
+- One `reviewer` is the default. Its `cross-family` default already puts it
+  on a different lab from the lead. It reviews everything about the change
+  and loads the skills its findings call for. Brief it with what the feature
+  is for, what the user decided or chose not to guard, where the change
+  landed, the risks you see, and the earlier review reports on the same code,
+  so it can tell a recurring concern from a new one.
+- Add a second `reviewer` when the stakes earn its cost: a design, a
+  structural change, or a large or risky change. Reviewers started together
+  each get `-m` from a different lab (for example, `opus` and `neon`), chosen
+  from `meridian spawn subagents reviewer`: `cross-family` compares only
+  against the spawner, so without `-m` parallel reviewers land on the same
+  model.
 - `prober` once, on the final code, when the change alters what the
   running system does (`testers.md`). Confirm the stack it runs was built
   from the final code, and tell it to use its own test data and browser
@@ -40,11 +47,12 @@ question about what the feature should do goes to the user.
 Each fix is committed, the tests that cover it rerun, and the fix checked on the real
 system, on what it changes and the screens or commands next to it. Read
 small fixes yourself, the reviewer's own included; they get no re-review.
-Send fixes that restructure code or change behavior to one re-review, all fixes from the report together: a fresh
-`reviewer` briefed
-with the fix commits, the report they answer, and what each fix was meant
-to end. It reviews the fixes and what they touch, not the whole change
-again.
+Send fixes that restructure code or change behavior to one re-review, all
+fixes from the report together: a fresh `reviewer` on a lab other than the
+first review's (pick `-m` from `meridian spawn subagents reviewer` when the
+default would repeat that lab), briefed with the fix commits, the report they
+answer, and what each fix was meant to end. It reviews the fixes and what
+they touch, not the whole change again.
 
 Defects the prober finds go back to the agent that built that part, who
 fixes and checks them; read the fix diffs yourself, then send the prober

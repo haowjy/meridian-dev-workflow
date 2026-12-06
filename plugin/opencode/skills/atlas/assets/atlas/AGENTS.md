@@ -43,9 +43,10 @@ to adopt it and lists the config; [example/](example/) is a working toy.
 - Layout never depends on the drawing area's size, so resizing the window moves nothing. How layout,
   saved `%% at` positions and the opening view work: [`.context/CONTEXT.md`](.context/CONTEXT.md#map-layout).
 
-Run `bun test` in this directory after a change to [`routes.js`](js/routes.js), [`route-grid.js`](js/route-grid.js), [`frames.js`](js/frames.js) or
+Run `node --test` in this directory after a change to [`routes.js`](js/routes.js), [`route-grid.js`](js/route-grid.js), [`frames.js`](js/frames.js) or
 [`layout.js`](js/layout.js): `test/routes.test.mjs` is what "a correct route" means and fails on any page of `example/` or of
-the atlas in `ATLAS_CONFIG` when set (a project runs `ATLAS_CONFIG=<its config> bun test tools/atlas`). Add a property to the test before relying on it.
+the atlas in `ATLAS_CONFIG` when set (a project runs `ATLAS_CONFIG=<its config> node --test tools/atlas`). Add a property to the test before relying on it.
+The tests use only Node's built-in `node:test` and `node:assert`, and the engine has no dependencies, so nothing needs installing and no package manager is involved.
 
 The engine follows Biome (2-space indent, 100 columns, recommended rules); `vendor/` is generated or third-party and stays out of it.
 

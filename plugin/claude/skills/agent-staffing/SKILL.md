@@ -25,6 +25,11 @@ the configured worker on concurrency hazards and other known risks, what
 must keep working, and how to verify them. This applies to reviewers
 as well as implementers.
 
+An agent whose profile sets `cross-family: lab` (`reviewer`,
+`design-lead`) already does this when spawned without `-m`. For several
+reviewers at once, or a re-review, `resources/reviewers.md` says how to
+pick `-m` across labs.
+
 Escalate only after independent review verifies a substantial pattern of
 defects in that agent's work. Attribute the findings to the role whose work
 failed: defects a reviewer finds in code are not a reason to upgrade the
