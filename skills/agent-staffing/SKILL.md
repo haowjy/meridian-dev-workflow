@@ -26,9 +26,10 @@ the configured worker on concurrency hazards and other known risks, what
 must keep working, and how to verify them. This applies to reviewers
 as well as implementers.
 
-For `reviewer`, `cross-family` already picks another lab from the spawner;
-`resources/reviewers.md` covers picking `-m` across labs for parallel
-reviewers and re-reviews.
+An agent whose profile sets `cross-family: lab` (`reviewer`,
+`design-lead`) already does this when spawned without `-m`. For several
+reviewers at once, or a re-review, `resources/reviewers.md` says how to
+pick `-m` across labs.
 
 Escalate only after independent review verifies a substantial pattern of
 defects in that agent's work. Attribute the findings to the role whose work
