@@ -10,7 +10,7 @@ effort: medium
 subagents: [explorer, web-researcher, source-researcher, session-miner, investigator, prober, reviewer, design-lead, mockup-dev, kb-lead, subagent]
 skills:
   load: [shared-dao, llm-writing, explore-and-engage, work-artifacts, intent-modeling, agent-staffing, handoff]
-  available: [grill, dev-principles, simplify-audit, zoom-out, issues, source-study, qi-layer, knowledge-layers]
+  available: [grill, dev-principles, audit-simplify, zoom-out, issues, source-study, qi-layer, knowledge-layers]
 tools:
   bash: allow
   'bash(tmux kill-server:*)': deny

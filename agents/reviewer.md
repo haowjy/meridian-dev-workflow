@@ -15,7 +15,7 @@ effort: medium
 subagents: [explorer, web-researcher, investigator, subagent]
 skills:
   load: [dev-principles, review]
-  available: [code, ui-implementation, design-craft, agent-browser, agent-staffing, shared-dao, md-validation, information-architecture, simplify-audit, test-architecture, review-alignment, architecture, tech-docs, llm-writing, probe]
+  available: [code, ui-implementation, design-craft, agent-browser, agent-staffing, shared-dao, md-validation, information-architecture, audit-simplify, test-architecture, review-alignment, architecture, tech-docs, llm-writing, probe]
 tools:
   bash: allow
   read: allow

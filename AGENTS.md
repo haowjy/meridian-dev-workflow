@@ -23,7 +23,7 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
 ## Watching
 
 - **Reviewers and coders judge by the project's own rules (`/review`,
-  `/dev-principles`, `/simplify-audit`).** On the next Flow review
+  `/dev-principles`, `/audit-simplify`).** On the next Flow review
   (or any repo whose `AGENTS.md` accepts rare edge cases or timing races):
   the reviewer still looks for races and security bugs where the code
   touches them, grades severity by the project's rules and stakes (leaving
@@ -82,7 +82,7 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   for a small local change.
 - **One reviewer, one round, one probe per feature.** On the next lead run
   that builds a feature in phases or part PRs: one code review of the whole
-  feature, not one per part; the reviewer loads `/simplify-audit` or
+  feature, not one per part; the reviewer loads `/audit-simplify` or
   `/architecture` on its own when structure looks wrong, and still reports
   structure findings; blocking structure findings and shared causes go to
   `design-lead` instead of a second round; the re-review stays on the
@@ -127,8 +127,8 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   instead of probing again; the full suite runs on the commit sent to
   review and the commit shipped, and a review fix reruns only its tests;
   `/post-dev` catches user docs the change made stale.
-- **Simplification audits (`/simplify-audit`).** On the next runs where a
-  user invokes `/simplify-audit`, a lead loads it after patches or states
+- **Simplification audits (`/audit-simplify`).** On the next runs where a
+  user invokes `/audit-simplify`, a lead loads it after patches or states
   pile up, or a reviewer/design-review loads it for structural scrutiny:
   leads audit user surface/concept and code/data workarounds, spawn a
   report-only `reviewer` from a second model family (`/agent-staffing`),

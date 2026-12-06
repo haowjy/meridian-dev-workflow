@@ -86,7 +86,7 @@ good, say so, and earn that by looking.
 
 - Tangled concerns, a misplaced boundary, an ownership question:
   `/architecture`; for strict maintainability or simplification of a new
-  module, abstraction, or seam, `/simplify-audit`.
+  module, abstraction, or seam, `/audit-simplify`.
 - Auth, secrets, permissions, or untrusted input reaching a query, shell,
   or page: `resources/security.md`.
 - Shared state, concurrent writers, or cancellation:

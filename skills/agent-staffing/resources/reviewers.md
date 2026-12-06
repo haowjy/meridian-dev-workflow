@@ -64,6 +64,6 @@ Requirements and designs are review targets like code: a `reviewer` can
 challenge the requirements or the framing, not only an implementation. Once a
 design has a draft, have one `reviewer` challenge its correctness, edge
 cases, requirement coverage, and simplicity or enabling refactors
-(`/simplify-audit`), and a `prober` check what it assumes of the real system. Substantive findings mean another round; minor
+(`/audit-simplify`), and a `prober` check what it assumes of the real system. Substantive findings mean another round; minor
 refinements mean converged. Substantive findings after a second round go to
 your caller as the open question.
