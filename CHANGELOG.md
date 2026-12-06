@@ -3,6 +3,8 @@
 Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/). Versions before 0.0.14 in git history only.
 
 ## [Unreleased]
+- reviewer, design-lead: `cross-family: lab`. Spawned from a session on a model from the same lab as their default (an Opus lead, for reviewer), they run on their first backup from another lab, usually neon. Needs Mars 0.46.0 and a Meridian that passes the spawner's model; older versions ignore the key and run the default.
+- `agent-staffing`: multi-lab review guidance in `resources/reviewers.md`. One `reviewer` stays the default (`cross-family` already differs from the lead's lab); add a second for designs, structural changes, or large/risky changes with `-m` from different labs via `meridian spawn subagents reviewer`, and run re-reviews on a different lab from the first review. `SKILL.md` points `reviewer` lab selection there.
 
 ## [0.26.1] - 2026-12-06
 

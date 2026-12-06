@@ -22,6 +22,8 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
 
 ## Watching
 
+- `cross-family: lab` on reviewer and design-lead: a reviewer spawned by an Opus lead should run on neon, and one spawned by a Codex or neon lead on opus. Check the model on the first real spawn rows after Meridian 0.35.0 ships.
+
 - **Reviewers and coders judge by the project's own rules (`/review`,
   `/dev-principles`, `/audit-simplify`).** On the next Flow review
   (or any repo whose `AGENTS.md` accepts rare edge cases or timing races):

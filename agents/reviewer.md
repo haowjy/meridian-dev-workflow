@@ -11,6 +11,7 @@ models:
   - {model: grok, effort: high, no-fallback: true}
   - {model: deepseek, effort: high, no-fallback: true}
   - {model: luna, effort: high, no-fallback: true}
+cross-family: lab
 effort: medium
 subagents: [explorer, web-researcher, investigator, subagent]
 skills:
