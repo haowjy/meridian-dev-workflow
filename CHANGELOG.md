@@ -3,6 +3,7 @@
 Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/). Versions before 0.0.14 in git history only.
 
 ## [Unreleased]
+- `post-dev`: where the PR template has a `Spawn trace:` line, post `meridian spawn trace` as one PR comment, link it from that line, and replace it after each round by its marker instead of posting another. Needs a Meridian with `spawn trace`.
 
 ## [0.26.3] - 2026-12-06
 - `agent-staffing`: a re-review moves to a different lab only when the fixes reshape the change or the first review missed a kind of problem, not every time.
