@@ -16,6 +16,13 @@ Run this when implementation is done, before the PR is ready for review.
   and the `docs/`, `AGENTS.md` and `.context/` prose the branch added or
   rewrote: one reader for all of them (`/meridian-dev-workflow:llm-writing`
   `resources/cold-read.md`). Its valid findings are fixed.
+- **Spawn trace.** Where the PR template has a `Spawn trace:` line, the
+  output of `meridian spawn trace` is one comment on the PR, and that line
+  links to it. After each review round or fix, replace the comment: find it
+  by the marker on its first line (`<!-- meridian:spawn-trace`) and edit it,
+  never post a second. The trace prints no prompt text, since the PR may be
+  public: add a few words on what each spawn did, and carry them over each
+  time you replace it.
 - **User docs** describe the change: every page that names what it touched.
 - **Changelog**, where the project keeps one, updated per its conventions.
 - **Review.** The review passed on the commit it named, and each finding is
