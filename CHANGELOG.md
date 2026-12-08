@@ -3,6 +3,8 @@
 Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/). Versions before 0.0.14 in git history only.
 
 ## [Unreleased]
+
+## [0.26.5] - 2026-12-08
 - Bundled meridian-base skills updated to 0.25.12: core skills no longer assume the work is code.
 
 ## [0.26.4] - 2026-12-08

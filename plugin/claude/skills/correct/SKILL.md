@@ -25,7 +25,7 @@ When that's what the evidence shows, say so and change nothing.
 
 The usual causes:
 
-- a line the agent read that misled it: stale, contradicted by the code, or
+- a line the agent read that misled it: stale, contradicted by what it describes, or
   buried under lines that matter less
 - code that invites the mistake: two ways to do one task, a misleading
   name, a dead example that copies wrong
@@ -49,7 +49,7 @@ every copy is.
   bad state can't be written; then a lint whose error names what to use
   instead, proven to fail on a real past mistake. This is a code change: it
   goes through the project's normal flow, not in with the correction.
-- **A prompt:** fix it at its source. When the source is the repository
+- **A prompt:** fix it at its source. When the source is the project
   you're working in, edit it there for the owner to review. When it's an
   installed package, leave the installed copy alone, since the next sync
   overwrites it: leave a note where the package's owners will see it
