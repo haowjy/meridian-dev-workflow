@@ -17,8 +17,8 @@ dense and numbers align." A choice with no derivation is a default; replace
 it or make it on purpose.
 
 Build on the structure the human accepted, or the product's own when the
-direction changes only its identity; with neither, settle it first with
-`/meridian-dev-workflow:information-architecture`.
+direction changes only its identity; with neither, settle it first and draw it with
+`/meridian-dev-workflow:wireframe`.
 
 ## Inventory the Components They Need
 

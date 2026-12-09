@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.27.0] - 2026-12-09
+
 - Requires meridian-base 0.26 (the catch-up form `/catch-up-page` uses).
 - `/information-architecture`: about the structure itself, for any page that organises information for a reader (product screens, a dashboard, a status or catch-up page, docs). Adds grouping (hierarchy, sequence, filters; more than one route to a thing), labels a reader can predict, paths for people who arrive deep, search, and a test against the jobs and against growth. Its output is the written structure; no wireframes.
 - `/wireframe`: new. Holds the drawing that was in `/information-architecture`: the fidelity ladder, the HTML kit with `scripts/validate.py`, and the SVG kit. Loads `/information-architecture` first.

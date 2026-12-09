@@ -11,6 +11,12 @@ Follow the brief and the product's established system; what follows are
 defaults, not bans. When a requested style would break accessibility, say so
 and offer a compliant option rather than silently overriding either.
 
+When the work decides what a page or screen holds, how it's grouped, or what
+shows first, whether you're designing it or reviewing it, load
+`/meridian-dev-workflow:information-architecture` first. It decides what shows and what waits a step
+away; this skill decides how it looks and how the hidden part opens. A fix
+inside a settled layout doesn't need it.
+
 ## Name the Surface
 
 The defaults that make a result read as "AI made this" depend on the kind of
@@ -32,12 +38,14 @@ glassmorphism. Several together mean the design drifted from the brief.
 
 ## Hold the Layout Still
 
-Nothing that opens, closes or appears may resize or move what is around it:
-a person loses their place when the thing they are reading shifts because
-something else opened. Content that expands (a menu, a description, a
-detail, a notice) opens over what is already there. A region changes size
-only when that is its job: a split the person drags, a sidebar they open or
-hide. The cases are in `resources/layout.md`.
+A click moves nothing the person wasn't acting on. The control they clicked
+stays where it was, so a second click undoes the first, and what they were
+reading stays put. Transient content (a menu, a popover, a preview, a notice)
+opens over the page; content they'll keep in view while they read or work
+(a section, a row of details) expands in place and may push what's below it.
+A region changes size only when that is its job: a split the person drags, a
+sidebar they open or hide. Chrome stays compact so the height goes to the
+work. The cases, and how hidden content opens, are in `resources/layout.md`.
 
 ## Visual Decisions
 
@@ -47,7 +55,7 @@ Open the resource for the decision in front of you:
   for a new identity.
 - `resources/typography.md`: type scale, pairing, line length, wrapping.
 - `resources/layout.md`: spacing, cards, z-index, dropdowns that escape
-  clipping, what may change size.
+  clipping, what may change size, how hidden content opens, vertical space.
 - `resources/motion/README.md`: any animation or transition; also open
   `resources/motion/directing.md` for animation that tells a story (explainer,
   character scene) and `resources/motion/cinematic-scroll.md` for pages that

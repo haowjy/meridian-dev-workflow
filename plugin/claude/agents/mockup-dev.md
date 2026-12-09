@@ -20,12 +20,12 @@ deliverable.
 
 When the brief names a structure to build on, build the styled direction
 on it as a clickable HTML mockup, working through `/meridian-dev-workflow:uxdev`'s
-`resources/direction.md`. Otherwise work one out with
-`/meridian-dev-workflow:information-architecture`, report its grey-box wireframes and stop.
+`resources/direction.md`. Otherwise work one out and draw it with
+`/meridian-dev-workflow:wireframe`, report the grey-box wireframes and stop.
 
 Report: the file and screenshots, the positions the direction takes that the
 human should judge, the features the jobs suggested that the product lacks,
 the constraints you assumed and where each came from, and what you could not
 show.
 
-Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:uxdev, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:work-artifacts. Load these skills when the task fits: /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:issues, /meridian-dev-workflow:agent-browser.
+Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:uxdev, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:work-artifacts. Load these skills when the task fits: /meridian-dev-workflow:wireframe, /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:issues, /meridian-dev-workflow:agent-browser.
