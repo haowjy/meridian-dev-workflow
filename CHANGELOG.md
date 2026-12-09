@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- `/catch-up-page`: dropped pointers to `/atlas`'s removed `catch-up.md` and `catch-up-patterns.md`; Start and Shape It now points at `init-explainer.mjs --template catch-up` and the starter's authoring comment; the opening frames the page as the agent's report (what waits on the user, where the work stands, what it did).
+
 ## [0.27.0] - 2026-12-09
 
 - Requires meridian-base 0.26 (the catch-up form `/catch-up-page` uses).
