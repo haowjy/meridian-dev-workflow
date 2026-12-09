@@ -170,6 +170,7 @@ decisions), `kb-lead` (knowledge capture), `kb-maintainer` (doc structure),
 | `merge-prep` | Understanding both sides' intent before merging or rebasing |
 | `issues` | Routing deferred work to `.context/` or GitHub issues |
 | `agent-staffing` | How a change is reviewed and probed, and when a model change is justified |
+| `catch-up-page` | A page the user checks and answers on instead of the chat: what waits on them, what changed, where things stand, kept current every turn |
 
 **Engineering**
 
@@ -196,7 +197,8 @@ decisions), `kb-lead` (knowledge capture), `kb-maintainer` (doc structure),
 | Skill | What it covers |
 |---|---|
 | `uxdev` | Visual thinking grounded in the brief and the existing design language; designing a new direction |
-| `information-architecture` | How a product is organised (its things, how they nest, where each opens), drawn as grey-box wireframes |
+| `information-architecture` | How information is organised for a reader, in a product, dashboard, status page or docs: the things, their grouping and labels, where each opens, written down |
+| `wireframe` | Drawing that structure as grey-box screens before styling: HTML and SVG kits, checked by script and screenshot |
 | `ui-implementation` | Turning a settled direction into production UI |
 | `design-craft` | Deliberate color, typography, layout, motion, and copy; AI-generated UI tells by surface |
 | `agent-browser` | Driving a live browser: snapshots, interaction, screenshots |

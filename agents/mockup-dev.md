@@ -11,7 +11,7 @@ models:
 effort: high
 skills:
   load: [uxdev, design-craft, work-artifacts]
-  available: [information-architecture, issues, agent-browser]
+  available: [wireframe, information-architecture, issues, agent-browser]
 tools:
   bash: allow
   write: allow
@@ -43,8 +43,8 @@ deliverable.
 
 When the brief names a structure to build on, build the styled direction
 on it as a clickable HTML mockup, working through `/uxdev`'s
-`resources/direction.md`. Otherwise work one out with
-`/information-architecture`, report its grey-box wireframes and stop.
+`resources/direction.md`. Otherwise work one out and draw it with
+`/wireframe`, report the grey-box wireframes and stop.
 
 Report: the file and screenshots, the positions the direction takes that the
 human should judge, the features the jobs suggested that the product lacks,

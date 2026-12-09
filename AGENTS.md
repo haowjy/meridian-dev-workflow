@@ -42,17 +42,29 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   every run. Watch for `legacy-org.md` making coders timid in single-owner
   repos and for `low-friction-design.md` dropping confirmations on
   irreversible actions.
-- **Structure before style (`/information-architecture`, `/uxdev`
-  `resources/direction.md`).** On the next UI run where the structure is
-  open: the agent loads `/information-architecture` without being told,
-  writes down the things, their nesting and the frame, draws grey-box
-  wireframes from the kit, runs `scripts/validate.py` and screenshots each
-  screen, and shows them before any styled mockup; a mockup-dev spawn stops
-  at the wireframes. Watch for the overcorrection, wireframes for a visual
-  tweak on a settled layout, for screens that copy `assets/example.html`'s
+- **Structure before style (`/information-architecture`, `/wireframe`,
+  `/uxdev` `resources/direction.md`).** On the next UI run where the
+  structure is open: the agent loads `/wireframe` without being told, and
+  through it `/information-architecture`; writes down the things, their
+  nesting, labels and the frame; draws grey-box wireframes from the kit,
+  runs `scripts/validate.py` and screenshots each screen, and shows them
+  before any styled mockup; a mockup-dev spawn stops at the wireframes. On
+  the next run that organises a dashboard, status page or docs set, the
+  agent loads `/information-architecture` alone and returns the written
+  structure, not wireframes. Watch for the overcorrection, wireframes for
+  a visual tweak on a settled layout, for screens that copy `assets/example.html`'s
   layout instead of the product's structure, and for parallel mockup-dev
   spawns writing their structure into the project's design docs before the
   human has chosen one.
+- **Disclosure and a still layout (`/information-architecture` Show What
+  They Need Now, `/design-craft` `resources/layout.md`).** On the next UI or
+  catch-up page an agent builds or reviews: design-craft loads
+  `/information-architecture` when the structure is in question and not for a
+  fix inside a settled layout; what changed and open questions stay on the
+  first view; each fold names what it holds; the clicked control stays put,
+  menus and previews open over the page, sections expand in place. Watch for
+  the overcorrection: everything folded to look calm, a third level of
+  nesting, or a peek that pushes a diagram.
 - **Issues show the problem (`/issues`).** On the next issues agents file:
   the open issues were searched first; the body follows the repo's issue
   template, else the PR template's before-fix sections, else
@@ -77,6 +89,17 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   user launched, not only its handoffs; its handoff briefs say it coordinates
   the lead, and the lead keeps it informed. If leads don't report back, the
   brief line needs to say what to report.
+- **`/catch-up-page`.** On the next runs where the user asks for a catch-up
+  page or atlas mode: the lead loads `/catch-up-page`, and through it
+  `/atlas`, `/information-architecture` and `/design-craft` only to start or
+  restructure the page, building the page without a separate structure doc.
+  Across the turns after: it updates the page in the turn something changes,
+  reads `answers.json` each update and resolves the items it answers, asks
+  each question once on the page with one line in chat, never re-asks in
+  chat, and points a returning user at the page instead of re-explaining.
+  Check that it loads on its own when a lead has open questions across
+  several streams, and not for a one-off report. Watch for the
+  overcorrection: a conversational question pushed onto the page.
 - **Reviewers hand wide reading to one `explorer` (`/review` Read It
   Whole).** On the next reviews of a change that deletes or replaces code
   or repeats a pattern: the reviewer still reads the change itself, spawns

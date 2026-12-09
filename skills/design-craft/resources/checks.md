@@ -76,10 +76,12 @@ scans the open page.
 Open and close each thing on the page that opens (a menu, a disclosure, a
 panel, a notice) and select or hover what can be selected, watching the
 regions beside it. Compare a screenshot before and after:
-`agent-browser diff screenshot --baseline before.png`. A neighbour that
-moved or changed size is a fault unless the person resized it on purpose (a
-dragged split, a sidebar they toggled); `resources/layout.md` says how to fix
-it.
+`agent-browser diff screenshot --baseline before.png`. The control clicked
+must not move. Content below something that expands in place may move down;
+any other neighbour that moved or changed size is a fault unless the person
+resized it on purpose (a dragged split, a sidebar they toggled).
+`resources/layout.md` says which content opens in place and which over the
+page, and how to fix it.
 
 ## Motion
 

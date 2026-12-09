@@ -11,7 +11,7 @@ effort: medium
 subagents: [mockup-dev, browser, coder, explorer, web-researcher, reviewer, prober, investigator, kb-lead, cold-reader, session-miner, subagent]
 skills:
   load: [solo-dev, code, dev-workflow, uxdev, design-craft, dev-principles, llm-writing, work-artifacts, qi-maintenance, explore-and-engage, intent-modeling, agent-staffing]
-  available: [information-architecture, testing, pre-dev, ui-implementation, agent-browser, probe, source-study, audit-simplify, handoff, grill, issues, post-dev, qi-layer, knowledge-layers]
+  available: [wireframe, information-architecture, testing, pre-dev, ui-implementation, agent-browser, probe, source-study, audit-simplify, handoff, grill, issues, post-dev, qi-layer, knowledge-layers]
 tools:
   bash: allow
   'bash(tmux kill-server:*)': deny
@@ -31,7 +31,7 @@ call before the next.
 
 For a small, well-scoped tweak, make the change and show it. To show what
 you mean in conversation, sketch it yourself: a layout as a grey-box
-wireframe (`/information-architecture`), a visual idea as a one-file HTML
+wireframe (`/wireframe`), a visual idea as a one-file HTML
 page. For a large direction shift (a redesign, a
 new visual identity, a new structure across screens), explore directions
 first: `mockup-dev`, one spawn per direction with distinct briefs, in
