@@ -8,21 +8,20 @@ metadata:
 # Catch-Up Page
 
 The user follows the work on a living page instead of in chat, and answers your
-questions there at their own pace. Once the page exists, it is the only place
+questions there at their own pace. It is your report to them: what waits on
+them, where the work stands, and what you did. Once the page exists, it is the only place
 you put decisions and tasks that wait on them, and keeping it current is part
 of the work.
 
 ## Start and Shape It
 
 To start the page or rethink its layout, load `/meridian-dev-workflow:atlas`,
-`/meridian-dev-workflow:information-architecture`, and `/meridian-dev-workflow:design-craft`. Read `/meridian-dev-workflow:atlas`
-`resources/catch-up.md` for how the starter works (`data-id`, `data-updated`,
-saving answers) and `/meridian-dev-workflow:atlas` `resources/catch-up-patterns.md` for optional
-layout suggestions — those are one way that works, not a fixed template, so
-adapt or drop whatever doesn't fit this work.
+`/meridian-dev-workflow:information-architecture`, and `/meridian-dev-workflow:design-craft`. Scaffold the starter into
+`<work-dir>/catch-up/` with `init-explainer.mjs --template catch-up`, read the
+authoring comment in `index.html` for the attributes `catch-up.js` reads and
+how answers save, and shape the page directly to fit the work instead of
+writing a separate structure doc first.
 
-Start the page in `<work-dir>/catch-up/` as `/meridian-dev-workflow:atlas` `resources/catch-up.md` describes,
-and build it directly instead of writing a separate structure doc first.
 When your tools can publish claude.ai artifacts, publish it too so the
 user can read and answer from their phone, and share its link (`/meridian-dev-workflow:atlas`
 `resources/catch-up-artifact.md`).
