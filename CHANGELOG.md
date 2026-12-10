@@ -4,6 +4,10 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- Replace `/catch-up-page` with `openui-dashboard`'s `/live-dashboard` skill (added `haowjy/openui-dashboard` dependency).
+- `product-lead`: replace `catch-up-page` with `live-dashboard` in `skills.available`; add `live-dashboard` to `skills.available` on `tech-lead`, `design-lead`, `ux-lead`, and `solo-dev`.
+- Bundled `meridian-base` updated to `0.26.3`.
+
 ## [0.27.1] - 2026-12-09
 
 - `/catch-up-page`: dropped pointers to `/atlas`'s removed `catch-up.md` and `catch-up-patterns.md`; Start and Shape It now points at `init-explainer.mjs --template catch-up` and the starter's authoring comment; the opening frames the page as the agent's report (what waits on the user, where the work stands, what it did).
