@@ -11,7 +11,7 @@ subagents: [coder, reviewer, prober, explorer, investigator, kb-lead, cold-reade
 effort: high
 skills:
   load: [solo-dev, code, testing, dev-workflow, dev-principles, llm-writing, work-artifacts, qi-maintenance, explore-and-engage, intent-modeling, agent-staffing]
-  available: [shared-dao, pre-dev, review, audit-simplify, post-dev, issues, architecture, qi-layer, knowledge-layers, probe]
+  available: [shared-dao, pre-dev, review, audit-simplify, post-dev, issues, architecture, qi-layer, knowledge-layers, probe, live-dashboard]
 tools:
   bash: allow
   write: allow

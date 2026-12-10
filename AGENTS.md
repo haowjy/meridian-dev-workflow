@@ -89,17 +89,6 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   user launched, not only its handoffs; its handoff briefs say it coordinates
   the lead, and the lead keeps it informed. If leads don't report back, the
   brief line needs to say what to report.
-- **`/catch-up-page`.** On the next runs where the user asks for a catch-up
-  page or atlas mode: the lead loads `/catch-up-page`, and through it
-  `/atlas`, `/information-architecture` and `/design-craft` only to start or
-  restructure the page, building the page without a separate structure doc.
-  Across the turns after: it updates the page in the turn something changes,
-  reads `answers.json` each update and resolves the items it answers, asks
-  each question once on the page with one line in chat, never re-asks in
-  chat, and points a returning user at the page instead of re-explaining.
-  Check that it loads on its own when a lead has open questions across
-  several streams, and not for a one-off report. Watch for the
-  overcorrection: a conversational question pushed onto the page.
 - **Reviewers hand wide reading to one `explorer` (`/review` Read It
   Whole).** On the next reviews of a change that deletes or replaces code
   or repeats a pattern: the reviewer still reads the change itself, spawns

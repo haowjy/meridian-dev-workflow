@@ -18,6 +18,9 @@ description = "A multi-agent development team: leads you work with in a session,
 url = "https://github.com/haowjy/meridian-base"
 version = ">=0.26.0, <0.27.0"
 
+[dependencies.openui-dashboard]
+url = "https://github.com/haowjy/openui-dashboard"
+
 [local-dependencies.meridian-prompter]
 url = "https://github.com/meridian-flow/meridian-prompter"
 

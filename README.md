@@ -170,7 +170,7 @@ decisions), `kb-lead` (knowledge capture), `kb-maintainer` (doc structure),
 | `merge-prep` | Understanding both sides' intent before merging or rebasing |
 | `issues` | Routing deferred work to `.context/` or GitHub issues |
 | `agent-staffing` | How a change is reviewed and probed, and when a model change is justified |
-| `catch-up-page` | A page the user checks and answers on instead of the chat: what waits on them, what changed, where things stand, kept current every turn |
+| `live-dashboard` | Live OpenUI dashboard for current state, pending decisions, and drill-down links (from `openui-dashboard`) |
 
 **Engineering**
 
