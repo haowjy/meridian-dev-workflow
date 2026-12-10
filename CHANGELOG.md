@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.28.0] - 2026-12-10
+
 - Replace `/catch-up-page` with `openui-dashboard`'s `/live-dashboard` skill (added `haowjy/openui-dashboard` dependency).
 - `product-lead`: replace `catch-up-page` with `live-dashboard` in `skills.available`; add `live-dashboard` to `skills.available` on `tech-lead`, `design-lead`, `ux-lead`, and `solo-dev`.
 - Bundled `meridian-base` updated to `0.26.3`.

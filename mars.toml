@@ -1,6 +1,6 @@
 [package]
 name = "meridian-dev-workflow"
-version = "0.27.1"
+version = "0.28.0"
 description = "Opinionated dev team for Meridian — design and tech leads, coders, reviewers, testers, and the skills that coordinate them."
 authors = ["Jimmy Yao <dev.jimm.py@gmail.com>"]
 requires-mars = ">=0.42.0"
