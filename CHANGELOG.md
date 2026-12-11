@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.28.1] - 2026-12-11
+
 - reviewer: drop `cross-family: lab` (compared against spawner, not coder). Default neon, then opus: opposite coder's default opus. Brief says report-only → only reports.
 - `agent-staffing`: single reviewer/audit spawns without `-m`; config pairs reviewer with coder, same-model fresh session also independent.
 - `agent-staffing` `resources/reviewers.md`: second reviewer only for a named risk the first would likely miss. Parallel reviewers report-only; one agent fixes combined findings.

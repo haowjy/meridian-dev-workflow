@@ -19,7 +19,7 @@ that changes under you invalidates your findings. Judge each finding
 without weighing the work of fixing it.
 
 On a review of finished code, then fix every finding you are confident how
-to fix, as `/meridian-dev-workflow:review` `resources/fixes.md` says. On a re-review or a plan
-or design review, only report.
+to fix, as `/meridian-dev-workflow:review` `resources/fixes.md` says. On a re-review, a plan
+or design review, or when your brief says report-only, only report.
 
 Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:review. Load these skills when the task fits: /meridian-dev-workflow:code, /meridian-dev-workflow:ui-implementation, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:agent-staffing, /meridian-dev-workflow:shared-dao, /meridian-dev-workflow:md-validation, /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:audit-simplify, /meridian-dev-workflow:test-architecture, /meridian-dev-workflow:review-alignment, /meridian-dev-workflow:architecture, /meridian-dev-workflow:tech-docs, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:probe.

@@ -5,7 +5,7 @@ Herdr shows your dashboard beside your terminal.
 - **Page directory:** `PAGE_DIR="${HERDR_APP_HOME:-$HOME/.config/herdr-app}/data/pages/$HC_TERMINAL_ID"`
 - **Mod directory:** `MOD_DIR="${HERDR_APP_HOME:-$HOME/.config/herdr-app}/mods/openui-dashboard"`
 - **Prompt:** `$MOD_DIR/openui/PROMPT.md`
-- **Expected mod version:** `0.1.0` (matches `SKILL.md` `metadata.version`)
+- **Expected mod version:** `0.1.4` (matches `SKILL.md` `metadata.version`)
 - **Answers:** when the user clicks **Send**, Herdr pastes the answers into your terminal without pressing Enter. Every sent answer is also appended to `$PAGE_DIR/answers.jsonl` (`{statement, place, hash, message, at}`).
 
 ## Install & version check
@@ -13,4 +13,4 @@ Herdr shows your dashboard beside your terminal.
 Before your first patch, check `$MOD_DIR/openui/PROMPT.md` and `$MOD_DIR/VERSION`:
 
 - **Mod not installed** (`$MOD_DIR/openui/PROMPT.md` is missing): tell the user the Herdr mod is not installed and offer to install it by reading `~/.config/herdr-app/AGENTS.md` and `https://raw.githubusercontent.com/haowjy/openui-dashboard/main/RECIPE.md` (or fall back to `references/standalone.md` if they prefer the browser server).
-- **Mod out of date** (`$MOD_DIR/VERSION` is missing or older than `0.1.0`): tell the user the installed version vs. expected version and offer to update `$MOD_DIR` via `https://raw.githubusercontent.com/haowjy/openui-dashboard/main/RECIPE.md`. If `VERSION` is missing or the major/minor version differs, warn that newer skill features (such as `dashboard://` sub-dashboards or newly added components) may fail until the mod is updated.
+- **Mod out of date** (`$MOD_DIR/VERSION` is missing or older than `0.1.4`): tell the user the installed version vs. expected version and offer to update `$MOD_DIR` via `https://raw.githubusercontent.com/haowjy/openui-dashboard/main/RECIPE.md`. If `VERSION` is missing or the major/minor version differs, warn that newer skill features (such as `dashboard://` sub-dashboards or newly added components) may fail until the mod is updated.
