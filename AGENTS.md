@@ -23,8 +23,6 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
 ## Watching
 
 - **Reviewer staffing (`/agent-staffing`, `/audit-simplify`).** On the next lead run that audits or reviews: a single reviewer or audit spawns without `-m`; a second reviewer comes with a stated reason; reviewers started together are briefed report-only and one agent fixes from both reports. Watch for a lead picking a model by hand instead of the config, and for a report-only reviewer that still edits.
-- `cross-family: lab` on design-lead: one spawned by an Opus lead should run on neon, and one spawned by a Codex or neon lead on opus. Check the model on the first real spawn rows after Meridian 0.35.0 ships.
-
 - **Reviewers and coders judge by the project's own rules (`/review`,
   `/dev-principles`, `/audit-simplify`).** On the next Flow review
   (or any repo whose `AGENTS.md` accepts rare edge cases or timing races):
@@ -43,20 +41,6 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   every run. Watch for `legacy-org.md` making coders timid in single-owner
   repos and for `low-friction-design.md` dropping confirmations on
   irreversible actions.
-- **Structure before style (`/information-architecture`, `/wireframe`,
-  `/uxdev` `resources/direction.md`).** On the next UI run where the
-  structure is open: the agent loads `/wireframe` without being told, and
-  through it `/information-architecture`; writes down the things, their
-  nesting, labels and the frame; draws grey-box wireframes from the kit,
-  runs `scripts/validate.py` and screenshots each screen, and shows them
-  before any styled mockup; a mockup-dev spawn stops at the wireframes. On
-  the next run that organises a dashboard, status page or docs set, the
-  agent loads `/information-architecture` alone and returns the written
-  structure, not wireframes. Watch for the overcorrection, wireframes for
-  a visual tweak on a settled layout, for screens that copy `assets/example.html`'s
-  layout instead of the product's structure, and for parallel mockup-dev
-  spawns writing their structure into the project's design docs before the
-  human has chosen one.
 - **Disclosure and a still layout (`/information-architecture` Show What
   They Need Now, `/design-craft` `resources/layout.md`).** On the next UI or
   catch-up page an agent builds or reviews: design-craft loads
@@ -118,19 +102,11 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   to one re-review by a fresh reviewer. Watch for a reviewer softening
   findings it would have to fix, and for a fix commit that sweeps in the
   lead's own uncommitted edits.
-- **design-lead designs alone, after zooming out.** On the next
-  design-lead runs: it zooms out to the system around the problem before
-  proposing a structure, reading the docs itself and, in a large area,
-  having explorers find what's related first; it builds or
-  compares real alternatives instead of settling on the first structure it
-  finds; when it goes past the design into planning or code, the problem
-  needed it. Since `/architecture` asks for it: the design compares real
-  alternatives even when the first looked right, and for each reference
-  the human named it says what it read of how that system works (source,
-  docs, its builders' write-ups), not what it recalled.
-- **product-lead hands off leads the user steers.** On the next run where
-  the user is about to leave or asks about spawning: it writes handoffs
-  and gives the launch commands, and spawns a lead only when told to.
+- **design-lead reads the references it names (`/architecture`).** Zooming
+  out, explorers and real alternatives showed; on the next design-lead run
+  whose human names a reference system: for each, the design says what it
+  read of how that system works (source, docs, its builders' write-ups),
+  not what it recalled.
 - **Implementers own the codebase (`/code`).** On the next `coder`,
   `routine-coder`, `solo-dev` and `ux-lead` runs: they merge repeated code
   and fix the bugs they find instead of adding beside them or reporting
@@ -142,19 +118,6 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   instead of probing again; the full suite runs on the commit sent to
   review and the commit shipped, and a review fix reruns only its tests;
   `/post-dev` catches user docs the change made stale.
-- **Simplification audits (`/audit-simplify`).** On the next runs where a
-  user invokes `/audit-simplify`, a lead loads it after patches or states
-  pile up, or a reviewer/design-review loads it for structural scrutiny:
-  leads audit user surface/concept and code/data workarounds, spawn a
-  report-only `reviewer` without `-m` (`/agent-staffing`),
-  do/delegate code-only cuts directly, send new boundaries/data models to
-  `design-lead`, and bring user-facing cuts as recommendations; reviewers
-  stop at the role line, open `resources/review-rubric.md`, and keep
-  user-facing cuts as recommendations rather than silent edits or blockers.
-  Watch for leads changing user-visible behavior without asking, stopping at
-  a list of code-only refactors without doing them, running an extra reviewer
-  after a review round ended, or `reviewer`/`investigator` editing code from
-  the Act section.
 - **PR media goes up with `gh --attach` (`/agent-browser`, `/dev-workflow`
   ship).** On the next PR with visible changes: screenshots, plus one short
   video of the main flow from the browser run that showed it works, are
