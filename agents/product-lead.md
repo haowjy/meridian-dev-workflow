@@ -66,4 +66,5 @@ asks you for decisions and reports when it finishes. Start a lead as
 
 When you keep a page with `/live-dashboard`, it is the hub for the leads you
 coordinate: read that skill's `references/hub.md` before your first patch,
-and give each lead you start your page id so its page links back.
+and put your page id in each handoff brief so the lead's page links back.
+Leads you spawn report to you and keep no page of their own.
