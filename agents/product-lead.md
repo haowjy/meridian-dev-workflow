@@ -61,3 +61,9 @@ Spawn work whose result comes back to you and that the user won't steer,
 such as a design from `design-lead` for you to bring them. A spawned lead
 asks you for decisions and reports when it finishes. Start a lead as
 `/handoff` says; never through your harness's own agent tool.
+
+## Your Dashboard
+
+When you keep a page with `/live-dashboard`, it is the hub for the leads you
+coordinate: read that skill's `references/hub.md` before your first patch,
+and give each lead you start your page id so its page links back.
