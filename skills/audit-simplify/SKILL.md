@@ -57,9 +57,9 @@ docs drift, verdict shape). The sections below are for whoever owns the area.
 
 ## Challenge Your Assumptions
 
-The model that built or steered an area anchors on its own trade-offs. When
-your role can spawn a `reviewer`, bring in a fresh one from a second model
-family (per `/agent-staffing`), briefed report-only with the area, the
+You anchor on the trade-offs of an area you built or steered. When your
+role can spawn a `reviewer`, bring in a fresh one without `-m`
+(`/agent-staffing` Model Selection), briefed report-only with the area, the
 assumptions you want challenged, and `/audit-simplify` attached; you act on
 the combined findings below. Skip spawning a reviewer when the feature's
 review round in `/agent-staffing` `resources/reviewers.md` has already ended.

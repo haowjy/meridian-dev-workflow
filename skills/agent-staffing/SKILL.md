@@ -17,19 +17,14 @@ and the one round of fixes that ends it.
 
 Honor explicit user model instructions. Otherwise launch each role on the
 model its configuration gives it, rather than selecting a model for
-anticipated difficulty. When a second-family perspective is called for (such
-as a structural audit), pick the first alternative in the agent's list from a
-model family other than yours — skip on-request entries, and keep the default
-if none exists. `meridian spawn subagents NAME` shows what that agent
-runs on now and its alternatives, each with when to use it. Brief
-the configured worker on concurrency hazards and other known risks, what
-must keep working, and how to verify them. This applies to reviewers
-as well as implementers.
+anticipated difficulty. Brief the configured worker on concurrency hazards
+and other known risks, what must keep working, and how to verify them. This
+applies to reviewers as well as implementers.
 
-An agent whose profile sets `cross-family: lab` (`reviewer`,
-`design-lead`) already does this when spawned without `-m`. For several
-reviewers at once, or a re-review, `resources/reviewers.md` says how to
-pick `-m` across labs.
+Spawn a single reviewer or audit without `-m`, whoever wrote the work: the
+user's config pairs the reviewer with the coder, and a fresh session on the
+author's model is an independent review too. `resources/reviewers.md` says
+when several reviewers or a re-review take `-m`.
 
 Escalate only after independent review verifies a substantial pattern of
 defects in that agent's work. Attribute the findings to the role whose work

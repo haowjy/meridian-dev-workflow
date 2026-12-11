@@ -22,7 +22,8 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
 
 ## Watching
 
-- `cross-family: lab` on reviewer and design-lead: a reviewer spawned by an Opus lead should run on neon, and one spawned by a Codex or neon lead on opus. Check the model on the first real spawn rows after Meridian 0.35.0 ships.
+- **Reviewer staffing (`/agent-staffing`, `/audit-simplify`).** On the next lead run that audits or reviews: a single reviewer or audit spawns without `-m`; a second reviewer comes with a stated reason; reviewers started together are briefed report-only and one agent fixes from both reports. Watch for a lead picking a model by hand instead of the config, and for a report-only reviewer that still edits.
+- `cross-family: lab` on design-lead: one spawned by an Opus lead should run on neon, and one spawned by a Codex or neon lead on opus. Check the model on the first real spawn rows after Meridian 0.35.0 ships.
 
 - **Reviewers and coders judge by the project's own rules (`/review`,
   `/dev-principles`, `/audit-simplify`).** On the next Flow review
@@ -145,7 +146,7 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   user invokes `/audit-simplify`, a lead loads it after patches or states
   pile up, or a reviewer/design-review loads it for structural scrutiny:
   leads audit user surface/concept and code/data workarounds, spawn a
-  report-only `reviewer` from a second model family (`/agent-staffing`),
+  report-only `reviewer` without `-m` (`/agent-staffing`),
   do/delegate code-only cuts directly, send new boundaries/data models to
   `design-lead`, and bring user-facing cuts as recommendations; reviewers
   stop at the role line, open `resources/review-rubric.md`, and keep

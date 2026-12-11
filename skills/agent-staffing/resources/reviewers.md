@@ -11,18 +11,18 @@ its fixes, and the runtime check.
 
 ## Who Reviews
 
-- One `reviewer` is the default. Its `cross-family` default already puts it
-  on a different lab from the lead. It reviews everything about the change
-  and loads the skills its findings call for. Brief it with what the feature
+- One `reviewer`, spawned without `-m`, is the default. It reviews
+  everything about the change and loads the skills its findings call for. Brief it with what the feature
   is for, what the user decided or chose not to guard, where the change
   landed, the risks you see, and the earlier review reports on the same code,
   so it can tell a recurring concern from a new one.
-- Add a second `reviewer` when the stakes earn its cost: a design, a
-  structural change, or a large or risky change. Reviewers started together
-  each get `-m` from a different lab (for example, `opus` and `neon`), chosen
-  from `meridian spawn subagents reviewer`: `cross-family` compares only
-  against the spawner, so without `-m` parallel reviewers land on the same
-  model.
+- Add a second `reviewer` only when you can name a risk in this change the
+  first is likely to miss. Reviewers started together each get `-m` from a
+  different lab (for example, `opus` and `neon`), chosen from `meridian
+  spawn subagents reviewer`; without `-m` they land on the same model. Brief
+  each report-only, since a reviewer that fixes changes the code under the
+  other, and send their combined findings to one agent to fix: the second
+  reviewer costs that fix pass as well as its own review.
 - `prober` once, on the final code, when the change alters what the
   running system does (`testers.md`). Confirm the stack it runs was built
   from the final code, and tell it to use its own test data and browser
