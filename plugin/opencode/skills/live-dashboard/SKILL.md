@@ -2,7 +2,7 @@
 name: live-dashboard
 description: Create or update a live OpenUI dashboard of current state, pending decisions, and recommendations instead of dumping walls of text in the terminal.
 metadata:
-  version: 0.1.4
+  version: 0.1.7
 ---
 
 # live-dashboard
@@ -20,8 +20,32 @@ If `HC_TERMINAL_ID` is set, you run inside Herdr: read `references/herdr.md`. Ot
 
 ## What makes a good dashboard
 
-Lead with what needs the user's eyes or decision, and show rather than tell:
+Lead with what needs the user's eyes or decision:
 - **Status at a glance:** open with a concise header and KPI cards (`OverviewCardBlock`) or status callouts so the user reads the current state in seconds.
-- **Decisions up front:** one card per open decision with concrete options and a clear recommendation — never bury questions in prose.
-- **Show the evidence visually:** embed screenshots or mockups (`ImageBlock`/`ImageGallery`) instead of naming image paths, use charts for metrics/trends, and tables (`Table`) for diffs or comparisons (see `PROMPT.md`'s reference table for extra components).
-- **Tuck detail behind tabs or links:** use `Tabs` / `Accordion` for secondary detail, `@OpenUrl("dashboard://<pageId>")` to jump to another agent's dashboard or a sibling sub-dashboard (`$PAGE_DIR--<name>`), and `@OpenUrl("/abs/path/to/index.html")` to open standalone HTML / Atlas pages.
+- **Decisions up front:** one card per open decision with concrete options and a clear recommendation. Never bury a question in prose.
+- **Tuck detail away:** put secondary detail in `Tabs` or `Accordion`, or on a sub-dashboard (below).
+
+## Show the evidence
+
+Every claim the user might act on ("done", "fixed", "faster", "broken") shows what it rests on, on the page:
+- **What it looks like:** a screenshot with `ImageBlock`, before and after side by side in `ImageGallery`. Save shots under `$PAGE_DIR/shots/` and write the relative path (`shots/after.png`); never name a path the user has to go open.
+- **What ran:** the command and the lines of output that carry the result, in a `CodeBlock`: the failing assertion, the passing summary, the timing. Not the whole log.
+- **Numbers:** a chart for a trend or a comparison, a `Table` for exact values or a diff.
+- **What you didn't check:** say so in a `Callout("warning", ...)`, and mark a guess as a guess.
+
+## Draw it
+
+When you explain how parts connect, what happens in what order, or what changes between two versions, draw it rather than describe it:
+- **A sequence or a plan:** `Steps`.
+- **Options compared on the same points:** a `Table`, or `CompositeCardBlock` cards.
+- **Boxes and arrows** (an architecture, a flow, a sequence of calls, a state machine, a data model): `MermaidDiagram(code, title?)` in the page. It takes flowchart, sequence, state, class and ER diagrams; put the type header on its own line and keep it under ~40 nodes. The user clicks it to enlarge. For a large map the user will explore, build an HTML page and link it (below).
+
+## Link everything you name
+
+When the page names something the user can open, make it a button they click, not text they copy:
+- **A web page, PR or issue:** `Button("PR #12", @OpenUrl("https://github.com/..."), "tertiary")`.
+- **A local HTML page or report:** `@OpenUrl("/abs/path/to/index.html")`.
+- **Another agent's dashboard:** `@OpenUrl("dashboard://<pageId>")`.
+- **A sub-dashboard for detail** that would crowd this page (a full review, a long comparison): write it as a sibling page in `$PAGE_DIR--<name>` (the same patch flow) and link it with `@OpenUrl("dashboard://<pageId>--<name>")`.
+
+Group a card's links in one `Buttons` row at its end.

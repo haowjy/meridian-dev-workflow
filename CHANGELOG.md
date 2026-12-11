@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.28.2] - 2026-12-11
+
 - Bundled meridian-base updated to 0.26.4 (`/work-artifacts`: message running agents changes they need).
 
 ## [0.28.1] - 2026-12-11

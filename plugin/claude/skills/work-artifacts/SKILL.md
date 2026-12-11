@@ -31,6 +31,8 @@ work misleads every agent that reads it.
 Give it an `AGENTS.md` that orients a delegated agent arriving cold: the goal, the artifact
 layout, and what is settled versus still moving. Keep it current as the work
 shifts, following `/meridian-dev-workflow:qi-layer`.
+Running agents don't reread work-directory files: message them any change
+they need, such as added scope.
 
 Decisions scoped to one change go with it, in its commit message or a note
 beside what they explain; structural decisions go in the work directory. When
