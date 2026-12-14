@@ -127,3 +127,9 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   design-reference runs that record at all, for a body still pointing at a
   local path after a failed upload, and for a repo whose own template says
   to commit media: the repo's rule wins until its owner changes it.
+- **Merges and rebases route to `routine-coder` (`/dev-workflow`,
+  `/parallel-execution`).** On the next lead runs (`tech-lead`, `solo-dev`,
+  `ux-lead`) that merge or rebase: the lead spawns `routine-coder` with
+  `/merge-prep` attached instead of `coder`, and `routine-coder` resolves
+  conflicts from intent and checks the combined build. Watch for complex UI or
+  structural merge conflicts that outgrow `routine-coder`.

@@ -7,7 +7,7 @@ models:
   - {model: opus, effort: medium}
   - sol
   - {model: astra, no-fallback: true}
-subagents: [coder, reviewer, prober, explorer, investigator, kb-lead, cold-reader, subagent]
+subagents: [coder, routine-coder, reviewer, prober, explorer, investigator, kb-lead, cold-reader, subagent]
 effort: high
 skills:
   load: [solo-dev, code, testing, dev-workflow, dev-principles, llm-writing, work-artifacts, qi-maintenance, explore-and-engage, intent-modeling, agent-staffing]
