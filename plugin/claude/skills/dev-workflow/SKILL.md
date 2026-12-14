@@ -61,10 +61,10 @@ Once the whole feature is built, staff its review per `/meridian-dev-workflow:ag
 
 ## Merges and Rebases
 
-Hand every merge and rebase to `coder` with `/meridian-dev-workflow:merge-prep` attached. Skim
-the PRs being merged in and tell the coder what matters from each side and
-where they could overlap: `/meridian-dev-workflow:merge-prep` has it read the sources, and your
-brief tells it what to look for.
+Hand merges and rebases to `routine-coder` with `/meridian-dev-workflow:merge-prep` attached. Skim
+the PRs being merged in and tell it what matters from each side and where
+they could overlap: `/meridian-dev-workflow:merge-prep` has it read the sources, and your brief
+tells it what to look for.
 
 ## Knowledge Capture
 

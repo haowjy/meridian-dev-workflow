@@ -1,6 +1,6 @@
 ---
 name: coder
-description: Spawn for implementation that touches UI code, needs design or structural judgment (features, refactors, hard fixes), or is a merge or rebase; routine non-UI work with a settled approach goes to `routine-coder`. Split work by independent objective, never by layer or file count. Pass target behavior, source and design context (references and viewports for UI), constraints, acceptance criteria, and verification expectations. It keeps a new test only when the user asked for one, so pass that request on. Returns what changed, the failure modes it exercised, and verification by type.
+description: Spawn for open-ended or harder implementation (features, larger refactors, hard fixes, unsettled UI); directed work where the brief settles the approach, and merges or rebases, go to `routine-coder`. Split work by independent objective, never by layer or file count. Pass target behavior, source and design context (references and viewports for UI), constraints, acceptance criteria, and verification expectations. It keeps a new test only when the user asked for one, so pass that request on. Returns what changed, the failure modes it exercised, and verification by type.
 model: opus
 skills:
 - meridian-dev-workflow:code

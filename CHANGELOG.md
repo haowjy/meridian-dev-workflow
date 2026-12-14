@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.28.3] - 2026-12-14
+
 - `routine-coder`, `coder`: route by directed/settled-approach work vs. open-ended or harder work (drop the non-UI fence on `routine-coder`, add `ui-implementation`/`design-craft`/`agent-browser` to its `available` skills, and move merges/rebases with `/merge-prep` from `coder` to `routine-coder` across `/dev-workflow` and `/parallel-execution`); `solo-dev` and `ux-lead` add `routine-coder` to `subagents`.
 
 ## [0.28.2] - 2026-12-11
