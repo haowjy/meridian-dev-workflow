@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.28.4] - 2026-12-15
+
 - Agent model lists each cover a Claude, GPT and Google model as automatic backups. Added: `sol` to `product-lead`; `sonnet` to `routine-coder`; `grok` to `web-researcher`, `source-researcher`. Claude Code plugin: `routine-coder` now runs on `sonnet`.
 - Requires meridian-base 0.27 and meridian-prompter 0.9.7 (`argon` aliases removed, `glm` pinned to GLM 5.3).
 

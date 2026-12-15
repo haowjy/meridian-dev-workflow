@@ -2,12 +2,12 @@
   "schema_version": 1,
   "mars_version": "0.47.7",
   "plugin_name": "meridian-dev-workflow",
-  "version": "0.28.3",
-  "inputs_hash": "sha256:09336f8a2bde819490c292441a4cd1c9d9ab4c62f07908d13ea2f125dd32f4f5",
+  "version": "0.28.4",
+  "inputs_hash": "sha256:6513f14ea3c2803fe46faf45586c122fb2a656400029fd162f59be0cbc524178",
   "dependencies": {
     "meridian-base": {
-      "version": "0.26.4",
-      "commit": "fb092c8779fb87f4d4f73d415883c7e435b146ba"
+      "version": "0.27.0",
+      "commit": "ec2312de4830dd9be633f3f7c91a0992fb610ea5"
     },
     "openui-dashboard": {
       "version": "0.1.18",
@@ -15,7 +15,7 @@
     }
   },
   "files": {
-    "claude/.claude-plugin/plugin.json": "sha256:6d95ae75b7638acf4fdd91281e33227dad62361fe57ab8c17683466063599346",
+    "claude/.claude-plugin/plugin.json": "sha256:81e33a2d8e16fc0123c6992df290a380fe75fd734fa4a36d4bd7dc523eea28fc",
     "claude/agents/browser.md": "sha256:591478f9da3502a3709a501842ccafdb6254c27c1334ba9cb48b8532a9565589",
     "claude/agents/coder.md": "sha256:aa1319ffbec5bac7617fac8080c63d875336dce4fc6effd08763a599841cce5f",
     "claude/agents/cold-reader.md": "sha256:b8a277ab081a36d60794010e6c5152ce34e64a270d926dbb3b1f0f4717a8e2df",
@@ -271,7 +271,7 @@
     "opencode/hooks/protect-tmux-server/run.py": "sha256:4266b3ecdffdcea57cd9c02f05a3e07665dd5c6201e05c94f79a3eee647d415f",
     "opencode/hooks/protect-tmux-server/run.sh": "sha256:d92bb2c9e2fde4eb0bd6332ffef8cad4428444b752c2e3c6bf38f76b4ea8ba81",
     "opencode/index.mjs": "sha256:4381ca719677249d824dcfa36b5e9eaabda03182b8014fbe4577d4cb847b8263",
-    "opencode/package.json": "sha256:f7df6ce6a16005e3cd3795510e2cfc49f8316a89a836fe1f4c370f4ceb5aa2f1",
+    "opencode/package.json": "sha256:247d1ebfc73b6d57ad6693585aeb2f08a421e60865b3c69dcb8c3c763ba5b875",
     "opencode/skills/agent-browser/SKILL.md": "sha256:c149f53f7a9bede770735d9b122748e546ed8306d88125e94a2fe7350b6057ec",
     "opencode/skills/agent-staffing/SKILL.md": "sha256:67a327e287fb17e50ce389262f2ce4c4aa660d93a1dfb57cfab1373c46022ea6",
     "opencode/skills/agent-staffing/resources/reviewers.md": "sha256:0b2eebbabd8077ef048e09caa177c33ee786184b99deaaeaf24b6ce5e115d6a4",
@@ -499,7 +499,7 @@
   },
   "root_files": {
     ".claude-plugin/marketplace.json": "sha256:f3806da86a21330a13d3bea194f6e632c2b339b29538d64335986eb0dd4f5435",
-    "package.json": "sha256:94b94050558785874dcd9adb5240295dd8b2d025a65938d2a1b9dc1a5abd7fd4"
+    "package.json": "sha256:485535b1f14400651210febc39f3e739eaa7301e2ac987f18e21fe2114579710"
   },
   "root_directories": [
     ".claude-plugin"
