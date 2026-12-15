@@ -9,6 +9,7 @@ models:
   - {model: sol, effort: medium}
   - {model: hydrogen, effort: medium}
   - {model: sonnet, effort: medium}
+  - grok
 effort: high
 subagents: [explorer, web-researcher, subagent]
 skills:

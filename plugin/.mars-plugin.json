@@ -3,7 +3,7 @@
   "mars_version": "0.47.7",
   "plugin_name": "meridian-dev-workflow",
   "version": "0.28.3",
-  "inputs_hash": "sha256:bc5d94310666ba3aea703276f2800f90bbf619139b03b1c8a6544d5368ea7a7e",
+  "inputs_hash": "sha256:09336f8a2bde819490c292441a4cd1c9d9ab4c62f07908d13ea2f125dd32f4f5",
   "dependencies": {
     "meridian-base": {
       "version": "0.26.4",
@@ -28,7 +28,7 @@
     "claude/agents/prober.md": "sha256:39d56b84d101eec2bcbc4cc3636bc69dd9e265444d4bb183877463ff1a39fd26",
     "claude/agents/product-lead.md": "sha256:a1c3029d56dbe9b4fe493d387111e79f66b80b6314a64ce6cb087a224d865a59",
     "claude/agents/reviewer.md": "sha256:3dda89c7810b25061eeca10715d29aae49eb29c55c9960fb7835bc32bb476774",
-    "claude/agents/routine-coder.md": "sha256:0e196742937cf0716a0b1ce64b9c7feb71b4f40de21f075045ee5d0ac3ee1651",
+    "claude/agents/routine-coder.md": "sha256:00674e7243971bb7ba96942e7a6bc96a97b0bb2941c27cb0156d0fc70002ca42",
     "claude/agents/session-miner.md": "sha256:fa5e34a3ae5c354897ce05537a6767e333f3851b9dd42b2160b7008fc58f08eb",
     "claude/agents/solo-dev.md": "sha256:28607fd7b17dbf9895757fbc524e21ecea39913698cb80e1463161ebaf5e0589",
     "claude/agents/source-researcher.md": "sha256:f4fe4fcc4ba2bdadf7774917fcc4156d88858a9f8e8d0553a113df1825179a8b",

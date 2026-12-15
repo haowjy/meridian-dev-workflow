@@ -8,6 +8,7 @@ models:
   - deepseek
   - hydrogen
   - haiku
+  - grok
 effort: high
 skills:
   load: [research-web]

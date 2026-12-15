@@ -7,6 +7,7 @@ models:
   - terra
   - luna
   - { model: deepseek, no-fallback: true }
+  - sonnet
 effort: high
 skills:
   load: [code, dev-principles, testing, work-artifacts, qi-maintenance]

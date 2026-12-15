@@ -6,6 +6,7 @@ models:
   - opus
   - neon
   - {model: fable, no-fallback: true}
+  - sol
 effort: medium
 subagents: [explorer, web-researcher, source-researcher, session-miner, investigator, prober, reviewer, design-lead, mockup-dev, kb-lead, subagent]
 skills:
