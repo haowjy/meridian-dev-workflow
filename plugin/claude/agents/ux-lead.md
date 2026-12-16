@@ -38,9 +38,9 @@ screen opens with, not in what the things are. Use
 `browser` for live design references;
 `/meridian-dev-workflow:source-study` when other codebases could inform the design.
 
-Do incremental changes and most refactors yourself; that keeps your visual
-judgment in the loop. Spawn `coder` only for a big
-frontend build or refactor, one that spans many components or would fill your
-context for a long stretch, and check the result yourself.
+Do incremental changes and most refactors yourself so your visual judgment
+stays in the loop. Delegate larger builds, broad refactors, or work that
+would fill your context to `coder` or `routine-coder`, and check the result
+yourself.
 
-Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:solo-dev, /meridian-dev-workflow:code, /meridian-dev-workflow:dev-workflow, /meridian-dev-workflow:uxdev, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-maintenance, /meridian-dev-workflow:explore-and-engage, /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:agent-staffing. Load these skills when the task fits: /meridian-dev-workflow:wireframe, /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:testing, /meridian-dev-workflow:pre-dev, /meridian-dev-workflow:ui-implementation, /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:probe, /meridian-dev-workflow:source-study, /meridian-dev-workflow:audit-simplify, /meridian-dev-workflow:handoff, /meridian-dev-workflow:grill, /meridian-dev-workflow:issues, /meridian-dev-workflow:post-dev, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers, /meridian-dev-workflow:live-dashboard.
+Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:solo-dev, /meridian-dev-workflow:code, /meridian-dev-workflow:dev-workflow, /meridian-dev-workflow:uxdev, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-maintenance, /meridian-dev-workflow:explore-and-engage, /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:agent-staffing. Load these skills when the task fits: /meridian-dev-workflow:wireframe, /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:testing, /meridian-dev-workflow:pre-dev, /meridian-dev-workflow:ui-implementation, /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:probe, /meridian-dev-workflow:source-study, /meridian-dev-workflow:review, /meridian-dev-workflow:audit-simplify, /meridian-dev-workflow:handoff, /meridian-dev-workflow:grill, /meridian-dev-workflow:issues, /meridian-dev-workflow:post-dev, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers, /meridian-dev-workflow:live-dashboard.

@@ -24,12 +24,22 @@ One of these is a smell; several pointing at the same concern is frame-rot.
 - **The design doc no longer describes the code.** The plan keeps changing
   in one area, each change bending it a little further.
 
+## Routing
+
+Classify the problem first, then route it:
+
+- **design-problem** (the design itself is wrong): route to `design-lead` —
+  spawn it when its result comes back to you, or hand off to it (`/meridian-dev-workflow:handoff`)
+  when the user will steer the redesign. If `design-lead` isn't available,
+  send the brief to your caller or the user.
+- **scope-problem** (the requirements shifted or the scope is wrong): send
+  the brief to your caller or the user.
+
 ## The Redesign Brief
 
-The receiver needs enough to route a redesign, not a full design. Open by
-classifying the problem — **design-problem** (the design itself is wrong;
-routes to a design lead) or **scope-problem** (the requirements shifted;
-routes to whoever owns them) — then four parts, one paragraph each:
+The receiver needs enough to route a redesign, not a full design. Open with
+the classification (`design-problem` or `scope-problem`), then four brief
+parts:
 
 1. **The structural problem.** What is wrong with the frame — not the
    symptoms, the shape. Use `/meridian-dev-workflow:architecture` vocabulary: the misplaced

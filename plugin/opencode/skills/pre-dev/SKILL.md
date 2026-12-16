@@ -10,7 +10,7 @@ metadata:
 Run this before implementation starts, while the before-state still exists.
 
 - **Checkout.** Put feature work in a worktree of its own unless the
-  project's `AGENTS.md` says otherwise, and make it the task's default
+  project's instructions say otherwise, and make it the task's default
   checkout for delegated agents; a worktree from another task is not this
   one's. Build there the generated artifacts the
   project's checks need, so the first check doesn't fail on a missing build.

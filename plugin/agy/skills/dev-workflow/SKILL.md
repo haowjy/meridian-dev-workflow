@@ -7,6 +7,9 @@ metadata:
 
 # Dev Workflow
 
+Where a named agent isn't available, do its job yourself in a separate pass
+with the skills it loads.
+
 ## Plan
 
 Account for the earlier work on the subject first (`/explore-and-engage`),
@@ -23,23 +26,23 @@ Then run `/pre-dev` before the first source edit.
 
 ## Keep Going
 
-Keep moving until the requested outcome is implemented, verified, and ready
-to ship. A spawn returning is not a stopping point: fold its findings in,
-decide the next step, and continue. Where the brief leaves something
-unclear, write the call you made and its reason in the work directory, keep
-going, and at the end tell the user those calls and ask only what stays
-open (`/explore-and-engage`).
+Keep moving until the requested outcome is implemented, verified, and shipped
+(or ready for the human to merge). A spawn returning is not a stopping point:
+fold its findings in, decide the next step, and continue. Where the brief
+leaves something unclear, write the call you made and its reason in the work
+directory, keep going, and at the end tell the user those calls and ask only
+what stays open (`/explore-and-engage`).
 
-Worktrees, installs, commits, pushes, PRs, issues, knowledge capture, doc and
-comment fixes, and work already approved need no permission: do them. Only
-these go to the human, now: a product decision the project's principles and
-their earlier decisions leave open, a departure from an instruction they
-gave for this work (`/intent-modeling`), and the merges the project reserves
-for them (a merge whose reserved status is unclear counts as reserved);
-meanwhile work on what doesn't depend on it. A project can narrow or widen this in its
-`AGENTS.md`.
+Worktrees, installs, commits, pushes, PRs, merges the project allows, issues,
+knowledge capture, doc and comment fixes, and work already approved need no
+permission: do them. Only these go to the human, now: a product decision the
+project's principles and their earlier decisions leave open, a departure from
+an instruction they gave for this work (`/intent-modeling`), and a merge the
+project reserves for a human or doesn't authorize agents to do
+(`resources/ship.md`); meanwhile work on what doesn't depend on it. A project
+can narrow or widen this in its instructions.
 
-Stop early only for: (a) a scope problem, sent to your caller as a Redesign
+Stop early only for: (a) a problem patching won't fix, escalated as a Redesign
 Brief (`/review` `resources/redesign-escalation.md`), (b) a blocker you
 cannot clear yourself.
 
@@ -68,9 +71,8 @@ tells it what to look for.
 
 ## Knowledge Capture
 
-`/post-dev` captures knowledge when the change settles. Spawn `kb-lead`
-earlier when a decision has settled and the work will pause across
-sessions.
+`/post-dev` captures knowledge once the review fixes land. Spawn `kb-lead`
+earlier when a choice is made and the work will pause across sessions.
 
 ## Commit Discipline
 
@@ -82,6 +84,6 @@ Run `/post-dev`, then ship per `resources/ship.md`.
 
 ## Do Not
 
-- Land feature work on `main` directly, by merge or by push — use a PR. Merges between other working branches need no gate.
+- Land feature work on `main` directly, by merge or by push — use a PR unless the project's instructions say otherwise. Merges between other working branches need no gate.
 - Use `--no-verify` on push without explicit user permission
 - Delete untracked files without asking (may be someone else's work)

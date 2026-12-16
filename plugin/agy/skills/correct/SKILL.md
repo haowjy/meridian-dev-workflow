@@ -15,8 +15,9 @@ the agent to the mistake, and change that.
 Start from the correction the human gave or the mistake they name. Read the
 session where it happened: what the agent read, what it was told, what it
 did (`session-miner` finds the passages; read them yourself). When the
-human asks for a sweep, look for the same mistake in recent sessions,
-reverts and review comments.
+human asks for a sweep, check the project KB's recurring-mistakes log if it has
+one (`/knowledge-layers` `resources/recurring-mistakes.md`) and look for the same
+mistake in recent sessions, reverts and review comments.
 
 A single occurrence can be a bad run, with nothing in the setup to blame.
 When that's what the evidence shows, say so and change nothing.
@@ -45,8 +46,8 @@ every copy is.
   strongest first. One owner per piece of state and one supported way per
   task, with the old way and its dead examples deleted; then types, so the
   bad state can't be written; then a lint whose error names what to use
-  instead, proven to fail on a real past mistake. This is a code change: it
-  goes through the project's normal flow, not in with the correction.
+  instead, proven to fail on a real past mistake. Follow the project's normal
+  code workflow (branch, tests, review) for code fixes.
 - **A prompt:** fix it at its source. When the source is the project
   you're working in, edit it there for the owner to review. When it's an
   installed package, leave the installed copy alone, since the next sync

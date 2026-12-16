@@ -18,5 +18,5 @@ for each of those shapes.
   drops) gets its own page under `.context/state-machines/`: the shape
   drawn once, its rules, and a table of how each instance differs from them.
 - **Too complex.** A machine with more states or rules than its job needs,
-  or one built several times over, gets a note in the `TODO` of the
-  `.context/` beside it, saying what could go.
+  or one built several times over, gets a deferred-work note where the project
+  keeps them, saying what could go.

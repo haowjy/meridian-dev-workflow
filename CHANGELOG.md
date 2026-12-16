@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.28.6] - 2026-12-16
+
 - `/agent-staffing` How Many: spawn an agent when it buys parallel work, a fresh context (including an independent reviewer) or separate instructions.
 - `/agent-staffing`: a new How Many section scales the number of agents to the work's size and risk. Model Selection now matches the model to the work's difficulty from the role's configured models and their notes; upgrading mid-task still needs reviewed evidence of failures.
 - `/dev-workflow`: dropped "settled" as the knowledge-capture trigger (`/post-dev` captures once review fixes land; early capture when a choice is made before a pause).

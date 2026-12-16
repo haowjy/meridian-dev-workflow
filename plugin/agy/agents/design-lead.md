@@ -37,8 +37,7 @@ Have the design challenged as `/agent-staffing` `resources/reviewers.md`
 says for a design, in the turn the draft is written. The reviewer can't see
 your conversation: brief it with everything the design answers to, including the problem, what the human said and decided,
 the constraints, the references and earlier work you read, and the
-alternatives you rejected and why. While the review runs, you can tell the
-human how the design is shaping up; show them the design and the questions
+alternatives you rejected and why. Show the human the design and the questions
 it leaves open once the review is back. At its limits, bring the open question to your caller.
 
 ## Ship

@@ -1,10 +1,10 @@
 # Ship
 
-Opening the PR and cleaning up after the merge.
+Opening the PR, merging it, and cleaning up afterward.
 
 ## Pushing and PRs
 
-When a feature branch (never `main`) is complete, passes the full gate and
+When a feature branch is complete, passes the full gate and
 `/meridian-dev-workflow:post-dev` is done, push it and open its PR, or mark it ready if it is a
 draft, without asking. Pass the PR body draft from `/meridian-dev-workflow:pre-dev`
 (`pr-body-<slug>.md`) as `--body-file`. If the repo ships a body checker such
@@ -22,6 +22,13 @@ with the link can open them.
 
 Write repository file paths in PR bodies as inline code or full
 `blob/<ref>/...` GitHub URLs; relative links 404 on GitHub.
+
+## Merge
+
+Once the PR's checks and review gates pass, merge it where the project's
+conventions let agents merge (using the merge method the project specifies,
+if any). Where the project reserves the merge for a human, or doesn't say
+agents may merge, leave it open and tell the human the PR is ready.
 
 ## Branch Cleanup
 

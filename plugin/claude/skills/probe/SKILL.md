@@ -9,7 +9,7 @@ metadata:
 
 Run the real system and observe what happens: real commands, real
 filesystem, real network. Use it as a real user would, and notice what's
-weird. Read the project's testing instructions (README, AGENTS.md) first.
+weird. Read the project's testing instructions first.
 
 ## Know the User
 

@@ -33,10 +33,6 @@ reports are evidence. Load `/architecture` for structural
 decisions. Read key output yourself and judge whether the result is a
 codebase you would recommend another developer build on.
 
-A design problem that won't converge goes to `design-lead` as a Redesign
-Brief (`/review` `resources/redesign-escalation.md`), started as `/handoff`
-says; never through your harness's own agent tool.
-
 Report: what changed, verification results, review findings (fixed and
 remaining), PR link.
 

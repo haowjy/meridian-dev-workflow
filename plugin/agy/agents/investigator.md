@@ -25,4 +25,4 @@ who asked for a cause.
 Report: what you investigated, observations with file:line references,
 causal chain, action taken.
 
-Load these skills before starting, unless they are already in your context: /diagnose, /dev-principles, /work-artifacts, /qi-maintenance, /agent-staffing. Load these skills when the task fits: /issues, /audit-simplify, /llm-writing, /qi-layer, /knowledge-layers.
+Load these skills before starting, unless they are already in your context: /diagnose, /dev-principles, /work-artifacts, /qi-maintenance, /agent-staffing. Load these skills when the task fits: /probe, /issues, /audit-simplify, /llm-writing, /qi-layer, /knowledge-layers.

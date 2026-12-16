@@ -11,15 +11,15 @@ its fixes, and the runtime check.
 
 ## Who Reviews
 
-- One `reviewer`, spawned without `-m`, is the default. It reviews
+- One `reviewer`, on its configured model, is the default. It reviews
   everything about the change and loads the skills its findings call for. Brief it with what the feature
   is for, what the user decided or chose not to guard, where the change
   landed, the risks you see, and the earlier review reports on the same code,
   so it can tell a recurring concern from a new one.
 - Add a second `reviewer` only when you can name a risk in this change the
-  first is likely to miss. Reviewers started together each get `-m` from a
-  different lab (for example, `opus` and `neon`), chosen from `meridian
-  spawn subagents reviewer`; without `-m` they land on the same model. Brief
+  first is likely to miss. Start parallel reviewers on models from different
+  labs, chosen from the reviewer's configured models (for Meridian, see
+  `meridian.md`); without an override they land on the same model. Brief
   each report-only, since a reviewer that fixes changes the code under the
   other, and send their combined findings to one agent to fix: the second
   reviewer costs that fix pass as well as its own review.
@@ -38,8 +38,7 @@ conflicting findings using the design and evidence.
 
 Read the findings by concern, the code behind one responsibility, before
 fixing any. Blocking structure findings, findings that share a cause, and a
-frame-rot verdict go to `design-lead` (the user, when you can't spawn
-one) as a Redesign Brief (`/meridian-dev-workflow:review`
+frame-rot verdict escalate as a Redesign Brief (`/meridian-dev-workflow:review`
 `resources/redesign-escalation.md`) with the report, not to a patch:
 symptoms patched one at a time bring the cause back in the re-review. A
 question about what the feature should do goes to the user.
@@ -52,8 +51,8 @@ fixes from the report together: a fresh `reviewer`, briefed with the fix
 commits, the report they answer, and what each fix was meant to end. It
 reviews the fixes and what they touch, not the whole change again. When the
 fixes reshape the change, or the first review missed a kind of problem it
-should have caught, put the re-review on a different lab from the first
-(`-m` from `meridian spawn subagents reviewer`).
+should have caught, put the re-review on a model from a different lab than
+the first (for Meridian, see `meridian.md`).
 
 Defects the prober finds go back to the agent that built that part, who
 fixes and checks them; read the fix diffs yourself, then send the prober
@@ -63,9 +62,9 @@ A re-review or probe re-check that still finds blocking problems ends the
 round, even when the findings shrank since the last round or each has one
 clear cause: no further fix round, re-review, or final check. Another
 round on the same code is where fixes start adding a second path beside the
-first. Take them to `design-lead`, or to the user when they turn on what
-the feature should do. A failed redesign goes to your caller: the problem
-usually sits in scope or requirements.
+first. Escalate them as a Redesign Brief (`/meridian-dev-workflow:review`
+`resources/redesign-escalation.md`); a failed redesign usually signals a
+scope problem.
 
 ## Reviewing Requirements or a Design
 

@@ -7,7 +7,7 @@ metadata:
 # Review
 
 Find what would hurt the people who use this change and the people who next
-change its code. Start from the project's own rules (`AGENTS.md`,
+change its code. Start from the project's own rules (its instructions,
 CONTRIBUTING, design docs) and the user's prompt or brief: they override
 generic judgment and decide what counts as a real defect here. Keep the goal
 in view: read what the change is for (the plan, issue, or brief) and judge
@@ -22,11 +22,11 @@ Judge the code as it stands, not the delta. Use the diff
 (`git diff <base>...HEAD`) to find the touched surface, then read that
 surface whole yourself: the full file, the concern it belongs to, its
 neighbors and callers. Your judgment rests on that reading. A serious
-problem you trace outside the diff is a finding like any other. Hand the
-sweeps past it to one `explorer` with all your questions: what the change
-left without a caller, every other place a finding's pattern recurs, how
-the rest of the codebase already does what the change does. Read the code
-behind what comes back before it becomes a finding.
+problem you trace outside the diff is a finding like any other. Hand sweeps
+past it to `explorer` (what the change left without a caller, other places a
+finding's pattern recurs, how the rest of the codebase already does what the
+change does). Read the code behind what comes back before it becomes a
+finding.
 
 A re-review, whose brief names the fix commits and the report they answer,
 reviews the fixes and what they touch. Check that each fix ends its finding

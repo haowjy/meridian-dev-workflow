@@ -7,8 +7,6 @@ metadata:
 
 # Shared Dao
 
-Load `/meridian-dev-workflow:qi-layer` if it isn't already loaded.
-
 ## Core Discipline
 
 Check important terms. Reuse existing names when they

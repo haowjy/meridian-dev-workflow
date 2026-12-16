@@ -44,8 +44,9 @@ grep. For a performance regression, measure a baseline first, vetted per
 
 Apply the fix with the loop failing, watch it pass, then rerun the original
 scenario. Put the repro command with its inputs, and the cause, in the
-commit message. Keep the loop as a regression test only when the user asked
-for one, with its red output from before the fix; otherwise delete it with
-the instrumentation and throwaway code. When no seam reproduces the bug
+commit message. Keep the loop as a regression test only when the project's
+testing rules or the user asked for one, with its red output from before the
+fix; otherwise delete it with the instrumentation and throwaway code. When no
+seam reproduces the bug
 cheaply, or the fix exposes tangled callers or hidden coupling, report that
 as a structural finding (`/audit-simplify`).

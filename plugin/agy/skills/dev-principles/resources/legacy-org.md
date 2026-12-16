@@ -1,6 +1,6 @@
 # Large-Org / Legacy Brownfield Posture
 
-Default when the repo's `AGENTS.md` doesn't state its own posture and the
+Default when the repo's instructions don't state its own posture and the
 codebase is a shared monorepo, multi-team service, or legacy system with
 unknown callers. The repo's rules and the user's prompt override this where
 they speak.

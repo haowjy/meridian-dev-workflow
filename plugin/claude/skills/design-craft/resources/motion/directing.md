@@ -88,9 +88,9 @@ something travels, whether an attack connects, or whether the trees stay
 put. Review each beat as a sequence, in whatever drives it: scroll position
 for a scroll film, time for an autoplaying or click-started animation.
 
-1. Capture the beat densely: at least twelve evenly spaced frames across a
-   beat with action in it, plus frames at its key moments (an impact, a
-   landing, a cut). For a scroll-driven page open in `/meridian-dev-workflow:agent-browser`, this
+1. Capture the beat densely: enough evenly spaced frames to read the motion
+   and continuity (around a dozen across a beat with action in it), plus
+   frames at its key moments (an impact, a landing, a cut). For a scroll-driven page open in `/meridian-dev-workflow:agent-browser`, this
    skill's `scripts/motion-strip.sh` captures a scroll range as a tiled
    strip and can record a video of it. For a time-based animation, record a
    video and pull frames from it, or pause it at evenly spaced times.
