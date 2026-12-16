@@ -8,35 +8,16 @@ metadata:
 
 # UX References
 
-The repo's `AGENTS.md`, design docs, and user instructions override this skill.
+Study how shipped apps solve the user's job on the screen in question (starting a chat, finding a file), not the component built so far; apps that solve it with a different shape matter most. Cover how each looks (form, density, hierarchy, states, desktop and emulated mobile) and how it behaves (placement, inline vs. overlay, keyboard, errors, motion).
 
-Study **both** halves for every reference app — not just static screenshots:
-- **UI:** visual form, density, hierarchy, and states (desktop, and mobile through device emulation, not only a narrow window).
-- **UX:** where it sits, what opens inline vs. overlay/route, how it behaves on click/keyboard/edit/error, and how it moves and feels.
+Run the study end to end without checking in:
 
-Frame the study around the user's job on the screen in question (starting or resuming a chat, finding a file), not around the name of the component built so far. Apps that solve the same job with a different shape are the references most worth finding.
+1. Read the project's reference library first (its `AGENTS.md` names it; if there is none, start one and link it there), and research only what's missing or stale.
+2. List every shipped app that solves the job, not only the ones the human named.
+3. Per app, in parallel (`browser`, else `/agent-browser`): use the real app and read its docs and changelogs. Screenshot key states and record interactions that move. Read source (`/source-study`) where behavior depends on mechanics.
 
-## Read First, Then Run the Study
+Use the browser profile the instructions name for apps behind a login. Only the user signs in: at a login wall, cover the app from write-ups, mark it unverified live, and ask the user to sign in with the command the instructions give. Don't get past bot checks.
 
-Look for an existing shared UX-references space (via `AGENTS.md` or a configured context). Read it first and research only what's missing, stale, or unverified in-app. If none exists yet, keep findings in a shared folder for the project and link it from `AGENTS.md` so later sessions reuse it.
+Stay read-only in live apps: don't send, edit, delete, change settings, spend money or create accounts. Keep private data (emails, tokens, chat titles) out of captures.
 
-The study is yours to run end to end without checking in: study the element or pattern the session is designing now, choose the apps, run the lanes, save the findings.
-
-1. **Candidate list first** (web search, or `web-researcher`): every shipped app that solves this job, not only the ones the human named.
-2. **Then, in parallel, per app or small group of apps:**
-   - **Live apps** (`browser` where available, else `/agent-browser`): drive the real interaction, and read that app's docs, changelogs and teardowns in the same lane. Capture each key state as a screenshot and each interaction that moves as a short recording with a contact sheet.
-   - **Open-source code** (`/source-study`): read implementations when behavior depends on mechanics; cite the commit and paths.
-
-For apps behind a login, use the signed-in browser profile the project or user instructions name for reference work. Without one, or when an app still shows a login wall or a bot check, don't try to get past it: cover it from write-ups and mark it unverified live.
-
-## Safety
-
-- Stay read-only in live apps: look, hover, open menus and dialogs; don't send, edit, delete, or change settings.
-- Don't close or restart the user's running browser, spend money, or publish/notify others. Don't create accounts.
-- Check captures for private data (emails, tokens, billing, chat titles) before saving.
-
-## Save and Return
-
-Organize findings in the shared space as a topic-based knowledge tree (`/knowledge-layers`), keeping pages product-neutral and media compatible with the repo's `.gitignore`. Date each page, cite screenshots/URLs/commits, compare consensus vs. outliers by context, and note what couldn't be verified live.
-
-Return the design answer and a recommendation for this product written in its existing design tokens, type roles, and components. Propose a new token or component only where the references show the system lacks one, and say so.
+Save findings in the library by topic, product-neutral, dated and sourced. Return the design answer as a recommendation in this product's existing design tokens and components, naming any the system lacks.
