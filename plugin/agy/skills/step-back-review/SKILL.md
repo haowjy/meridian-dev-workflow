@@ -1,11 +1,11 @@
 ---
-name: audit-simplify
-description: 'Use when patches, rules, or user-facing states keep piling up, when a change adds a module, abstraction, or seam, or when the user asks to step back and simplify: strict structural review and simplification audit.'
+name: step-back-review
+description: 'Use when fixes, guards, rules or user-facing states keep piling up on one area, the same kind of mistake keeps coming back, or the user asks to step back and simplify: a strict review of the area''s structure, by a fresh reviewer when you can spawn one, and the simplifications it finds.'
 metadata:
   type: mode-shift
 ---
 
-# Audit Simplify
+# Step-Back Review
 
 Step out of building or patching and inspect the whole area — the code, its
 callers, its data, and what the user sees — not only the latest diff. The
@@ -23,7 +23,7 @@ taste. Never "simplify" by cramming logic into clever one-liners, generic
 mega-helpers, or a new indirection layer that leaves the reader holding the
 same mental load.
 
-## Audit Lenses
+## Lenses
 
 - **Core problem and user surface.** State from first principles what problem
   this area solves and what each part earns for the user or the system. Cut
@@ -56,14 +56,13 @@ docs drift, verdict shape). The sections below are for whoever owns the area.
 
 ## Challenge Your Assumptions
 
-You anchor on the trade-offs of an area you built or steered. When your
-role can spawn a `reviewer`, bring in a fresh one on its configured model
-(`/agent-staffing` Model Selection), briefed report-only with the area, the
-assumptions you want challenged, and `/audit-simplify` attached; you act on
-the combined findings below. Skip spawning a reviewer when the feature's
-review round in `/agent-staffing` `resources/reviewers.md` has already ended.
-When you cannot spawn a reviewer, state the area's existing premises
-explicitly and attack each one before keeping it.
+You anchor on the trade-offs of an area you built or steered. When you can
+spawn a `reviewer`, have a fresh one review the area with
+`/step-back-review` attached, briefed report-only with the area, the
+premises you want challenged, and that its task is a step-back review of
+the area's structure; act on its findings with your own below. When you
+can't, state the area's existing premises explicitly and attack each one
+before keeping it.
 
 ## Act on What You Find
 

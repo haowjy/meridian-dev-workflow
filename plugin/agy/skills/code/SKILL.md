@@ -23,7 +23,8 @@ goes in the current change, and a larger one gets its own change now. Name each
 fix in your report. File an issue only when the fix needs a product decision or
 is a project of its own.
 
-Follow the project's patterns. A better pattern replaces the old one everywhere
+Before writing new code, find what the codebase already has for the job and
+build on it. Follow the project's patterns. A better pattern replaces the old one everywhere
 in the same change, and the old one is deleted. For refactors, preserve
 behavior unless the task explicitly changes it.
 

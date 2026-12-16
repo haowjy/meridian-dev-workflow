@@ -59,15 +59,20 @@ code or the test.
 
 ## Review
 
-Once the whole feature is built, staff its review per `/agent-staffing`
+Once the whole feature is built, go back over the branch before its
+review: reread what the human said and observed while it was built and
+group the fixes that share a cause. When fixes piled up on one area or the
+same kind of mistake came back, run `/step-back-review` on that area. Quick
+fixes made while iterating are material for this pass, not the final shape.
+Then staff its review per `/agent-staffing`
 `resources/reviewers.md`, and prepare `/post-dev` while it runs.
 
 ## Merges and Rebases
 
-Hand merges and rebases to `routine-coder` with `/merge-prep` attached. Skim
-the PRs being merged in and tell it what matters from each side and where
-they could overlap: `/merge-prep` has it read the sources, and your brief
-tells it what to look for.
+When you hand off a merge or rebase, attach `/merge-prep`, skim the PRs
+being merged in, and tell the agent what matters from each side and where they could overlap:
+`/merge-prep` has it read the sources, and your brief tells it what to look
+for.
 
 ## Knowledge Capture
 

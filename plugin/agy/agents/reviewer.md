@@ -25,4 +25,4 @@ On a review of finished code, then fix every finding you are confident how
 to fix, as `/review` `resources/fixes.md` says. On a re-review, a plan
 or design review, or when your brief says report-only, only report.
 
-Load these skills before starting, unless they are already in your context: /dev-principles, /review. Load these skills when the task fits: /code, /ui-implementation, /design-craft, /agent-browser, /agent-staffing, /shared-dao, /md-validation, /information-architecture, /audit-simplify, /test-architecture, /review-alignment, /architecture, /tech-docs, /llm-writing, /probe.
+Load these skills before starting, unless they are already in your context: /dev-principles, /review. Load these skills when the task fits: /code, /ui-implementation, /design-craft, /agent-browser, /agent-staffing, /shared-dao, /md-validation, /information-architecture, /step-back-review, /test-architecture, /review-alignment, /architecture, /tech-docs, /llm-writing, /probe.

@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.29.0] - 2026-12-16
+
 - Bundles meridian-base 0.28.0: model descriptions say what each model is like, with no briefing guides; `muse-contributor` is removed; `/zoom-out` no longer says "step back".
 - `/code`: before writing new code, the coder finds what the codebase already has for the job and builds on it.
 - `browser`: dropped the on-request `muse-contributor` model, removed from meridian-base.
