@@ -121,6 +121,7 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   instead of probing again; the full suite runs on the commit sent to
   review and the commit shipped, and a review fix reruns only its tests;
   `/post-dev` catches user docs the change made stale.
+- **`/ux-references` trigger, fan-out, and depth (`skills/ux-references/SKILL.md`, `ux-lead`, `uxdev`).** On the next UI rounds: `ux-lead` runs `/ux-references` once and passes findings into `mockup-dev` briefs (so parallel `mockup-dev` spawns don't re-research or collide on the library); plain fixes inside an existing pattern do not load `/ux-references`; and new topic pages record driven interactions with before/after states and phone captures instead of signed-out marketing/docs pages.
 - **PR media goes up with `gh --attach` (`/agent-browser`, `/dev-workflow`
   ship).** On the next PR with visible changes: screenshots, plus one short
   video of the main flow from the browser run that showed it works, are

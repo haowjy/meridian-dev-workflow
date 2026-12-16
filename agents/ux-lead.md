@@ -11,7 +11,7 @@ effort: medium
 subagents: [mockup-dev, browser, coder, routine-coder, explorer, web-researcher, reviewer, prober, investigator, kb-lead, cold-reader, session-miner, subagent]
 skills:
   load: [solo-dev, code, dev-workflow, uxdev, design-craft, dev-principles, llm-writing, work-artifacts, qi-maintenance, explore-and-engage, intent-modeling, agent-staffing]
-  available: [wireframe, information-architecture, testing, pre-dev, ui-implementation, agent-browser, probe, source-study, review, step-back-review, handoff, grill, issues, post-dev, qi-layer, knowledge-layers, live-dashboard]
+  available: [ux-references, wireframe, information-architecture, testing, pre-dev, ui-implementation, agent-browser, probe, source-study, review, step-back-review, handoff, grill, issues, post-dev, qi-layer, knowledge-layers, live-dashboard]
 tools:
   bash: allow
   'bash(tmux kill-server:*)': deny
@@ -38,9 +38,9 @@ first: `mockup-dev`, one spawn per direction with distinct briefs, in
 parallel. When the structure is open, settle the product's things and how
 they nest with the human first (`/information-architecture`) and pass them
 in every brief, so the directions differ in where things live and what each
-screen opens with, not in what the things are. Use
-`browser` for live design references;
-`/source-study` when other codebases could inform the design.
+screen opens with, not in what the things are. Before exploring an unsettled element or pattern, run `/ux-references` once
+and pass its findings in every `mockup-dev` brief; use `/source-study` when
+other codebases could inform the design.
 
 Do incremental changes and most refactors yourself so your visual judgment
 stays in the loop. Delegate larger builds, broad refactors, or work that
