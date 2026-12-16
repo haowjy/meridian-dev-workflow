@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- Bundles meridian-base 0.27.5: `session-miner` names no tool and returns the command that opens each passage.
+
 ## [0.28.8] - 2026-12-16
 
 - Plugin bundles meridian-base 0.27.4.
