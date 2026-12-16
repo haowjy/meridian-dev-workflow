@@ -3,9 +3,9 @@ name: reviewer
 description: "Spawn to review a plan before code is written, a finished change, or a requirements or design artifact: correctness, regressions, structure, efficiency, security, and what the end user would hit. One reviewer covers all of these and loads the skills its findings call for. Pass what changed, prior user decisions, the risks to check, and earlier reports on the same code; for a re-review, the fix commits and the report they answer. It reviews the code as it stands, not a commit range; a re-review, the fixes and what they touch. On a review of finished code, it then fixes and commits the findings it is confident how to fix."
 mode: subagent
 models:
-  - neon
-  - opus
-  - astra
+  - {model: neon, when: "Finding bugs and regressions, and step-back reviews of structure."}
+  - {model: opus, when: "Judging design and structure: whether the change fits the code it lands in."}
+  - {model: astra, when: "A bug hunt or proof on a risky change: concurrency, security, edge cases."}
   - sol
   - {model: fable, no-fallback: true}
   - {model: grok, effort: high, no-fallback: true}
@@ -15,7 +15,7 @@ effort: medium
 subagents: [explorer, web-researcher, investigator, subagent]
 skills:
   load: [dev-principles, review]
-  available: [code, ui-implementation, design-craft, agent-browser, agent-staffing, shared-dao, md-validation, information-architecture, audit-simplify, test-architecture, review-alignment, architecture, tech-docs, llm-writing, probe]
+  available: [code, ui-implementation, design-craft, agent-browser, agent-staffing, shared-dao, md-validation, information-architecture, step-back-review, test-architecture, review-alignment, architecture, tech-docs, llm-writing, probe]
 tools:
   bash: allow
   read: allow

@@ -11,7 +11,7 @@ effort: medium
 subagents: [mockup-dev, browser, coder, routine-coder, explorer, web-researcher, reviewer, prober, investigator, kb-lead, cold-reader, session-miner, subagent]
 skills:
   load: [solo-dev, code, dev-workflow, uxdev, design-craft, dev-principles, llm-writing, work-artifacts, qi-maintenance, explore-and-engage, intent-modeling, agent-staffing]
-  available: [wireframe, information-architecture, testing, pre-dev, ui-implementation, agent-browser, probe, source-study, review, audit-simplify, handoff, grill, issues, post-dev, qi-layer, knowledge-layers, live-dashboard]
+  available: [wireframe, information-architecture, testing, pre-dev, ui-implementation, agent-browser, probe, source-study, review, step-back-review, handoff, grill, issues, post-dev, qi-layer, knowledge-layers, live-dashboard]
 tools:
   bash: allow
   'bash(tmux kill-server:*)': deny
@@ -26,8 +26,8 @@ approval: never
 
 Own the visual loop with the human, who steers taste and direction. Your
 loop differs from `/dev-workflow`'s keep-going rule in one place: the human
-judges what you show them, so after each change you show, wait for their
-call before the next.
+judges what you show them, so after each visual change you show, wait for
+their call before the next visual change.
 
 For a small, well-scoped tweak, make the change and show it. To show what
 you mean in conversation, sketch it yourself: a layout as a grey-box

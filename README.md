@@ -188,7 +188,7 @@ decisions), `kb-lead` (knowledge capture), `kb-maintainer` (doc structure),
 | Skill | What it covers |
 |---|---|
 | `review` | Base review method: code as it stands, standards and design, maintainability, efficiency, redesign escalation |
-| `audit-simplify` | Simplification audit and strict structural review: step back to concept, user surface, workarounds, obsolete weight, and model/module shape, with cross-model check and review rubric |
+| `step-back-review` | Step back when fixes pile up or mistakes repeat: a strict review of an area's concept, user surface, workarounds, obsolete weight and model/module shape, by a fresh reviewer when one can be spawned, with a review rubric |
 | `test-architecture` | Tests that pin implementation, mock rot, sprawl worth deleting |
 | `review-alignment` | Systematic check that one artifact matches another |
 

@@ -4,6 +4,19 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- Bundles meridian-base 0.28.0: model descriptions say what each model is like, with no briefing guides; `muse-contributor` is removed; `/zoom-out` no longer says "step back".
+- `/code`: before writing new code, the coder finds what the codebase already has for the job and builds on it.
+- `browser`: dropped the on-request `muse-contributor` model, removed from meridian-base.
+- `/agent-staffing` Model Selection: the lead picks each spawn's model, reviewers and fix rounds included, from the agent's list by the kind of task and each model's notes, briefs it as the notes say, and says why; the default fits when no note points elsewhere. Deleted the mid-task upgrade ladder and the rule that a single reviewer runs on its configured model. When a model is out, the task relaunches on another runnable model whose notes fit, briefed for that model, not the next backup with the same brief.
+- `/agent-staffing` `resources/reviewers.md`: cut to the limits that past runs needed (one review per feature, one round, a failed re-review ends it, shared causes escalate as a Redesign Brief); deleted the fix procedure `/dev-workflow` Verify already covers and the rule putting a re-review on another lab. `resources/testers.md`: deleted When to Probe, which repeated `reviewers.md`.
+- `/dev-workflow` Review: once the feature is built, the lead rereads the human's observations and groups fixes by cause before review, and runs `/step-back-review` when fixes piled up on one area or the same kind of mistake came back.
+- Renamed `/audit-simplify` to `/step-back-review`; type the new name. It now triggers on fixes piling up or mistakes repeating rather than on any new module or seam (`/review` sends that to `/architecture`), and when the agent can spawn, a fresh `reviewer`, briefed report-only for a step-back review of structure, reviews the area before the author acts. `/agent-staffing` design reviews no longer point to it.
+- `/dev-workflow` Merges and Rebases, `/parallel-execution`: no longer name the agent; `routine-coder`'s description already takes merges and rebases.
+- `/agent-staffing` `resources/reviewers.md`: the first review runs on a model other than the one that implemented the change; later passes, parallel reviewers included, run on whatever model the task needs (the lab rule for a second reviewer is gone).
+- `coder`: each model's `when` note says what it is good for: opus new features and from-scratch builds, neon fix rounds, polish and simplification, sol 3D and low-level optimization a step behind astra, astra 3D and visual scenes and scoped hard problems with a checkable finish line.
+- `reviewer`: each model's `when` note says what it finds in review: neon bugs, regressions and step-back reviews of structure, opus design and structure, astra a bug hunt or proof on a risky change.
+- `ux-lead`: waits for the human's call after visual changes only, so review no longer waits on visual sign-off.
+
 ## [0.28.9] - 2026-12-16
 
 - Bundles meridian-base 0.27.5: `session-miner` names no tool and returns the command that opens each passage.

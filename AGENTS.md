@@ -22,11 +22,12 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
 
 ## Watching
 
-- **Model choice by difficulty (`/agent-staffing`, `/writing-staffing`).** On the next lead runs: leads pick a stronger configured model for hard or high-stakes work and the default otherwise. Watch for leads reaching for the premium model on ordinary work.
+- **Model choice by kind of task (`/agent-staffing` Model Selection, the per-model `when` notes on `coder` and `reviewer`, model descriptions in meridian-base `mars.toml`; `/writing-staffing` still picks by difficulty).** On the next lead runs that delegate: the lead passes `-m` when a model's notes fit the task better than the default (opus for a new feature, neon for a fix round or `/step-back-review` pass, astra or neon for a bug hunt, astra or sol for 3D), names the task's kind in the brief, and says why it chose the model. Count it from `model_source: cli` in the project's `sessions.jsonl`. Watch for leads that never override, and for leads that override on every spawn without a note pointing there.
 - **Deferred work and colocated docs follow the project's own conventions (`/issues`, `/dev-principles`).** On the next runs in repos that track deferred work in GitHub issues or keep design rationale outside `.context/`: agents follow the project's conventions instead of creating `.context/TODO` or `FUTURE` files.
-- **Reviewer staffing (`/agent-staffing`, `/audit-simplify`).** On the next lead run that audits or reviews: a single reviewer or audit spawns without `-m`; a second reviewer comes with a stated reason; reviewers started together are briefed report-only and one agent fixes from both reports. Watch for a lead picking a model by hand instead of the config, and for a report-only reviewer that still edits.
+- **Reviewer staffing (`/agent-staffing`, `/step-back-review`).** On the next lead run that audits or reviews: the first review runs on a model other than the implementer's (count `-m` on reviewer spawns against the coder's model); a second reviewer comes with a stated reason; reviewers started together are briefed report-only and one agent fixes from both reports. Watch for a report-only reviewer that still edits.
+- **Step-back before review (`/dev-workflow` Review, `/step-back-review`, `ux-lead`).** On the next `ux-lead`, `solo-dev` and `tech-lead` branches: once the feature is built, the lead rereads the human's observations and groups fixes by cause, and runs `/step-back-review` without being asked when fixes piled up on one area or a mistake repeated; that review goes to a fresh reviewer briefed for a step-back. `ux-lead` reaches review without waiting for visual sign-off, while still iterating fast on visual changes. Watch for a lead that never runs it after a fix-heavy build, one that runs it on every feature, and a step-back that only restates the diff.
 - **Reviewers and coders judge by the project's own rules (`/review`,
-  `/dev-principles`, `/audit-simplify`).** On the next Flow review
+  `/dev-principles`, `/step-back-review`).** On the next Flow review
   (or any repo whose `AGENTS.md` accepts rare edge cases or timing races):
   the reviewer still looks for races and security bugs where the code
   touches them, grades severity by the project's rules and stakes (leaving
@@ -83,7 +84,7 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   for a small local change.
 - **One reviewer, one round, one probe per feature.** On the next lead run
   that builds a feature in phases or part PRs: one code review of the whole
-  feature, not one per part; the reviewer loads `/audit-simplify` or
+  feature, not one per part; the reviewer loads `/step-back-review` or
   `/architecture` on its own when structure looks wrong, and still reports
   structure findings; blocking structure findings and shared causes go to
   `design-lead` instead of a second round; the re-review stays on the

@@ -8,7 +8,6 @@ models:
   - {model: deepseek, effort: high}
   - hydrogen
   - sonnet
-  - {model: muse-contributor, effort: high, no-fallback: true}
 effort: medium
 skills:
   available: [agent-browser]

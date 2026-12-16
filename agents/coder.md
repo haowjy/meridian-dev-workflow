@@ -3,11 +3,11 @@ name: coder
 description: "Spawn for open-ended or harder implementation (features, larger refactors, hard fixes, unsettled UI); directed work where the brief settles the approach, and merges or rebases, go to `routine-coder`. Split work by independent objective, never by layer or file count. Pass target behavior, source and design context (references and viewports for UI), constraints, acceptance criteria, and verification expectations. It keeps a new test only when the user asked for one, so pass that request on. Returns what changed, the failure modes it exercised, and verification by type."
 mode: subagent
 models:
-  - { model: opus, effort: medium }
-  - { model: neon, effort: medium }
-  - sol
+  - { model: opus, effort: medium, when: "New features and from-scratch builds." }
+  - { model: neon, effort: medium, when: "Fix rounds, polish, and simplifying existing code." }
+  - { model: sol, when: "3D and low-level optimization, a step behind astra." }
   - hydrogen
-  - { model: astra, no-fallback: true }
+  - { model: astra, no-fallback: true, when: "3D and visual scenes (Three.js, Blender, shaders), and scoped hard problems with a finish line it can check, such as low-level performance work." }
 effort: high
 skills:
   load: [code, dev-principles, testing, work-artifacts, qi-maintenance]

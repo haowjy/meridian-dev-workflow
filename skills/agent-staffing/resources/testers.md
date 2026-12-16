@@ -15,8 +15,3 @@ mechanism for each.
 One brief covers both the existing flows near the change that must still
 work and the new behavior, on every viewport the change reaches. Checks
 that would share state run one after another in that one run.
-
-## When to Probe
-
-Probe once, on the final code, after review has converged; `reviewers.md`
-After the Review says what happens to what it finds.
