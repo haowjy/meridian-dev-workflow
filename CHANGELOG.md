@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.30.2] - 2026-12-16
+
 - Plugin bundles meridian-base 0.28.2 (`/research-web` names `websearch` and `webfetch` without a slash).
 
 ## [0.30.1] - 2026-12-16

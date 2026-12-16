@@ -2,12 +2,12 @@
   "schema_version": 1,
   "mars_version": "0.48.0",
   "plugin_name": "meridian-dev-workflow",
-  "version": "0.30.1",
+  "version": "0.30.2",
   "inputs_hash": "sha256:3580d9672efda096f4e84f4011642733b7c72b8a82b049aadad2004f0eb70821",
   "dependencies": {
     "meridian-base": {
-      "version": "0.28.1",
-      "commit": "9db2908944ca5cc44cc6cca2a10cec3ea105a458"
+      "version": "0.28.2",
+      "commit": "0395daac831e1db3c8d8c376b3e2947bfadc657c"
     },
     "openui-dashboard": {
       "version": "0.1.20",
@@ -35,7 +35,7 @@
     "agy/agents/tech-lead.md": "sha256:a865d5ba48e8724bf83e78b216a03fa8778844e97bd803476d6facc9f6ea04df",
     "agy/agents/ux-lead.md": "sha256:ebbf27749dfd9286bec6215892bc0796911b2a328070616ec64402513e1c3a06",
     "agy/agents/web-researcher.md": "sha256:527f31ca6d1b415dcbd517a5e66485fd01f241556cca6373903e40b89b24d576",
-    "agy/plugin.json": "sha256:dcf77fce9627529b7e7d0c1bff4113d8b239583c24aa0ef49922056fd05a5fbd",
+    "agy/plugin.json": "sha256:d5a05be0ea9fe43a3171b578870cd35ead6fc08d41034b1d1ac1d1403894ad4f",
     "agy/skills/agent-browser/SKILL.md": "sha256:c149f53f7a9bede770735d9b122748e546ed8306d88125e94a2fe7350b6057ec",
     "agy/skills/agent-staffing/SKILL.md": "sha256:4f63e75208177f38be96527de177b12f1a99647176e49c761f410175a11c621e",
     "agy/skills/agent-staffing/resources/meridian.md": "sha256:c454e0fd749cc9374a2ab1514661588074df4ec5ea505ccdfb9bc1a495c6ed30",
@@ -227,7 +227,7 @@
     "agy/skills/probe/resources/measurement.md": "sha256:0f3c85c912a862d7820cfb5343997832f83932fb18fd08b167f44219f78adb75",
     "agy/skills/qi-layer/SKILL.md": "sha256:d7caf024402f9576bc78a484fd82c89dadddb61f110e28220f05ee8d18fb197a",
     "agy/skills/qi-maintenance/SKILL.md": "sha256:e7939e43b568900f67097e84764bfaa260ddbab321bc986c79de067214a833dc",
-    "agy/skills/research-web/SKILL.md": "sha256:06b416e28d621a70f8835bf5cb682a5077a131d3f9a78ff46ef91ba886d2edb8",
+    "agy/skills/research-web/SKILL.md": "sha256:673cb84880e3398abb34f3286ed4b0f41c3a14c9656da81d678ca3a0df3c9742",
     "agy/skills/research-web/resources/archives.md": "sha256:65af15800e09dd49a8c27dbf46ef4267e51b45019631edfc16b7045b22d15331",
     "agy/skills/research-web/resources/deep-research.md": "sha256:54a6523efc020e6ef4bb6acfbb34315826b72cb852ff253e4e15a28d61ba1e0b",
     "agy/skills/research-web/resources/literature-review.md": "sha256:b2fac8d024c4bb2bab3559b4ee78b245aef58b3f30bafc71d9fd131a31172396",
@@ -289,7 +289,7 @@
     "agy/skills/wireframe/scripts/validate.py": "sha256:dd46c976d020a1c1d9fc36c939d2e75b6a6628e64af71de0c210931f2cc0ddc7",
     "agy/skills/work-artifacts/SKILL.md": "sha256:f7a2470cae72b5a08f454862a7cadd19e275ff0cba13f0b782a0aff97836d2f2",
     "agy/skills/zoom-out/SKILL.md": "sha256:a38ddbc4ff33148490d9a6cbde20221ff4035613a9c3d739f3b40c3903b94431",
-    "claude/.claude-plugin/plugin.json": "sha256:dcf77fce9627529b7e7d0c1bff4113d8b239583c24aa0ef49922056fd05a5fbd",
+    "claude/.claude-plugin/plugin.json": "sha256:d5a05be0ea9fe43a3171b578870cd35ead6fc08d41034b1d1ac1d1403894ad4f",
     "claude/agents/browser.md": "sha256:6be01bf08fb06b690ef2159e37ce4100106318b9dc4160913132f2a6c11328a0",
     "claude/agents/coder.md": "sha256:aa1319ffbec5bac7617fac8080c63d875336dce4fc6effd08763a599841cce5f",
     "claude/agents/cold-reader.md": "sha256:5b79066ef171ed2b33d6c72baae0a7515f3e9bc7f28711e2b399b401cbdd4f02",
@@ -507,7 +507,7 @@
     "claude/skills/probe/resources/measurement.md": "sha256:0f3c85c912a862d7820cfb5343997832f83932fb18fd08b167f44219f78adb75",
     "claude/skills/qi-layer/SKILL.md": "sha256:d7caf024402f9576bc78a484fd82c89dadddb61f110e28220f05ee8d18fb197a",
     "claude/skills/qi-maintenance/SKILL.md": "sha256:c6d6811f4072a9c7e2846c43e452ba0921534c05f205de5063ced3ca576675f1",
-    "claude/skills/research-web/SKILL.md": "sha256:babbae3bc88ab4541b183e6bbde35e81a6876cba03ab6a9837a1b0992e967c60",
+    "claude/skills/research-web/SKILL.md": "sha256:673cb84880e3398abb34f3286ed4b0f41c3a14c9656da81d678ca3a0df3c9742",
     "claude/skills/research-web/resources/archives.md": "sha256:65af15800e09dd49a8c27dbf46ef4267e51b45019631edfc16b7045b22d15331",
     "claude/skills/research-web/resources/deep-research.md": "sha256:54a6523efc020e6ef4bb6acfbb34315826b72cb852ff253e4e15a28d61ba1e0b",
     "claude/skills/research-web/resources/literature-review.md": "sha256:b2fac8d024c4bb2bab3559b4ee78b245aef58b3f30bafc71d9fd131a31172396",
@@ -574,7 +574,7 @@
     "opencode/hooks/protect-tmux-server/run.py": "sha256:4266b3ecdffdcea57cd9c02f05a3e07665dd5c6201e05c94f79a3eee647d415f",
     "opencode/hooks/protect-tmux-server/run.sh": "sha256:d92bb2c9e2fde4eb0bd6332ffef8cad4428444b752c2e3c6bf38f76b4ea8ba81",
     "opencode/index.mjs": "sha256:ad112e5c8c23a0b125a2a97ffdf5e2da920c2d129c044efa0b25b92893ecd15c",
-    "opencode/package.json": "sha256:cead4e0b9945dd8b45a73d7dfa9c02a2111d869a95a31daeab7929d3a52bf728",
+    "opencode/package.json": "sha256:8422195f5839980f6d2d970580659df5c34a5600c6e9417bc3e1351836fe1b54",
     "opencode/skills/agent-browser/SKILL.md": "sha256:c149f53f7a9bede770735d9b122748e546ed8306d88125e94a2fe7350b6057ec",
     "opencode/skills/agent-staffing/SKILL.md": "sha256:4f63e75208177f38be96527de177b12f1a99647176e49c761f410175a11c621e",
     "opencode/skills/agent-staffing/resources/meridian.md": "sha256:c454e0fd749cc9374a2ab1514661588074df4ec5ea505ccdfb9bc1a495c6ed30",
@@ -766,7 +766,7 @@
     "opencode/skills/probe/resources/measurement.md": "sha256:0f3c85c912a862d7820cfb5343997832f83932fb18fd08b167f44219f78adb75",
     "opencode/skills/qi-layer/SKILL.md": "sha256:d7caf024402f9576bc78a484fd82c89dadddb61f110e28220f05ee8d18fb197a",
     "opencode/skills/qi-maintenance/SKILL.md": "sha256:133c60800d6c1e9dcf0fab3cf1b671b59405aec21e491d06f7ee2bd8c951d29a",
-    "opencode/skills/research-web/SKILL.md": "sha256:babbae3bc88ab4541b183e6bbde35e81a6876cba03ab6a9837a1b0992e967c60",
+    "opencode/skills/research-web/SKILL.md": "sha256:673cb84880e3398abb34f3286ed4b0f41c3a14c9656da81d678ca3a0df3c9742",
     "opencode/skills/research-web/resources/archives.md": "sha256:65af15800e09dd49a8c27dbf46ef4267e51b45019631edfc16b7045b22d15331",
     "opencode/skills/research-web/resources/deep-research.md": "sha256:54a6523efc020e6ef4bb6acfbb34315826b72cb852ff253e4e15a28d61ba1e0b",
     "opencode/skills/research-web/resources/literature-review.md": "sha256:b2fac8d024c4bb2bab3559b4ee78b245aef58b3f30bafc71d9fd131a31172396",
@@ -831,7 +831,7 @@
   },
   "root_files": {
     ".claude-plugin/marketplace.json": "sha256:f3806da86a21330a13d3bea194f6e632c2b339b29538d64335986eb0dd4f5435",
-    "package.json": "sha256:65d09971ac0e0329d5997e12a2026e58d8cd0e809d2d637e945398c7f84a07ee"
+    "package.json": "sha256:0713618ccf2947126520ad242622b06cbafa9b9727c8b24060880e99d394d026"
   },
   "root_directories": [
     ".claude-plugin"
