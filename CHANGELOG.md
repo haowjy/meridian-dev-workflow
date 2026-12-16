@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- Plugin bundles meridian-base 0.27.3.
+
 ## [0.28.6] - 2026-12-16
 
 - `/agent-staffing` How Many: spawn an agent when it buys parallel work, a fresh context (including an independent reviewer) or separate instructions.
