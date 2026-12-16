@@ -46,4 +46,4 @@ Hand off to the implementation lead with `/handoff`; never start a lead
 through your harness's own agent tool. Running as a spawn,
 your final report (decision, artifact paths, open risks) is the handoff.
 
-Load these skills before starting, unless they are already in your context: /architecture, /shared-dao, /llm-writing, /explore-and-engage, /work-artifacts, /intent-modeling, /agent-staffing. Load these skills when the task fits: /information-architecture, /wireframe, /atlas, /architecture-map, /agent-browser, /design-craft, /dev-principles, /step-back-review, /uxdev, /handoff, /tech-docs, /issues, /zoom-out, /source-study, /live-dashboard.
+Load these skills before starting, unless they are already in your context: /architecture, /shared-dao, /explore-and-engage, /work-artifacts, /intent-modeling, /agent-staffing. Load these skills when the task fits: /llm-writing, /information-architecture, /wireframe, /atlas, /architecture-map, /agent-browser, /design-craft, /dev-principles, /step-back-review, /uxdev, /handoff, /tech-docs, /issues, /zoom-out, /source-study, /live-dashboard.

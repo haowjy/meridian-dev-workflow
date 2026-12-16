@@ -2,7 +2,7 @@
 name: live-dashboard
 description: Create or update a live OpenUI dashboard of current state, pending decisions, and recommendations instead of dumping walls of text in the terminal.
 metadata:
-  version: 0.1.18
+  version: 0.1.20
 ---
 
 # live-dashboard
@@ -39,6 +39,7 @@ Lead with what needs the user's eyes or decision:
 
 Every claim the user might act on ("done", "fixed", "faster", "broken") shows what it rests on, on the page:
 - **What it looks like:** a screenshot with `ImageBlock`, before and after side by side in `ImageGallery`. Save shots under `$PAGE_DIR/shots/` and write the relative path (`shots/after.png`); never name a path the user has to go open.
+- **Several views of one thing** (screenshots of each state, the same result per platform, raw and rendered): one `Tabs` with a tab per view, not a stack the user scrolls past.
 - **What ran:** the command and the lines of output that carry the result, in a `CodeBlock`: the failing assertion, the passing summary, the timing. Not the whole log.
 - **Numbers:** a chart for a trend or a comparison, a `Table` for exact values or a diff.
 - **What you didn't check:** say so in a `Callout("warning", ...)`, and mark a guess as a guess.
@@ -48,7 +49,7 @@ Every claim the user might act on ("done", "fixed", "faster", "broken") shows wh
 When you explain how parts connect, what happens in what order, or what changes between two versions, draw it rather than describe it:
 - **A sequence of steps:** `Steps`.
 - **Options compared on the same points:** a `Table`, or `CompositeCardBlock` cards.
-- **Boxes and arrows** (an architecture, a flow, a sequence of calls, a state machine, a data model): `MermaidDiagram(code, title?)`. It takes flowchart, sequence, state, class and ER diagrams; put the type header on its own line and keep it under ~40 nodes. The user clicks it to enlarge. For a large map the user will explore, build an HTML page and link it (below).
+- **Boxes and arrows** (an architecture, a flow, a sequence of calls, a state machine, a data model): `MermaidDiagram(code, title?)`. It takes flowchart, sequence, state, class and ER diagrams; put the type header on its own line and keep it under ~40 nodes. The user clicks it to enlarge. A diagram that explains how something works, rather than what to decide, goes on the sub-dashboard for that explanation. For a large map the user will explore, build an HTML page and link it (below).
 
 ## Link everything you name
 

@@ -1,6 +1,6 @@
 ---
 name: web-researcher
-description: 'Spawn when a decision hinges on external facts: library docs, upstream issues, changelogs, usage patterns.'
+description: 'Spawn when a decision hinges on external facts: library docs, upstream issues, changelogs, usage patterns, papers and literature reviews, forum and social discussion. For live or signed-in apps that need clicking, spawn browser.'
 model: haiku
 skills:
 - meridian-dev-workflow:research-web

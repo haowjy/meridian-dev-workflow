@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.30.1] - 2026-12-16
+
 - Requires the meridian-base release that adds `/research-web`; this package's copy is removed.
 - `/ux-references`: the agent runs the study end to end without checking in: studies the element the session is designing, builds the full app list first, then one lane per app that drives it and reads its write-ups; screenshots plus recordings with contact sheets; a signed-in browser profile only where project or user instructions name one; read-only in live apps; the recommendation uses the project's own tokens and components. Framed around the user's job on the screen, not the current component's name.
 - `ux-lead`: runs `/ux-references` on its own when an element or pattern isn't settled, before sketching or briefing `mockup-dev`; can spawn `source-researcher`. `/uxdev` no longer tells the lead to ask the human for references.
