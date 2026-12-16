@@ -4,6 +4,19 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- `/agent-staffing` How Many: spawn an agent when it buys parallel work, a fresh context (including an independent reviewer) or separate instructions.
+- `/agent-staffing`: a new How Many section scales the number of agents to the work's size and risk. Model Selection now matches the model to the work's difficulty from the role's configured models and their notes; upgrading mid-task still needs reviewed evidence of failures.
+- `/dev-workflow`: dropped "settled" as the knowledge-capture trigger (`/post-dev` captures once review fixes land; early capture when a choice is made before a pause).
+- `ux-lead`, `design-lead`, `/review`, `/review` `resources/redesign-escalation.md`, `/post-dev`, `/uxdev`, `/design-craft` `resources/motion/directing.md`: loosened arbitrary caps, bans, and permission grants on judgment calls (single `explorer` sweep, single `cold-reader` pass, one-paragraph Redesign Brief sections, `ux-lead` `coder`-only delegation, `uxdev` `prober`-only fallback, fixed 12-frame capture floor, `design-lead` mid-review chat permission).
+- `/dev-workflow`, `resources/ship.md`: added a Merge step (agents merge once gates pass where the project allows, else report the PR ready; cleanup and closing the work item follow) and aligned Keep Going; added one fallback line for unavailable named agents; "land on `main` only through a PR" now yields to the project's instructions.
+- `/testing`, `/diagnose`: defer to the project's testing rules first (a project requiring tests for a kind of change has asked for them).
+- `/issues`, `resources/labels.md`: use the repository's own labels without creating new ones; `labels.md` is a starting set for repos with none.
+- `/review` `resources/redesign-escalation.md`, `resources/fixes.md`, `/agent-staffing` `resources/reviewers.md`, `/dev-workflow`, `tech-lead`: consolidated Redesign Brief routing into `redesign-escalation.md` (design problems → `design-lead` via spawn or handoff; scope problems → caller or user) and pointed every other site there.
+- `/agent-staffing` (and `resources/reviewers.md`, `resources/meridian.md`), `/audit-simplify`, `/source-study` (and `resources/meridian.md`): moved remaining `-m`, `meridian spawn subagents` and `~/.meridian/ref/<name>` details into `resources/meridian.md`; common text states intent.
+- Reachability: added `probe` to `investigator`, `merge-prep` to `routine-coder`, and `review` to `ux-lead` `skills.available`.
+- `/issues`, `/architecture-map` `resources/state-machines.md`, `/dev-principles` (and posture resources), `/code`, `/pre-dev`, `/review`, `/audit-simplify`, `/probe`: follow the project's own conventions and instructions instead of hardcoding `AGENTS.md`, `.context/TODO`, `FUTURE`, or `.context/`.
+- `/post-dev`, `/agent-staffing`: moved Meridian-specific commands (`meridian spawn trace`, `meridian spawn subagents`, `meridian mars agents set`) into `resources/meridian.md` so SKILL.md stays harness-agnostic.
+
 ## [0.28.5] - 2026-12-16
 
 - Bundles meridian-base 0.27.1: `kb-lead` now mines a work item's sessions and organizes its artifacts for a reader who was in none of them.

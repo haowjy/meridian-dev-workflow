@@ -23,8 +23,8 @@ only for the findings in your report.
 
 - A finding that turns on what the feature should do: report it as a
   question for the user.
-- A structural problem that `resources/redesign-escalation.md` sends to
-  `design-lead`.
+- A structural problem that warrants a Redesign Brief
+  (`resources/redesign-escalation.md`).
 - A bug whose cause you haven't found.
 
 ## Report

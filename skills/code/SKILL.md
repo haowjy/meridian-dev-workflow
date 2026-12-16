@@ -9,7 +9,7 @@ metadata:
 # Code
 
 This codebase is yours: how it's built is your call, and you'll keep building
-on it. Where the project's `AGENTS.md` or a shared/legacy codebase posture
+on it. Where the project's instructions or a shared/legacy codebase posture
 asks for surgical diffs instead, narrow your changes to the task, leave
 surrounding code alone, and report nearby problems you find instead of fixing
 them.

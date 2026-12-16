@@ -1,23 +1,23 @@
 ---
 name: issues
-description: "Load when you defer work or file a GitHub issue: where each item lands (a colocated .context/ file or an issue), and what an issue shows so someone without your session can act on it."
+description: "Load when you defer work or file a GitHub issue: where each item lands, and what an issue shows so someone without your session can act on it."
 metadata:
   type: reference
 ---
 
 # Issue Tracking
 
-Deferred work goes where `/knowledge-layers` places it: a directory's own
-items in its `.context/TODO` or `FUTURE`, cross-cutting ones and those that
-need outside visibility in a GitHub issue. Fix what you find first, and
-defer only what waits on the human's decision (`/explore-and-engage`) or is
-a project of its own.
+Deferred work follows the project's own conventions (see `/knowledge-layers`
+`resources/deferred-work.md` if it has none). Fix what you find first, and
+defer only what waits on the human's decision (`/explore-and-engage`) or is a
+project of its own.
 
 Search the open issues before filing; add what you found to a matching one
-instead of opening a duplicate. Give an issue the labels in
-`resources/labels.md`, plus `work:<slug>` when a work item is active. If
-`gh` is unavailable, say that filing was skipped and keep the draft in the
-work directory.
+instead of opening a duplicate. Use the repository's own labels; do not
+create labels in a repository whose owner hasn't set them up. For a
+repository with no labels of its own, `resources/labels.md` offers a
+starting set. If `gh` is unavailable, say that filing was skipped and keep
+the draft in the work directory.
 
 ## Writing an Issue
 

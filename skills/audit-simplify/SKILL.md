@@ -10,7 +10,7 @@ metadata:
 
 Step out of building or patching and inspect the whole area — the code, its
 callers, its data, and what the user sees — not only the latest diff. The
-project's `AGENTS.md` and the user's prompt decide which guarantees matter here
+project's instructions and the user's prompt decide which guarantees matter here
 and what scope may change.
 
 Look for the code-judo move: a restructuring that deletes a layer, field,
@@ -58,7 +58,7 @@ docs drift, verdict shape). The sections below are for whoever owns the area.
 ## Challenge Your Assumptions
 
 You anchor on the trade-offs of an area you built or steered. When your
-role can spawn a `reviewer`, bring in a fresh one without `-m`
+role can spawn a `reviewer`, bring in a fresh one on its configured model
 (`/agent-staffing` Model Selection), briefed report-only with the area, the
 assumptions you want challenged, and `/audit-simplify` attached; you act on
 the combined findings below. Skip spawning a reviewer when the feature's
@@ -73,7 +73,7 @@ Sort findings by who owns the call:
 - **Code-only simplifications** (root-cause refactors inside existing
   boundaries, deleting dead code, patches, obsolete guards, and unused tests,
   collapsing duplicate paths): when the code is yours to change and neither
-  `AGENTS.md` nor the repo's posture calls for surgical diffs, make or
+  the project's instructions nor the repo's posture calls for surgical diffs, make or
   delegate them now — preserving observable behavior (ordering, error
   semantics, side effects, cancellation, serialization) — instead of only
   listing them; otherwise report them as findings. A refactor that goes too

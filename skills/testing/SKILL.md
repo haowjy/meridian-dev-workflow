@@ -1,12 +1,15 @@
 ---
 name: testing
-description: "Load when deciding whether to write a test, and at which tier: keep none the user didn't ask for, and delete tests you wrote to check your work."
+description: "Load when deciding whether to write a test, and at which tier: follow the project's testing rules, keep no other new test unless asked, and delete scaffolding tests."
 model-invocable: true
 metadata:
   type: principle
 ---
 
 # Testing
+
+The project's testing rules come first: a project that requires tests for a
+kind of change has asked for them.
 
 Retained tests add run time to every gate and upkeep to every refactor.
 Verify a change by listing how it could fail (bad input, partial failure,
@@ -18,8 +21,9 @@ unverified.
 
 ## Which Tests Stay
 
-Keep no new test unless the user asked for it, directly or through your
-brief. A test you write to understand or check behavior is scaffolding:
+Keep no new test unless the project's rules or the user asked for it,
+directly or through your brief. A test you write to understand or check
+behavior is scaffolding:
 delete it before you finish. A new parameterized case or an extension of an
 existing test counts as new. Propose a test you think would earn a permanent
 place, with the failure it would guard; the user decides. Existing tests get

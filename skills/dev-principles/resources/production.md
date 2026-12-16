@@ -1,6 +1,6 @@
 # Active Production Posture
 
-Default when the repo's `AGENTS.md` doesn't state its own posture and the
+Default when the repo's instructions don't state its own posture and the
 codebase serves live users and data, while your team owns the modules you
 touch. The repo's rules and the user's prompt override this where they speak.
 

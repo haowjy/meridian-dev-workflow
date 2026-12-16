@@ -8,7 +8,7 @@ metadata:
 
 # Dev Principles
 
-The project's own rules (`AGENTS.md`, design docs) and the user's prompt come
+The project's own rules (its instructions, design docs) and the user's prompt come
 first: they decide what matters here, what to guard, and what to leave alone.
 Apply these principles inside those rules, and judge each code decision by
 what it does to the next change.
@@ -78,12 +78,13 @@ instead.
 ## Comments
 
 Comment what the code can't show: a hidden constraint, an external quirk, a
-race it avoids. Design rationale goes in the directory's `.context/`; the
-story of a change goes in its commit message.
+race it avoids. Design rationale goes in the docs the project keeps beside
+the code (such as `.context/`); the story of a change goes in its commit
+message.
 
 ## Deeper Principles and Default Postures
 
-When the repo's `AGENTS.md` and the user's prompt don't state its change or
+When the repo's instructions and the user's prompt don't state its change or
 risk posture, open the matching default posture (judge by the area you touch
 when a repo mixes stakes); where it differs from the defaults above, the
 posture wins:

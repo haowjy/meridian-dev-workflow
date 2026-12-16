@@ -22,6 +22,8 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
 
 ## Watching
 
+- **Model choice by difficulty (`/agent-staffing`, `/writing-staffing`).** On the next lead runs: leads pick a stronger configured model for hard or high-stakes work and the default otherwise. Watch for leads reaching for the premium model on ordinary work.
+- **Deferred work and colocated docs follow the project's own conventions (`/issues`, `/dev-principles`).** On the next runs in repos that track deferred work in GitHub issues or keep design rationale outside `.context/`: agents follow the project's conventions instead of creating `.context/TODO` or `FUTURE` files.
 - **Reviewer staffing (`/agent-staffing`, `/audit-simplify`).** On the next lead run that audits or reviews: a single reviewer or audit spawns without `-m`; a second reviewer comes with a stated reason; reviewers started together are briefed report-only and one agent fixes from both reports. Watch for a lead picking a model by hand instead of the config, and for a report-only reviewer that still edits.
 - **Reviewers and coders judge by the project's own rules (`/review`,
   `/dev-principles`, `/audit-simplify`).** On the next Flow review

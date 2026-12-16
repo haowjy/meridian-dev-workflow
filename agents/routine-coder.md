@@ -11,7 +11,7 @@ models:
 effort: high
 skills:
   load: [code, dev-principles, testing, work-artifacts, qi-maintenance]
-  available: [ui-implementation, design-craft, agent-browser, issues, llm-writing, qi-layer, knowledge-layers]
+  available: [merge-prep, ui-implementation, design-craft, agent-browser, issues, llm-writing, qi-layer, knowledge-layers]
 tools:
   bash: allow
   write: allow

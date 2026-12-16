@@ -13,24 +13,35 @@ metadata:
 Staff every review per `resources/reviewers.md`: when it runs, who reviews,
 and the one round of fixes that ends it.
 
+## How Many
+
+Scale the number of agents to the size and risk of the work: a small,
+contained change needs one; a wide or risky one earns parallel lanes and
+more reviewers. Each extra agent costs tokens and a handoff that drops
+detail, so spawn one when it buys something: work that runs in parallel, a
+fresh context (an independent reviewer, or a read too large for yours), or
+instructions that would conflict in one agent.
+
 ## Model Selection
 
-Honor explicit user model instructions. Otherwise launch each role on the
-model its configuration gives it, rather than selecting a model for
-anticipated difficulty. Brief the configured worker on concurrency hazards
+Honor explicit user model instructions. Otherwise match the model to how
+hard the work is, choosing among the models the role's configuration lists:
+its default for ordinary work, a stronger one its notes recommend for hard
+or high-stakes work, a cheaper one for routine work. Brief the worker on concurrency hazards
 and other known risks, what must keep working, and how to verify them. This
 applies to reviewers as well as implementers.
 
-Spawn a single reviewer or audit without `-m`, whoever wrote the work: the
-user's config pairs the reviewer with the coder, and a fresh session on the
-author's model is an independent review too. `resources/reviewers.md` says
-when several reviewers or a re-review take `-m`.
+Spawn a single reviewer or audit on its configured model, whoever wrote the
+work: the user's config pairs the reviewer with the coder, and a fresh
+session on the author's model is an independent review too.
+`resources/reviewers.md` says when several reviewers or a re-review override
+the model (for Meridian commands, see `resources/meridian.md`).
 
-Escalate only after independent review verifies a substantial pattern of
+Mid-task, upgrade only after independent review verifies a substantial pattern of
 defects in that agent's work. Attribute the findings to the role whose work
 failed: defects a reviewer finds in code are not a reason to upgrade the
-reviewer. Task complexity and a worker saying it is stuck are not that
-evidence; fix the brief instead of buying a stronger model.
+reviewer. A worker saying it is stuck is not that evidence; fix the brief
+first.
 
 Choose the least-cost upgrade whose strengths in the agent's list address
 the demonstrated failure. Try suitable intermediate options before
@@ -41,14 +52,12 @@ worker. Model changes do not reset the review round in `resources/reviewers.md`.
 ## When a Model Is Out
 
 A model that can't run (quota, outage, sign-in, won't start) says nothing
-about the work, so it is a swap, not an upgrade. Relaunch the same brief with
-`-m` set to the first entry after the failed one that
-`meridian spawn subagents NAME` shows can run (an on-request entry only when
-its model's description fits the work), and tell your caller you swapped and why. After a failure,
-change no model configuration: no `model` or `models` line, `[models.*]`
-alias, `harness_order` or `catalog_providers`, by hand or with
-`meridian mars agents set` or `models alias`. The user changes those once, for
-every agent, and `-m` covers this spawn.
+about the work, so it is a swap, not an upgrade. Relaunch the same brief on
+the next runnable backup in the agent's configured model list (an on-request
+entry only when its description fits the work), and tell your caller you
+swapped and why. After a failure, override the model only for this spawn; do
+not edit the user's agent or model configuration (for Meridian commands and
+config keys, see `resources/meridian.md`).
 
 ## Probing
 
