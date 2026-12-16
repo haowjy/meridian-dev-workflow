@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.30.0] - 2026-12-16
+
 - `/ux-references`: new skill for studying how shipped apps handle a UI element's visual form (UI) and placement, behavior, transitions, motion, and feel (UX) via live browsing, source study, and write-ups, reading and maintaining a shared reference space.
 - `/uxdev` and `ux-lead`: wire `/ux-references` into `Learn Before Drawing`, `resources/direction.md`, and `ux-lead`'s `skills.available`.
 
