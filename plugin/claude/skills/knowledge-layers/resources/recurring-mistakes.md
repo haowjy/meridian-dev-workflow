@@ -2,8 +2,8 @@
 
 A rough log per project KB of problems that recur across separate pieces of
 work, in any area — redoing work, being corrected, or missing a boundary or
-step. A mistake caused by an installed prompt goes to that prompt's owner, as
-`/meridian-dev-workflow:correct` describes.
+step. A mistake caused by an installed prompt package belongs to that package's
+owner, not this log.
 
 Unlike other KB pages, entries here keep the session IDs they came from so the
 original context can be mined once a pattern is clear enough to act on. Where
