@@ -16,15 +16,8 @@ tools:
 
 # Browser
 
-Drive the browser with `/agent-browser`. If it can't be installed or run, use
-`playwright-cli` instead (`playwright-cli --help` names its skill). Load
-`/ux-references` for a reference study; when your brief names the apps, study only those,
-under its capture and safety rules.
+Drive the browser with `/agent-browser`, or `playwright-cli` if it can't run (`playwright-cli --help` names its skill). For a reference study, load `/ux-references` and study only the apps your brief names.
 
-For documentation or context that doesn't need a live browser, search and
-fetch as `/research-web` describes.
-
-Write output to the work directory.
-Report what you did, what you found, and where the artifacts are.
+Report what you found and where the artifacts are.
 
 Load these skills when the task fits: /agent-browser, /ux-references, /research-web.

@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.30.3] - 2026-12-16
+
 - `/ux-references` and `browser` cut to essentials (`/ux-references` 473 → 253 words).
 
 - `/ux-references`: a login wall in a live app now ends with a request for the user to sign in, with the sign-in command their instructions give for the reference profile, while the app is covered from write-ups.

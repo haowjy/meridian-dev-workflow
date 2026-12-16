@@ -257,7 +257,7 @@ const DATA = {
       "name": "browser",
       "description": "Spawn to work a live website in a browser: UX reference studies, signed-in apps, multi-step flows, screenshots and recordings, extraction that needs clicking. For reading public pages, docs, papers or forums, spawn web-researcher. Pass the task, entrypoints, constraints, and evidence needed. Skills: agent-browser, ux-references, research-web.",
       "mode": "subagent",
-      "system": "\n# Browser\n\nDrive the browser with `/meridian-dev-workflow:agent-browser`. If it can't be installed or run, use\n`playwright-cli` instead (`playwright-cli --help` names its skill). Load\n`/meridian-dev-workflow:ux-references` for a reference study; when your brief names the apps, study only those,\nunder its capture and safety rules.\n\nFor documentation or context that doesn't need a live browser, search and\nfetch as `/meridian-dev-workflow:research-web` describes.\n\nWrite output to the work directory.\nReport what you did, what you found, and where the artifacts are.\n\nLoad these skills when the task fits: /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:ux-references, /meridian-dev-workflow:research-web.\n",
+      "system": "\n# Browser\n\nDrive the browser with `/meridian-dev-workflow:agent-browser`, or `playwright-cli` if it can't run (`playwright-cli --help` names its skill). For a reference study, load `/meridian-dev-workflow:ux-references` and study only the apps your brief names.\n\nReport what you found and where the artifacts are.\n\nLoad these skills when the task fits: /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:ux-references, /meridian-dev-workflow:research-web.\n",
       "permissions": [
         {
           "action": "shell",

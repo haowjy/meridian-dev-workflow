@@ -32,6 +32,10 @@ import sys
 import time
 from urllib.parse import urlsplit
 
+import warnings
+
+warnings.filterwarnings("ignore", message="SOCKS support")  # urllib3 noise on every run
+
 import certifi
 import trafilatura
 from curl_cffi import requests as cr
