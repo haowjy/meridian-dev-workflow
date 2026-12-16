@@ -207,7 +207,6 @@ decisions), `kb-lead` (knowledge capture), `kb-maintainer` (doc structure),
 
 | Skill | What it covers |
 |---|---|
-| `research-web` | Gathering external facts that may postdate training data |
 | `source-study` | Evidence from real codebases before designing |
 | `tech-docs` | Writing design documents |
 | `architecture-map` | A codebase's atlas: what runs, the code's layers, journeys, state machines and dependency rules, held to the code |

@@ -16,7 +16,7 @@ Understand the existing design language: tokens, components, typography, spacing
 
 ## Stay Close to Taste
 
-Keep asking the questions that change the design: audience, constraints, references, anti-references, tradeoffs, and what "yes, that's it" would mean. Visual intent is often underspecified; when ambiguous, make a deliberate choice and state it.
+Keep asking the questions that change the design: audience, constraints, anti-references, tradeoffs, and what "yes, that's it" would mean. Visual intent is often underspecified; when ambiguous, make a deliberate choice and state it.
 
 ## Make Ideas Visible Fast
 

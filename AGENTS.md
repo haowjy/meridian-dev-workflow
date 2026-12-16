@@ -121,14 +121,15 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   instead of probing again; the full suite runs on the commit sent to
   review and the commit shipped, and a review fix reruns only its tests;
   `/post-dev` catches user docs the change made stale.
-- **`/ux-references` trigger, fan-out, and depth (`skills/ux-references/SKILL.md`, `ux-lead`, `uxdev`).** On the next UI rounds: `ux-lead` runs `/ux-references` once and passes findings into `mockup-dev` briefs (so parallel `mockup-dev` spawns don't re-research or collide on the library); plain fixes inside an existing pattern do not load `/ux-references`; and new topic pages record driven interactions with before/after states and phone captures instead of signed-out marketing/docs pages.
+- **Fewer preloaded skills on leads (`ux-lead`, `solo-dev`, `tech-lead`, `product-lead`, `design-lead`; 16 Dec 2026).** `/llm-writing` is optional on every lead, since leads rarely followed it preloaded; `ux-lead` and `solo-dev` also moved `/work-artifacts`, `/agent-staffing` and some code skills to optional. On the next lead runs: the lead loads `/llm-writing` before a PR body, doc or KB page, `/agent-staffing` before choosing spawn models, `/work-artifacts` when it starts tracking work, and `ux-lead` loads `/code` when it starts editing. Watch for durable text, spawns or code written without the skill that covers it.
+- **`/ux-references` runs on its own and reaches signed-in apps (`skills/ux-references/SKILL.md`, `ux-lead`, `uxdev`, `browser`).** First real run (Flow, 16 Dec 2026): the lead asked the human four times which signed-in apps it could open, ran write-ups and live lanes at once, and its three `browser` runs all stopped at login or Cloudflare walls because the headless profile had no logins. On the next UI rounds: the lead picks the topic, builds the full candidate list before any live lane, and runs the study without checking in; `browser` uses a signed-in profile only where user instructions name one, and stays read-only; live lanes return screenshots plus clips of what moves; the recommendation is written in the project's own tokens and components; `ux-lead` still runs it once and passes findings into `mockup-dev` briefs, and plain fixes inside an existing pattern don't load it. Watch for a lead that still pauses to ask, and for live lanes that retry a wall instead of marking the app unverified.
 - **PR media goes up with `gh --attach` (`/agent-browser`, `/dev-workflow`
   ship).** On the next PR with visible changes: screenshots, plus one short
   video of the main flow from the browser run that showed it works, are
   referenced from the draft by path and uploaded with `--attach`; nothing
   is committed; the agent checked the contact sheet for secrets. Watch for
-  a run that records many videos where stills would do, for scraping or
-  design-reference runs that record at all, for a body still pointing at a
+  a run that records many videos where stills would do, for scraping runs
+  that record at all, for a body still pointing at a
   local path after a failed upload, and for a repo whose own template says
   to commit media: the repo's rule wins until its owner changes it.
 - **Merges and rebases route to `routine-coder` (`/dev-workflow`,

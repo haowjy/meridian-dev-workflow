@@ -7,11 +7,11 @@ models:
   - {model: opus, effort: medium}
   - sol
   - {model: astra, no-fallback: true}
-subagents: [coder, routine-coder, reviewer, prober, explorer, investigator, kb-lead, cold-reader, subagent]
+subagents: [coder, routine-coder, reviewer, prober, explorer, investigator, web-researcher, source-researcher, kb-lead, cold-reader, subagent]
 effort: high
 skills:
-  load: [solo-dev, code, testing, dev-workflow, dev-principles, llm-writing, work-artifacts, qi-maintenance, explore-and-engage, intent-modeling, agent-staffing]
-  available: [shared-dao, pre-dev, review, step-back-review, post-dev, issues, architecture, qi-layer, knowledge-layers, probe, live-dashboard]
+  load: [solo-dev, code, dev-workflow, dev-principles, qi-maintenance, explore-and-engage, intent-modeling]
+  available: [agent-staffing, work-artifacts, testing, llm-writing, shared-dao, pre-dev, review, step-back-review, post-dev, issues, architecture, qi-layer, knowledge-layers, probe, live-dashboard]
 tools:
   bash: allow
   write: allow

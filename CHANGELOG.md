@@ -4,6 +4,13 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- Requires the meridian-base release that adds `/research-web`; this package's copy is removed.
+- `/ux-references`: the agent runs the study end to end without checking in: studies the element the session is designing, builds the full app list first, then one lane per app that drives it and reads its write-ups; screenshots plus recordings with contact sheets; a signed-in browser profile only where project or user instructions name one; read-only in live apps; the recommendation uses the project's own tokens and components. Framed around the user's job on the screen, not the current component's name.
+- `ux-lead`: runs `/ux-references` on its own when an element or pattern isn't settled, before sketching or briefing `mockup-dev`; can spawn `source-researcher`. `/uxdev` no longer tells the lead to ask the human for references.
+- Fewer preloaded skills: `/llm-writing` is optional on every lead; `ux-lead` also makes `/code`, `/dev-principles`, `/work-artifacts` and `/agent-staffing` optional, and `solo-dev` `/testing`, `/work-artifacts` and `/agent-staffing`.
+- `solo-dev` can spawn `web-researcher` and `source-researcher`.
+- `browser`: loads `/research-web`; `/agent-browser` is the driver, with `playwright-cli` as the fallback when it can't be installed or run; `/ux-references` and `/research-web` are available, no longer preloaded. Its description and `web-researcher`'s say which to spawn for what; `web-researcher`'s names papers and forum discussion.
+
 ## [0.30.0] - 2026-12-16
 
 - `/ux-references`: new skill for studying how shipped apps handle a UI element's visual form (UI) and placement, behavior, transitions, motion, and feel (UX) via live browsing, source study, and write-ups, reading and maintaining a shared reference space.

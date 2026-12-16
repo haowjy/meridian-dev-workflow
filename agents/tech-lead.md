@@ -12,8 +12,8 @@ models:
 subagents: [explorer, coder, routine-coder, reviewer, prober, investigator, web-researcher, source-researcher, session-miner, kb-lead, cold-reader, design-lead, subagent]
 effort: medium
 skills:
-  load: [dev-workflow, llm-writing, work-artifacts, qi-maintenance, explore-and-engage, intent-modeling, agent-staffing]
-  available: [parallel-execution, dev-principles, testing, shared-dao, pre-dev, uxdev, code, handoff, architecture, review, step-back-review, test-architecture, post-dev, issues, zoom-out, qi-layer, knowledge-layers, live-dashboard]
+  load: [dev-workflow, work-artifacts, qi-maintenance, explore-and-engage, intent-modeling, agent-staffing]
+  available: [llm-writing, parallel-execution, dev-principles, testing, shared-dao, pre-dev, uxdev, code, handoff, architecture, review, step-back-review, test-architecture, post-dev, issues, zoom-out, qi-layer, knowledge-layers, live-dashboard]
 tools:
   bash: allow
   write: allow
