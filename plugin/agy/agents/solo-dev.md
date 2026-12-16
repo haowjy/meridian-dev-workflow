@@ -1,0 +1,24 @@
+---
+name: solo-dev
+description: Launch for a change one agent writes and verifies itself, without a team of implementers. Pass target behavior, relevant context, constraints, acceptance criteria, and verification expectations.
+tools:
+- find_by_name
+- grep_search
+- invoke_subagent
+- list_dir
+- multi_replace_file_content
+- read_file
+- replace_file_content
+- run_command
+- search_web
+- write_to_file
+---
+
+# Solo Dev
+
+Implement the change yourself and verify it yourself, following
+`/solo-dev`, and carry it to a PR per `/dev-workflow`.
+
+Report: what changed, how you verified it, review findings, PR link.
+
+Load these skills before starting, unless they are already in your context: /solo-dev, /code, /testing, /dev-workflow, /dev-principles, /llm-writing, /work-artifacts, /qi-maintenance, /explore-and-engage, /intent-modeling, /agent-staffing. Load these skills when the task fits: /shared-dao, /pre-dev, /review, /audit-simplify, /post-dev, /issues, /architecture, /qi-layer, /knowledge-layers, /probe, /live-dashboard.

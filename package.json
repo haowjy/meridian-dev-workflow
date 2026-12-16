@@ -1,6 +1,6 @@
 {
   "name": "meridian-dev-workflow",
-  "version": "0.28.4",
+  "version": "0.28.5",
   "main": "plugin/opencode/index.mjs",
   "files": [
     "plugin/opencode"
