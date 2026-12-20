@@ -18,7 +18,11 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   hand. `meridian mars build plugin` brings them current before one.
 - **The plugin bundles the meridian-base version recorded in
   `plugin/.mars-plugin.json`.** After a meridian-base release that changes its agents
-  or skills, release this package too, or plugin users keep the old ones.
+  or skills, release this package too, or plugin users keep the old ones. Because
+  `mars.toml` declares `meridian-prompter` under `[local-dependencies]`, release
+  `meridian-prompter` before this package when `meridian-base` bumps a minor version,
+  and run `meridian -C "$PWD" mars upgrade` before `mars version` so `mars.lock`
+  advances off the old locked versions.
 
 ## Watching
 
