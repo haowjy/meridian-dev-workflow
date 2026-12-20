@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.31.0] - 2026-12-20
+
 - Bundles meridian-base 0.30 (includes `/atlas` 0.29 rebuild, removes the `hydrogen` alias, and drops speed/cost warnings from `opus`, `grok`, and `kimi` descriptions so leads keep configured defaults); replaces `hydrogen` with `helium` across `browser`, `coder`, `investigator`, `mockup-dev`, `prober`, `routine-coder` (default, `medium` effort), `source-researcher`, and `web-researcher`. Update any local `mars.toml` or `~/.mars/config.toml` naming `hydrogen` to `helium`.
 
 ## [0.30.3] - 2026-12-16
