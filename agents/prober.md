@@ -7,7 +7,7 @@ models:
   - luna
   - grok
   - deepseek
-  - hydrogen
+  - helium
   - sonnet
   - sol
   - {model: neon, effort: medium, no-fallback: true}

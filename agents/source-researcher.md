@@ -7,7 +7,7 @@ models:
   - deepseek
   - {model: luna, effort: xhigh}
   - {model: sol, effort: medium}
-  - {model: hydrogen, effort: medium}
+  - {model: helium, effort: medium}
   - {model: sonnet, effort: medium}
   - grok
 effort: high

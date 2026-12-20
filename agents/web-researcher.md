@@ -6,7 +6,7 @@ models:
   - luna
   - terra
   - deepseek
-  - hydrogen
+  - helium
   - haiku
   - grok
 effort: high

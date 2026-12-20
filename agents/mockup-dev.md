@@ -6,7 +6,7 @@ models:
   - opus
   - neon
   - sonnet
-  - hydrogen
+  - helium
   - {model: sol, effort: low}
 effort: high
 skills:

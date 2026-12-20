@@ -133,7 +133,7 @@ that is out, and review-backed escalation.
 | Agent | Model | Role |
 |---|---|---|
 | `coder` | opus | Open-ended or harder implementation (features, larger refactors, hard fixes, unsettled UI), with the changelog entry the project reads |
-| `routine-coder` | hydrogen | Directed implementation where the brief settles the approach (bounded fixes, mechanical changes, clear-spec tasks, merges and rebases) |
+| `routine-coder` | helium | Directed implementation where the brief settles the approach (bounded fixes, mechanical changes, clear-spec tasks, merges and rebases) |
 | `mockup-dev` | opus | Grey-box wireframes, then throwaway styled mockups, for comparing directions |
 
 **Verification**

@@ -6,7 +6,7 @@ models:
   - terra
   - {model: luna, effort: high}
   - {model: deepseek, effort: high}
-  - hydrogen
+  - helium
   - sonnet
 effort: medium
 skills:

@@ -6,7 +6,7 @@ models:
   - sol
   - deepseek
   - grok
-  - hydrogen
+  - helium
   - {model: sonnet, effort: medium}
   - {model: neon, effort: medium}
   - {model: opus, effort: medium}

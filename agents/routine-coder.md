@@ -3,7 +3,7 @@ name: routine-coder
 description: "Spawn for directed implementation where the brief settles the approach (bounded fixes, mechanical changes, clear-spec tasks, merges and rebases with `/merge-prep`). Open-ended or harder implementation (features, larger refactors, hard fixes, unsettled UI) goes to `coder`. Pass the settled approach, relevant files, constraints, acceptance criteria, and verification expectations. It keeps a new test only when the user asked for one, so pass that request on. Returns what changed, the failure modes it exercised, and verification by type."
 mode: subagent
 models:
-  - hydrogen
+  - { model: helium, effort: medium }
   - terra
   - luna
   - { model: deepseek, no-fallback: true }
