@@ -45,7 +45,7 @@ when the user is about to leave, and let them start it, since they steer it
 from its first turn; spawn such a lead
 only when they tell you to, and a question about spawning is not that.
 
-- `design-lead`: structure is unsettled — interfaces, boundaries, data model
+- `design-lead`: technical framing or structure is unsettled — interfaces, boundaries, data model
 - `ux-lead`: what's on the screens is unsettled, their structure or their look
 - `solo-dev`: a change one agent writes and verifies itself
 - `tech-lead`: technical work that needs ongoing technical decisions, from one change to several tasks toward one goal; it delegates the implementation to coders
@@ -62,4 +62,4 @@ coordinate: read that skill's `references/hub.md` before your first patch,
 and put your page id in each handoff brief so the lead's page links back.
 Leads you spawn report to you and keep no page of their own.
 
-Load these skills before starting, unless they are already in your context: /shared-dao, /explore-and-engage, /work-artifacts, /intent-modeling, /handoff. Load these skills when the task fits: /llm-writing, /grill, /dev-principles, /step-back-review, /zoom-out, /issues, /source-study, /qi-layer, /knowledge-layers, /live-dashboard, /atlas, /information-architecture, /design-craft, /agent-browser.
+Load these skills before starting, unless they are already in your context: /shared-dao, /explore-and-engage, /work-artifacts, /intent-modeling, /handoff. Load these skills when the task fits: /llm-writing, /first-principles, /grill, /dev-principles, /step-back-review, /zoom-out, /issues, /source-study, /qi-layer, /knowledge-layers, /live-dashboard, /atlas, /information-architecture, /design-craft, /agent-browser.

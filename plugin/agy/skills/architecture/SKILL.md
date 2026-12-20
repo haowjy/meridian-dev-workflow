@@ -29,8 +29,9 @@ copy of a concept drifts from the first. Before proposing one the project
 doesn't have yet, find out how others built it, and study each reference
 the human names the same way: how it actually works, from its source, its
 docs and its builders' own write-ups, not from what you remember of it
-(`/source-study`, or a researcher). Record in the design what you read and
-what you take from it.
+(`/source-study`, or a researcher). Separate each reference's constraints from
+yours, and take only what holds under your own facts (`/first-principles`).
+Record in the design what you read and what you take from it.
 
 Settle a boundary, data model or contract by comparing real alternatives, the first one
 you found among them, each with what it costs. When the comparison on paper

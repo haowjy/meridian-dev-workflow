@@ -19,4 +19,4 @@ Use the browser profile the instructions name for apps behind a login. Only the 
 
 Stay read-only in live apps: don't send, edit, delete, change settings, spend money or create accounts. Keep private data (emails, tokens, chat titles) out of captures.
 
-Save findings in the library by topic, product-neutral, dated and sourced. Return the design answer as a recommendation in this product's existing design tokens and components, naming any the system lacks.
+Save findings in the library by topic, product-neutral, dated and sourced. Separate what each app's own constraints forced from what holds for our users and job, and port nothing whose reason doesn't apply here (`/meridian-dev-workflow:first-principles`). Return the design answer as a recommendation in this product's existing design tokens and components, naming any the system lacks.

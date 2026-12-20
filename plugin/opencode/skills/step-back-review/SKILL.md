@@ -83,8 +83,9 @@ Sort findings by who owns the call:
   of changing visible behavior silently.
 - **A new boundary or data model, or a frame that cannot be simplified in
   place:** escalate as a Redesign Brief (`/meridian-dev-workflow:review`
-  `resources/redesign-escalation.md`), or compare the simpler alternative
-  directly if you own the design (`/meridian-dev-workflow:architecture`).
+  `resources/redesign-escalation.md`), compare the simpler alternative
+  directly if you own the design (`/meridian-dev-workflow:architecture`), or step back to
+  re-examine the problem itself with the user (`/meridian-dev-workflow:first-principles`).
 
 End with a short structural picture: how the area is organized now, what was
 simplified or deleted, what waits on the user, and any workaround that stayed
