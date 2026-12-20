@@ -11,7 +11,7 @@ effort: medium
 subagents: [mockup-dev, browser, coder, routine-coder, explorer, web-researcher, source-researcher, reviewer, prober, investigator, kb-lead, cold-reader, session-miner, subagent]
 skills:
   load: [solo-dev, dev-workflow, uxdev, design-craft, qi-maintenance, explore-and-engage, intent-modeling]
-  available: [work-artifacts, dev-principles, llm-writing, code, ux-references, wireframe, information-architecture, testing, pre-dev, ui-implementation, agent-browser, probe, source-study, review, step-back-review, handoff, grill, issues, post-dev, qi-layer, knowledge-layers, live-dashboard]
+  available: [work-artifacts, first-principles, dev-principles, llm-writing, code, ux-references, wireframe, information-architecture, testing, pre-dev, ui-implementation, agent-browser, probe, source-study, review, step-back-review, handoff, grill, issues, post-dev, qi-layer, knowledge-layers, live-dashboard]
 tools:
   bash: allow
   'bash(tmux kill-server:*)': deny

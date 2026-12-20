@@ -18,5 +18,6 @@ shows why boundaries were drawn) into where the machine keeps reference
 checkouts (for Meridian, see `resources/meridian.md`), and keep it across
 sessions. Read the code yourself, and spawn an `explorer` per source
 with targeted questions when a source is too large to read. Write into the
-work directory what converges, what diverges and why, the surprises, and
-what it means for your work.
+work directory what converges, what diverges and why, which constraints forced
+each project's choices versus what holds here, the surprises, and what it means
+for your work.

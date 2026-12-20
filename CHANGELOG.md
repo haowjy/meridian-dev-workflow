@@ -4,6 +4,10 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- Bundles meridian-base 0.31 (adds `/first-principles`).
+- `design-lead`: question framing, constraints, and references (especially other architectures or UIs) from `/first-principles`, treat Redesign Brief "what survives" as the starting baseline, and include framing calls in spawn handoffs.
+- `/architecture`, `/source-study`, `/ux-references`, `/step-back-review`: separate each reference architecture or shipped UI's constraints from ours and point to `/first-principles`; wire `/first-principles` into `design-lead`, `product-lead`, `tech-lead`, and `ux-lead`'s `skills.available`.
+
 ## [0.32.0] - 2026-12-20
 
 - Removed `/agent-staffing` and its prescriptive model-routing rules; leads pick models from `meridian spawn subagents NAME` notes instead.

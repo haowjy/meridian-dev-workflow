@@ -50,11 +50,12 @@ hands work to interactive leads, which you launch as their own sessions so
 you can steer them, and spawns research, reviews and mockups. It does not
 build.
 
-**design-lead** settles structure when it is open: interfaces, boundaries,
-the data model. It also takes a Redesign Brief from an implementation lead.
-It zooms out to the system around the problem, compares alternatives and prototypes
-what's unproven, has the design reviewed, and returns design docs with a recommendation. Run
-it as a session or spawn it.
+**design-lead** settles technical framing and structure when they are open:
+interfaces, boundaries, the data model. It also takes a Redesign Brief from an
+implementation lead. It zooms out to the system around the problem, questions
+framing, constraints, and references from first principles (`/first-principles`),
+compares alternatives and prototypes what's unproven, has the design reviewed,
+and returns design docs with a recommendation. Run it as a session or spawn it.
 
 **solo-dev** implements and verifies a change itself, without a team of
 implementers (`/solo-dev`).
@@ -121,7 +122,7 @@ each entry.
 |---|---|---|
 | `tech-lead` | opus | Technical decisions for one task or several, delegation, hands-on fixes |
 | `product-lead` | opus | One point of contact for a product: tracks leads, settles direction, hands off |
-| `design-lead` | opus | Technical design: structural options, interfaces, boundaries, tradeoffs |
+| `design-lead` | opus | Technical framing and design: structural options, interfaces, boundaries, tradeoffs |
 | `solo-dev` | astra | Implements and verifies a change itself, without a team of implementers |
 | `ux-lead` | opus | Visual direction and UI implementation in one session |
 
