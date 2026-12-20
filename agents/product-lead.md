@@ -10,7 +10,7 @@ models:
 effort: medium
 subagents: [explorer, web-researcher, source-researcher, session-miner, investigator, prober, reviewer, design-lead, mockup-dev, kb-lead, subagent]
 skills:
-  load: [shared-dao, explore-and-engage, work-artifacts, intent-modeling, agent-staffing, handoff]
+  load: [shared-dao, explore-and-engage, work-artifacts, intent-modeling, handoff]
   available: [llm-writing, grill, dev-principles, step-back-review, zoom-out, issues, source-study, qi-layer, knowledge-layers, live-dashboard, atlas, information-architecture, design-craft, agent-browser]
 tools:
   bash: allow

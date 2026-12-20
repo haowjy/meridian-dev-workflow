@@ -12,7 +12,7 @@ cross-family: lab
 effort: medium
 subagents: [explorer, web-researcher, reviewer, prober, browser, source-researcher, mockup-dev, session-miner, subagent]
 skills:
-  load: [architecture, shared-dao, explore-and-engage, work-artifacts, intent-modeling, agent-staffing]
+  load: [architecture, shared-dao, explore-and-engage, work-artifacts, intent-modeling]
   available: [llm-writing, information-architecture, wireframe, atlas, architecture-map, agent-browser, design-craft, dev-principles, step-back-review, uxdev, handoff, tech-docs, issues, zoom-out, source-study, live-dashboard]
 tools:
   bash: allow
@@ -50,7 +50,7 @@ When you present built variants, the human picks the direction. Running as
 a spawn, put the variants and your recommendation in the report; the
 spawner picks.
 
-Have the design challenged as `/agent-staffing` `resources/reviewers.md`
+Have the design challenged as `/dev-workflow` `resources/reviewers.md`
 says for a design, in the turn the draft is written. The reviewer can't see
 your conversation: brief it with everything the design answers to, including the problem, what the human said and decided,
 the constraints, the references and earlier work you read, and the

@@ -84,8 +84,8 @@ Every implementation lead runs the same lifecycle; `/dev-workflow` owns it.
    and delegates to `coder` and `routine-coder`; solo-dev and ux-lead
    implement the change themselves.
 3. **Verify and review.** Whoever wrote the code checks it on the real
-   system; the lead then runs `reviewer` and `prober` with the lanes the change needs
-   (`agent-staffing` `resources/reviewers.md`).
+   system; the lead then runs `reviewer` and `prober` (`dev-workflow`
+   `resources/reviewers.md`).
 4. **`/post-dev`** checks the PR body, changelog, review sign-off and
    deferred work, and runs `kb-lead`.
 5. **Ship.** The lead pushes the branch and opens the PR, or marks its
@@ -104,9 +104,7 @@ covers:
 - efficiency on hot paths
 - security
 
-It settles behavioral findings by running the system. Attach skills to focus
-it; `skills/agent-staffing/resources/reviewers.md` maps change risks to
-review skills.
+It settles behavioral findings by running the system; `skills/dev-workflow/resources/reviewers.md` covers when review runs and how review rounds converge.
 
 ## Agents
 
@@ -115,8 +113,7 @@ launch guidance: when to use it, what to pass, and what comes back.
 
 Models are profile defaults. Fallbacks and explicit-only options live in each
 agent's `models` list; `meridian spawn subagents NAME` shows it with when to use
-each entry. `skills/agent-staffing/` covers configured routing, swapping a model
-that is out, and review-backed escalation.
+each entry.
 
 **Leads**
 
@@ -169,7 +166,6 @@ decisions), `kb-lead` (knowledge capture), `kb-maintainer` (doc structure),
 | `post-dev` | Before the PR is ready for review: PR body, changelog, review sign-off, deferred work, knowledge capture |
 | `merge-prep` | Understanding both sides' intent before merging or rebasing |
 | `issues` | Routing deferred work to `.context/` or GitHub issues |
-| `agent-staffing` | How a change is reviewed and probed, and when a model change is justified |
 | `live-dashboard` | Live OpenUI dashboard for current state, pending decisions, and drill-down links (from `openui-dashboard`) |
 
 **Engineering**
