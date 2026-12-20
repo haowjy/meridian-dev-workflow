@@ -3,18 +3,16 @@
 ## When Review Runs
 
 A feature's code gets one review, once all of it is built. Its plan gets
-one first when `/meridian-dev-workflow:dev-workflow` Plan calls for it: a better structure found
+one first when `/dev-workflow` Plan calls for it: a better structure found
 in the plan costs an edit, and found in code, a rewrite. A feature built in
 phases, moves, or part PRs still gets one code review, of everything it
 changed since its base. Each extra gate repeats the review,
-its fixes, and the runtime check. A `/meridian-dev-workflow:step-back-review` before it is a
+its fixes, and the runtime check. A `/step-back-review` before it is a
 separate pass on structure and doesn't replace it.
 
 ## Who Reviews
 
-- One `reviewer` is the default, on a model other than the one that
-  implemented the change; later passes run on whatever model the task
-  needs. It reviews everything about the change
+- One `reviewer` is the default. It reviews everything about the change
   and loads the skills its findings call for. Brief it with what the
   feature is for, what the user decided or chose not to guard, where the
   change landed, the risks you see, and the earlier review reports on the
@@ -25,7 +23,7 @@ separate pass on structure and doesn't replace it.
   other, and send their combined findings to one agent to fix: the second
   reviewer costs that fix pass as well as its own review.
 - `prober` once, on the final code, when the change alters what the
-  running system does (`testers.md`). Confirm the stack it runs was built
+  running system does. Confirm the stack it runs was built
   from the final code, and tell it to use its own test data and browser
   session and not to reset or restart shared services.
 
@@ -38,7 +36,7 @@ change. Nothing in it repeats, and model changes don't reset it. Fix valid
 blocking findings; notes are yours to take or leave.
 
 Findings that share a cause, blocking structure findings, and a frame-rot
-verdict escalate as a Redesign Brief (`/meridian-dev-workflow:review`
+verdict escalate as a Redesign Brief (`/review`
 `resources/redesign-escalation.md`) instead of being patched one at a time:
 patched symptoms bring the cause back in the re-review. A question about
 what the feature should do goes to the user.

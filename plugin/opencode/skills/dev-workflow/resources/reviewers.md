@@ -12,9 +12,7 @@ separate pass on structure and doesn't replace it.
 
 ## Who Reviews
 
-- One `reviewer` is the default, on a model other than the one that
-  implemented the change; later passes run on whatever model the task
-  needs. It reviews everything about the change
+- One `reviewer` is the default. It reviews everything about the change
   and loads the skills its findings call for. Brief it with what the
   feature is for, what the user decided or chose not to guard, where the
   change landed, the risks you see, and the earlier review reports on the
@@ -25,7 +23,7 @@ separate pass on structure and doesn't replace it.
   other, and send their combined findings to one agent to fix: the second
   reviewer costs that fix pass as well as its own review.
 - `prober` once, on the final code, when the change alters what the
-  running system does (`testers.md`). Confirm the stack it runs was built
+  running system does. Confirm the stack it runs was built
   from the final code, and tell it to use its own test data and browser
   session and not to reset or restart shared services.
 

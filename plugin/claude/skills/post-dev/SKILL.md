@@ -23,7 +23,7 @@ Run this when implementation is done, before the PR is ready for review.
 - **Review.** The review passed on the commit it named, and each finding is
   fixed or accepted. Later changes are small fixes you read yourself, doc
   updates, deleted scaffolding tests, or fixes that went through the
-  re-review in `/meridian-dev-workflow:agent-staffing` `resources/reviewers.md`.
+  re-review in `/meridian-dev-workflow:dev-workflow` `resources/reviewers.md`.
 - **Deferred work** from the conversation, the touched files and the review
   findings is recorded per `/meridian-dev-workflow:issues`, and every `TODO` comment added or
   touched has an entry.

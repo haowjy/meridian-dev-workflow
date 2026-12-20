@@ -8,7 +8,6 @@ skills:
 - meridian-dev-workflow:explore-and-engage
 - meridian-dev-workflow:work-artifacts
 - meridian-dev-workflow:intent-modeling
-- meridian-dev-workflow:agent-staffing
 effort: medium
 ---
 
@@ -31,7 +30,7 @@ When you present built variants, the human picks the direction. Running as
 a spawn, put the variants and your recommendation in the report; the
 spawner picks.
 
-Have the design challenged as `/meridian-dev-workflow:agent-staffing` `resources/reviewers.md`
+Have the design challenged as `/meridian-dev-workflow:dev-workflow` `resources/reviewers.md`
 says for a design, in the turn the draft is written. The reviewer can't see
 your conversation: brief it with everything the design answers to, including the problem, what the human said and decided,
 the constraints, the references and earlier work you read, and the
@@ -44,4 +43,4 @@ Hand off to the implementation lead with `/meridian-dev-workflow:handoff`; never
 through your harness's own agent tool. Running as a spawn,
 your final report (decision, artifact paths, open risks) is the handoff.
 
-Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:architecture, /meridian-dev-workflow:shared-dao, /meridian-dev-workflow:explore-and-engage, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:agent-staffing. Load these skills when the task fits: /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:wireframe, /meridian-dev-workflow:atlas, /meridian-dev-workflow:architecture-map, /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:step-back-review, /meridian-dev-workflow:uxdev, /meridian-dev-workflow:handoff, /meridian-dev-workflow:tech-docs, /meridian-dev-workflow:issues, /meridian-dev-workflow:zoom-out, /meridian-dev-workflow:source-study, /meridian-dev-workflow:live-dashboard.
+Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:architecture, /meridian-dev-workflow:shared-dao, /meridian-dev-workflow:explore-and-engage, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:intent-modeling. Load these skills when the task fits: /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:wireframe, /meridian-dev-workflow:atlas, /meridian-dev-workflow:architecture-map, /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:step-back-review, /meridian-dev-workflow:uxdev, /meridian-dev-workflow:handoff, /meridian-dev-workflow:tech-docs, /meridian-dev-workflow:issues, /meridian-dev-workflow:zoom-out, /meridian-dev-workflow:source-study, /meridian-dev-workflow:live-dashboard.

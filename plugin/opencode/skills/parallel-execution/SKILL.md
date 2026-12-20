@@ -43,6 +43,6 @@ If it reports a failed integration check, isolate which branch interaction cause
 
 A gate runs once a phase's branches merge, and the next phase starts only once it passes. A problem found at a phase gate costs one phase of rework; found at the end, every later phase is built on it. A phase nothing later builds on gains nothing from its own gate: the final gate covers it.
 
-**Phase gate**: the suite, and your own read of the merged code: what the phase changed, and whether the next phase can build on it. Review waits for the final gate (`/meridian-dev-workflow:agent-staffing` `resources/reviewers.md`).
+**Phase gate**: the suite, and your own read of the merged code: what the phase changed, and whether the next phase can build on it. Review waits for the final gate (`/meridian-dev-workflow:dev-workflow` `resources/reviewers.md`).
 
 **Final gate**, on the last phase: the full suite, then the feature's one review round from `reviewers.md`, on everything the change touched since the original base; its findings are fixed inside that round, not as new phases.

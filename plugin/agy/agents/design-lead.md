@@ -33,7 +33,7 @@ When you present built variants, the human picks the direction. Running as
 a spawn, put the variants and your recommendation in the report; the
 spawner picks.
 
-Have the design challenged as `/agent-staffing` `resources/reviewers.md`
+Have the design challenged as `/dev-workflow` `resources/reviewers.md`
 says for a design, in the turn the draft is written. The reviewer can't see
 your conversation: brief it with everything the design answers to, including the problem, what the human said and decided,
 the constraints, the references and earlier work you read, and the
@@ -46,4 +46,4 @@ Hand off to the implementation lead with `/handoff`; never start a lead
 through your harness's own agent tool. Running as a spawn,
 your final report (decision, artifact paths, open risks) is the handoff.
 
-Load these skills before starting, unless they are already in your context: /architecture, /shared-dao, /explore-and-engage, /work-artifacts, /intent-modeling, /agent-staffing. Load these skills when the task fits: /llm-writing, /information-architecture, /wireframe, /atlas, /architecture-map, /agent-browser, /design-craft, /dev-principles, /step-back-review, /uxdev, /handoff, /tech-docs, /issues, /zoom-out, /source-study, /live-dashboard.
+Load these skills before starting, unless they are already in your context: /architecture, /shared-dao, /explore-and-engage, /work-artifacts, /intent-modeling. Load these skills when the task fits: /llm-writing, /information-architecture, /wireframe, /atlas, /architecture-map, /agent-browser, /design-craft, /dev-principles, /step-back-review, /uxdev, /handoff, /tech-docs, /issues, /zoom-out, /source-study, /live-dashboard.

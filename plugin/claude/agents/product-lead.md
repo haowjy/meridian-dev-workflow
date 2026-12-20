@@ -7,7 +7,6 @@ skills:
 - meridian-dev-workflow:explore-and-engage
 - meridian-dev-workflow:work-artifacts
 - meridian-dev-workflow:intent-modeling
-- meridian-dev-workflow:agent-staffing
 - meridian-dev-workflow:handoff
 effort: medium
 ---
@@ -60,4 +59,4 @@ coordinate: read that skill's `references/hub.md` before your first patch,
 and put your page id in each handoff brief so the lead's page links back.
 Leads you spawn report to you and keep no page of their own.
 
-Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:shared-dao, /meridian-dev-workflow:explore-and-engage, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:agent-staffing, /meridian-dev-workflow:handoff. Load these skills when the task fits: /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:grill, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:step-back-review, /meridian-dev-workflow:zoom-out, /meridian-dev-workflow:issues, /meridian-dev-workflow:source-study, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers, /meridian-dev-workflow:live-dashboard, /meridian-dev-workflow:atlas, /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:agent-browser.
+Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:shared-dao, /meridian-dev-workflow:explore-and-engage, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:handoff. Load these skills when the task fits: /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:grill, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:step-back-review, /meridian-dev-workflow:zoom-out, /meridian-dev-workflow:issues, /meridian-dev-workflow:source-study, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers, /meridian-dev-workflow:live-dashboard, /meridian-dev-workflow:atlas, /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:agent-browser.

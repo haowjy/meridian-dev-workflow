@@ -64,8 +64,7 @@ review: reread what the human said and observed while it was built and
 group the fixes that share a cause. When fixes piled up on one area or the
 same kind of mistake came back, run `/step-back-review` on that area. Quick
 fixes made while iterating are material for this pass, not the final shape.
-Then staff its review per `/agent-staffing`
-`resources/reviewers.md`, and prepare `/post-dev` while it runs.
+Then run its review per `resources/reviewers.md`, and prepare `/post-dev` while it runs.
 
 ## Merges and Rebases
 

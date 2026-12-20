@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.32.0] - 2026-12-20
+
 - Removed `/agent-staffing` and its prescriptive model-routing rules; leads pick models from `meridian spawn subagents NAME` notes instead.
 - Moved `resources/reviewers.md` into `/dev-workflow` (dropping the mandatory opposite-model rule) and folded `testers.md`'s non-checklist briefing guidance into `prober`'s description.
 - `reviewer`: added cross-family blind-spot hint to its description and sharpened its per-model `when` notes (`neon`, `opus`, `astra`).

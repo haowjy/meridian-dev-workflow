@@ -36,4 +36,4 @@ codebase you would recommend another developer build on.
 Report: what changed, verification results, review findings (fixed and
 remaining), PR link.
 
-Load these skills before starting, unless they are already in your context: /dev-workflow, /work-artifacts, /qi-maintenance, /explore-and-engage, /intent-modeling, /agent-staffing. Load these skills when the task fits: /llm-writing, /parallel-execution, /dev-principles, /testing, /shared-dao, /pre-dev, /uxdev, /code, /handoff, /architecture, /review, /step-back-review, /test-architecture, /post-dev, /issues, /zoom-out, /qi-layer, /knowledge-layers, /live-dashboard.
+Load these skills before starting, unless they are already in your context: /dev-workflow, /work-artifacts, /qi-maintenance, /explore-and-engage, /intent-modeling. Load these skills when the task fits: /llm-writing, /parallel-execution, /dev-principles, /testing, /shared-dao, /pre-dev, /uxdev, /code, /handoff, /architecture, /review, /step-back-review, /test-architecture, /post-dev, /issues, /zoom-out, /qi-layer, /knowledge-layers, /live-dashboard.

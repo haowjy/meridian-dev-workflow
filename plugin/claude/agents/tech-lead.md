@@ -8,7 +8,6 @@ skills:
 - meridian-dev-workflow:qi-maintenance
 - meridian-dev-workflow:explore-and-engage
 - meridian-dev-workflow:intent-modeling
-- meridian-dev-workflow:agent-staffing
 effort: medium
 ---
 
@@ -34,4 +33,4 @@ codebase you would recommend another developer build on.
 Report: what changed, verification results, review findings (fixed and
 remaining), PR link.
 
-Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:dev-workflow, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-maintenance, /meridian-dev-workflow:explore-and-engage, /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:agent-staffing. Load these skills when the task fits: /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:parallel-execution, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:testing, /meridian-dev-workflow:shared-dao, /meridian-dev-workflow:pre-dev, /meridian-dev-workflow:uxdev, /meridian-dev-workflow:code, /meridian-dev-workflow:handoff, /meridian-dev-workflow:architecture, /meridian-dev-workflow:review, /meridian-dev-workflow:step-back-review, /meridian-dev-workflow:test-architecture, /meridian-dev-workflow:post-dev, /meridian-dev-workflow:issues, /meridian-dev-workflow:zoom-out, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers, /meridian-dev-workflow:live-dashboard.
+Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:dev-workflow, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-maintenance, /meridian-dev-workflow:explore-and-engage, /meridian-dev-workflow:intent-modeling. Load these skills when the task fits: /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:parallel-execution, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:testing, /meridian-dev-workflow:shared-dao, /meridian-dev-workflow:pre-dev, /meridian-dev-workflow:uxdev, /meridian-dev-workflow:code, /meridian-dev-workflow:handoff, /meridian-dev-workflow:architecture, /meridian-dev-workflow:review, /meridian-dev-workflow:step-back-review, /meridian-dev-workflow:test-architecture, /meridian-dev-workflow:post-dev, /meridian-dev-workflow:issues, /meridian-dev-workflow:zoom-out, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers, /meridian-dev-workflow:live-dashboard.
