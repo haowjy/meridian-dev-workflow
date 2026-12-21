@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.34.0] - 2026-12-21
+
 - Bundles meridian-base 0.32 (removes `kb-maintainer`; `kb-lead` now handles doc restructuring).
 - `product-lead`: reframed around user-steered interactive leads (durable cross-lead state on disk, live checks before reporting a lead's status as current, full reconcile on compaction or takeover, message leads only when new news changes their next step, leave area calls and recommendations with interactive leads, handoff briefs say what changes to report back), moved `/handoff` from `load` to `available`, and cut lines already covered by preloaded skills.
 
