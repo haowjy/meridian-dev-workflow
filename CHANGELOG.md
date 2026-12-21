@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- Bundles meridian-base 0.32.1 (`/atlas` Mermaid pan/zoom viewport, Atlas theming, and optional ID/title/height outline integration).
+
 ## [0.34.0] - 2026-12-21
 
 - Bundles meridian-base 0.32 (removes `kb-maintainer`; `kb-lead` now handles doc restructuring).
