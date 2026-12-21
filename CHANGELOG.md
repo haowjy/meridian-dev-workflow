@@ -4,6 +4,10 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- Bundles meridian-base 0.33 (adds `/swarm`). Removed `/parallel-execution` — its code DAG, worktree, convergence-merge, and gate rules now live in `/swarm`'s `resources/code.md`; update any `mars.toml` or prompt naming `parallel-execution` to `swarm`. Wired `/swarm` into `design-lead`, `product-lead`, `tech-lead`, and `ux-lead`'s `skills.available`.
+- `/source-study`: read small sources yourself or delegate large ones to `explorer` without re-reading delegated repos end to end; record each checkout's commit SHA or tag once and cite repo paths and file/line references per claim; write where the brief says (else the work directory) and report the output path and gaps.
+- `web-researcher`, `source-researcher`: note output path in agent descriptions so callers pass target lane/report files.
+
 ## [0.34.1] - 2026-12-21
 
 - Bundles meridian-base 0.32.1 (`/atlas` Mermaid pan/zoom viewport, Atlas theming, and optional ID/title/height outline integration).

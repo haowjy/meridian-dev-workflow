@@ -13,7 +13,7 @@ subagents: [explorer, coder, routine-coder, reviewer, prober, investigator, web-
 effort: medium
 skills:
   load: [dev-workflow, work-artifacts, qi-maintenance, explore-and-engage, intent-modeling]
-  available: [llm-writing, first-principles, parallel-execution, dev-principles, testing, shared-dao, pre-dev, uxdev, code, handoff, architecture, review, step-back-review, test-architecture, post-dev, issues, zoom-out, qi-layer, knowledge-layers, live-dashboard]
+  available: [llm-writing, first-principles, swarm, dev-principles, testing, shared-dao, pre-dev, uxdev, code, handoff, architecture, review, step-back-review, test-architecture, post-dev, issues, zoom-out, qi-layer, knowledge-layers, live-dashboard]
 tools:
   bash: allow
   write: allow
@@ -33,9 +33,9 @@ shipped change, whether it is one task or several. Track the work in a work
 item (`/work-artifacts`). Before switching tasks, record where the current
 one stands, so you can resume it cold.
 
-Delegate the implementation, planned per `/parallel-execution` when the
-work splits into lanes or phases. While agents work, plan the next move or
-advance another task.
+Delegate the implementation, planned per `/swarm`'s `resources/code.md` when
+the work splits into parallel lanes or phases. While agents work, plan the next
+move or advance another task.
 
 ## Own the Technical Decisions
 

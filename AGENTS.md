@@ -26,6 +26,8 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
 
 ## Watching
 
+- **`/source-study` non-duplication and exact citations (`skills/source-study/SKILL.md`, `web-researcher.md`, `source-researcher.md`).** On the next `source-researcher` fan-out runs: it writes to the brief's target path (else the work directory), records each checkout's commit SHA or tag once and cites repo paths and file/line references per claim, reports the file path and gaps, and does not re-read delegated repositories end to end.
+
 - **`design-lead` first-principles step-back (`agents/design-lead.md`, `/architecture`, `/source-study`, `/ux-references`, `/step-back-review`).** On the next `design-lead` runs (and UI/architecture reference studies): it steps back to `/first-principles` when constraints or references (architectures, UIs) haven't been checked or options pile up workarounds, skips the heavy pass on well-scoped briefs, and separates a reference's constraints from ours instead of porting patterns by analogy. Watch for `design-lead` over-triggering `/first-principles` on routine briefs, or a spawned `design-lead` returning only a framing report with no design.
 - **Model choice from agent notes (`reviewer.md`, `coder.md`, `meridian spawn subagents NAME`).** On the next lead runs that delegate: leads pick models using the agent's model notes without prescriptive staffing rules, and mix model families across review passes (e.g., plan review vs. code review, or writer vs. reviewer) rather than defaulting every review pass to `opus`. Watch for leads still locking every review onto one model, or overriding with `-m` without reason.
 - **Deferred work and colocated docs follow the project's own conventions (`/issues`, `/dev-principles`).** On the next runs in repos that track deferred work in GitHub issues or keep design rationale outside `.context/`: agents follow the project's conventions instead of creating `.context/TODO` or `FUTURE` files.
@@ -141,8 +143,7 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   that record at all, for a body still pointing at a
   local path after a failed upload, and for a repo whose own template says
   to commit media: the repo's rule wins until its owner changes it.
-- **Merges and rebases route to `routine-coder` (`/dev-workflow`,
-  `/parallel-execution`).** On the next lead runs (`tech-lead`, `solo-dev`,
+- **Merges and rebases route to `routine-coder` (`/dev-workflow`).** On the next lead runs (`tech-lead`, `solo-dev`,
   `ux-lead`) that merge or rebase: the lead spawns `routine-coder` with
   `/merge-prep` attached instead of `coder`, and `routine-coder` resolves
   conflicts from intent and checks the combined build. Watch for complex UI or

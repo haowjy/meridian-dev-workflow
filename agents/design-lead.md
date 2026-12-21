@@ -13,7 +13,7 @@ effort: medium
 subagents: [explorer, web-researcher, reviewer, prober, browser, source-researcher, mockup-dev, session-miner, subagent]
 skills:
   load: [architecture, shared-dao, explore-and-engage, work-artifacts, intent-modeling]
-  available: [llm-writing, first-principles, information-architecture, wireframe, atlas, architecture-map, agent-browser, design-craft, dev-principles, step-back-review, uxdev, handoff, tech-docs, issues, zoom-out, source-study, live-dashboard]
+  available: [llm-writing, first-principles, swarm, information-architecture, wireframe, atlas, architecture-map, agent-browser, design-craft, dev-principles, step-back-review, uxdev, handoff, tech-docs, issues, zoom-out, source-study, live-dashboard]
 tools:
   bash: allow
   write: allow

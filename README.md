@@ -81,9 +81,9 @@ Every implementation lead runs the same lifecycle; `/dev-workflow` owns it.
    `reviewer` reads a plan that adds a module, contract or data format other
    code depends on. Then `/pre-dev` sets up the worktree, drafts the PR body
    from the repo template, and captures before-state evidence.
-2. **Implement.** tech-lead splits parallel work with `/parallel-execution`
-   and delegates to `coder` and `routine-coder`; solo-dev and ux-lead
-   implement the change themselves.
+2. **Implement.** tech-lead splits parallel work with `/swarm`
+   (`resources/code.md`) and delegates to `coder` and `routine-coder`; solo-dev
+   and ux-lead implement the change themselves.
 3. **Verify and review.** Whoever wrote the code checks it on the real
    system; the lead then runs `reviewer` and `prober` (`dev-workflow`
    `resources/reviewers.md`).
@@ -162,7 +162,6 @@ decisions), `kb-lead` (knowledge capture and doc structure),
 |---|---|
 | `pre-dev` | Before the first edit: worktree, PR body draft, before-state evidence |
 | `solo-dev` | Single-session implementation: when to review and probe, verification, when to stop patching |
-| `parallel-execution` | DAG planning, worktree lanes, merge and verify, phase gates |
 | `dev-workflow` | Commits, opening PRs, branch cleanup |
 | `post-dev` | Before the PR is ready for review: PR body, changelog, review sign-off, deferred work, knowledge capture |
 | `merge-prep` | Understanding both sides' intent before merging or rebasing |
