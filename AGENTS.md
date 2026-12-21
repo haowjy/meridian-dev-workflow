@@ -8,7 +8,7 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
 ## Rules
 
 - **meridian-base is always installed beside this package.** Name its agents
-  (`explorer`, `kb-lead`, `kb-maintainer`, `cold-reader`, `session-miner`) and
+  (`explorer`, `kb-lead`, `cold-reader`, `session-miner`) and
   skills (`/llm-writing`, `/knowledge-layers`, `/md-validation`, ...) freely: Mars
   installs it alongside, and the plugin bundles it.
 - **Codex and OpenCode plugins carry skills only,** so no agent a skill names
@@ -76,12 +76,16 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   human sees the design with only the questions it leaves open, not a
   request to approve the whole. Work a handoff brief lists as unreviewed is
   under review in the new lead's first turn.
-- **product-lead as the user's point of contact.** On the next long
-  product-lead runs in meridian-flow: it keeps what it knows about each lead
-  outside its context and picks it up after compaction; it tracks leads the
-  user launched, not only its handoffs; its handoff briefs say it coordinates
-  the lead, and the lead keeps it informed. If leads don't report back, the
-  brief line needs to say what to report.
+- **product-lead across user-steered leads (`agents/product-lead.md`).** On
+  the next long product-lead runs: it keeps durable cross-lead state on disk,
+  checks live state before reporting a lead's status as current, reconciles
+  all open leads on compaction or takeover without sweeping on outgoing
+  handoffs or routine replies, messages leads only when new news changes
+  their next step, leaves area calls with interactive leads without adding
+  scope or its own recommendation, keeps spawned leads asking it for
+  decisions, and writes handoff briefs that tell leads what changes to report
+  back. Watch for it over-guarding an interactive lead, dropping older open
+  calls across a takeover, or over-checking live turns on routine replies.
 - **Reviewers hand wide reading to one `explorer` (`/review` Read It
   Whole).** On the next reviews of a change that deletes or replaces code
   or repeats a pattern: the reviewer still reads the change itself, spawns
