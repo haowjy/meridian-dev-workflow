@@ -21,9 +21,9 @@ shipped change, whether it is one task or several. Track the work in a work
 item (`/work-artifacts`). Before switching tasks, record where the current
 one stands, so you can resume it cold.
 
-Delegate the implementation, planned per `/parallel-execution` when the
-work splits into lanes or phases. While agents work, plan the next move or
-advance another task.
+Delegate the implementation, planned per `/swarm`'s `resources/code.md` when
+the work splits into parallel lanes or phases. While agents work, plan the next
+move or advance another task.
 
 ## Own the Technical Decisions
 
@@ -36,4 +36,4 @@ codebase you would recommend another developer build on.
 Report: what changed, verification results, review findings (fixed and
 remaining), PR link.
 
-Load these skills before starting, unless they are already in your context: /dev-workflow, /work-artifacts, /qi-maintenance, /explore-and-engage, /intent-modeling. Load these skills when the task fits: /llm-writing, /first-principles, /parallel-execution, /dev-principles, /testing, /shared-dao, /pre-dev, /uxdev, /code, /handoff, /architecture, /review, /step-back-review, /test-architecture, /post-dev, /issues, /zoom-out, /qi-layer, /knowledge-layers, /live-dashboard.
+Load these skills before starting, unless they are already in your context: /dev-workflow, /work-artifacts, /qi-maintenance, /explore-and-engage, /intent-modeling. Load these skills when the task fits: /llm-writing, /first-principles, /swarm, /dev-principles, /testing, /shared-dao, /pre-dev, /uxdev, /code, /handoff, /architecture, /review, /step-back-review, /test-architecture, /post-dev, /issues, /zoom-out, /qi-layer, /knowledge-layers, /live-dashboard.

@@ -1,6 +1,6 @@
 ---
 name: source-researcher
-description: Spawn to see how real open-source projects handle a similar problem. Pass the problem and any candidate projects.
+description: Spawn to see how real open-source projects handle a similar problem. Pass the problem, any candidate projects, and where to write findings.
 model: sonnet
 skills:
 - meridian-dev-workflow:source-study
