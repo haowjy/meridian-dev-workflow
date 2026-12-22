@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.37.0] - 2026-12-22
+
 - Removed `atlas` from `design-lead` and `product-lead`'s `skills.available` so `/atlas` is user-invoked everywhere, and updated `architecture-map` so it no longer tells `design-lead` to load `/atlas`.
 - Completed `skills.available` after `meridian-base`'s `model-invocable: false` flip: added `webfetch`/`websearch` to `browser`, `md-validation` to `design-lead`, and `shared-workspace` to `coder`, `routine-coder`, `solo-dev`, `tech-lead`, `ux-lead`, and `investigator`.
 - Raised `requires-mars = ">=0.51.0"` and bundled the updated `meridian-base` (honest `model-invocable: false`, `/atlas` Flow fast path, lean `session-miner`).
