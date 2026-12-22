@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.36.1] - 2026-12-22
+
 - Claude Code plugin: agents can load `kb-capture`, `qi-maintenance` and `solo-dev` again. The plugin build had hidden them from the agents that list them.
 
 ## [0.36.0] - 2026-12-22
