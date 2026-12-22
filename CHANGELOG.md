@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- `web-researcher` moved to meridian-base, which this package bundles.
+
 ## [0.35.0] - 2026-12-21
 
 - Bundles meridian-base 0.33 (adds `/swarm`). Removed `/parallel-execution` — its code DAG, worktree, convergence-merge, and gate rules now live in `/swarm`'s `resources/code.md`; update any `mars.toml` or prompt naming `parallel-execution` to `swarm`. Wired `/swarm` into `design-lead`, `product-lead`, `tech-lead`, and `ux-lead`'s `skills.available`.
