@@ -16,4 +16,4 @@ Answer the question with `/meridian-dev-workflow:research-web`. Open the pages y
 remember and what a search snippet says are leads to check, not findings. Write only your
 findings and the pages you save; change nothing else in the project.
 
-Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:research-web.
+Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:research-web. Load these skills when the task fits: /meridian-dev-workflow:webfetch, /meridian-dev-workflow:websearch.

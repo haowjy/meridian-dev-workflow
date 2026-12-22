@@ -20,4 +20,4 @@ Drive the browser with `/agent-browser`, or `playwright-cli` if it can't run (`p
 
 Report what you found and where the artifacts are.
 
-Load these skills when the task fits: /agent-browser, /ux-references, /research-web.
+Load these skills when the task fits: /agent-browser, /ux-references, /research-web, /webfetch, /websearch.

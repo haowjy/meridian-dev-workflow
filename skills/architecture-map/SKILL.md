@@ -9,10 +9,11 @@ metadata:
 
 # Architecture Map
 
-Load `/atlas` if it isn't already loaded: an architecture map is an atlas of
-a codebase, and `/atlas` holds how to draw its pages, build it and keep it
-true. This skill holds what a codebase's map shows and how its arrows are
-held to the code.
+An architecture map is a Markdown atlas of a codebase: this skill holds what
+a codebase's map shows and how its arrows are held to the code. When a human
+opens `/atlas` beside it (or when building the HTML viewer), `atlas`'s
+`resources/markdown-atlas.md` and `resources/diagrams.md` hold how to draw
+pages, build the viewer, and keep diagrams readable.
 
 ## Choose the Views
 

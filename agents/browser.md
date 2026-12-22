@@ -10,7 +10,7 @@ models:
   - sonnet
 effort: medium
 skills:
-  available: [agent-browser, ux-references, research-web]
+  available: [agent-browser, ux-references, research-web, webfetch, websearch]
 tools:
   bash: allow
   write: allow

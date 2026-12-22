@@ -14,4 +14,4 @@ Drive the browser with `/meridian-dev-workflow:agent-browser`, or `playwright-cl
 
 Report what you found and where the artifacts are.
 
-Load these skills when the task fits: /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:ux-references, /meridian-dev-workflow:research-web.
+Load these skills when the task fits: /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:ux-references, /meridian-dev-workflow:research-web, /meridian-dev-workflow:webfetch, /meridian-dev-workflow:websearch.

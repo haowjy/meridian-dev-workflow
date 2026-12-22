@@ -24,4 +24,4 @@ conventions require; where they put it in the PR body, write the proposed entry
 in your report. Do not push. Your lead integrates your branch, except a merge
 your brief assigns you.
 
-Load these skills before starting, unless they are already in your context: /code, /dev-principles, /testing, /work-artifacts, /qi-maintenance. Load these skills when the task fits: /merge-prep, /ui-implementation, /design-craft, /agent-browser, /issues, /llm-writing, /qi-layer, /knowledge-layers.
+Load these skills before starting, unless they are already in your context: /code, /dev-principles, /testing, /work-artifacts, /qi-maintenance. Load these skills when the task fits: /merge-prep, /ui-implementation, /design-craft, /agent-browser, /issues, /llm-writing, /qi-layer, /knowledge-layers, /shared-workspace.
