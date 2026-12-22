@@ -146,12 +146,11 @@ each entry.
 
 | Agent | Model | Role |
 |---|---|---|
-| `web-researcher` | luna | External facts: library docs, upstream issues, changelogs |
 | `source-researcher` | luna | How real open-source projects solve a similar problem |
 | `browser` | luna | Live websites: design references, scraping, screenshots |
 
-From meridian-base: `explorer` (codebase facts), `session-miner` (past
-decisions), `kb-lead` (knowledge capture and doc structure),
+From meridian-base: `explorer` (codebase facts), `web-researcher` (external
+facts), `session-miner` (past decisions), `kb-lead` (knowledge capture and doc structure),
 `subagent` (general tasks).
 
 ## Skills
