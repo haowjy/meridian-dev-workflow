@@ -8,7 +8,8 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
 ## Rules
 
 - **meridian-base is always installed beside this package.** Name its agents
-  (`explorer`, `kb-lead`, `cold-reader`, `session-miner`) and
+  (`explorer`, `kb-lead`, `cold-reader`, `session-miner`,
+  `web-researcher`) and
   skills (`/llm-writing`, `/knowledge-layers`, `/md-validation`, ...) freely: Mars
   installs it alongside, and the plugin bundles it.
 - **Codex and OpenCode plugins carry skills only,** so no agent a skill names
