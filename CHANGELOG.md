@@ -4,7 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-- `web-researcher` moved to meridian-base, which this package bundles.
+- `web-researcher` moved to meridian-base, which this package bundles. Its name is unchanged.
+- Bundles meridian-base 0.34. Update Meridian to 0.43 too: 0.41 and 0.42 run their own shorter `web-researcher` instead.
 
 ## [0.35.0] - 2026-12-21
 
