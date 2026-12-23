@@ -62,7 +62,7 @@ implementers (`/solo-dev`).
 
 **ux-lead** works the same way for UI, with you steering visual direction.
 It makes small tweaks directly for you to check. When a screen's structure is
-open it shows grey-box wireframes before anything styled. For a large change it
+open it shows gray-box wireframes before anything styled. For a large change it
 explores first, running mockups in parallel when you want to compare
 directions, then builds the UI itself. It spawns coders only for a big
 frontend build or refactor.
@@ -132,7 +132,7 @@ each entry.
 |---|---|---|
 | `coder` | opus | Open-ended or harder implementation (features, larger refactors, hard fixes, unsettled UI), with the changelog entry the project reads |
 | `routine-coder` | helium | Directed implementation where the brief settles the approach (bounded fixes, mechanical changes, clear-spec tasks, merges and rebases) |
-| `mockup-dev` | opus | Grey-box wireframes, then throwaway styled mockups, for comparing directions |
+| `mockup-dev` | opus | Gray-box wireframes, then throwaway styled mockups, for comparing directions |
 
 **Verification**
 
@@ -192,8 +192,8 @@ facts), `session-miner` (past decisions), `kb-lead` (knowledge capture and doc s
 | Skill | What it covers |
 |---|---|
 | `uxdev` | Visual thinking grounded in the brief and the existing design language; designing a new direction |
-| `information-architecture` | How information is organised for a reader, in a product, dashboard, status page or docs: the things, their grouping and labels, where each opens, written down |
-| `wireframe` | Drawing that structure as grey-box screens before styling: HTML and SVG kits, checked by script and screenshot |
+| `information-architecture` | How information is organized for a reader, in a product, dashboard, status page or docs: the things, their grouping and labels, where each opens, written down |
+| `wireframe` | Drawing that structure as gray-box screens before styling: HTML and SVG kits, checked by script and screenshot |
 | `ui-implementation` | Turning a settled direction into production UI |
 | `design-craft` | Deliberate color, typography, layout, motion, and copy; AI-generated UI tells by surface |
 | `agent-browser` | Driving a live browser: snapshots, interaction, screenshots |

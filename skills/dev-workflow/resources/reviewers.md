@@ -6,8 +6,7 @@ A feature's code gets one review, once all of it is built. Its plan gets
 one first when `/dev-workflow` Plan calls for it: a better structure found
 in the plan costs an edit, and found in code, a rewrite. A feature built in
 phases, moves, or part PRs still gets one code review, of everything it
-changed since its base. Each extra gate repeats the review,
-its fixes, and the runtime check. A `/step-back-review` before it is a
+changed since its base. A `/step-back-review` before it is a
 separate pass on structure and doesn't replace it.
 
 ## Who Reviews
@@ -20,8 +19,7 @@ separate pass on structure and doesn't replace it.
 - Add a second `reviewer` only when you can name a risk in this change the
   first is likely to miss. Brief each
   report-only, since a reviewer that fixes changes the code under the
-  other, and send their combined findings to one agent to fix: the second
-  reviewer costs that fix pass as well as its own review.
+  other, and send their combined findings to one agent to fix.
 - `prober` once, on the final code, when the change alters what the
   running system does. Confirm the stack it runs was built
   from the final code, and tell it to use its own test data and browser
@@ -37,15 +35,13 @@ blocking findings; notes are yours to take or leave.
 
 Findings that share a cause, blocking structure findings, and a frame-rot
 verdict escalate as a Redesign Brief (`/review`
-`resources/redesign-escalation.md`) instead of being patched one at a time:
-patched symptoms bring the cause back in the re-review. A question about
+`resources/redesign-escalation.md`) instead of being patched one at a time. A question about
 what the feature should do goes to the user.
 
 A re-review or probe re-check that still finds blocking problems ends the
 round, even when the findings shrank since the last round or each has one
-clear cause: no further fix round, re-review, or final check. Another
-round on the same code is where fixes start adding a second path beside the
-first. Escalate them as a Redesign Brief; a failed redesign usually signals
+clear cause: no further fix round, re-review, or final check. Escalate them as a
+Redesign Brief; a failed redesign usually signals
 a scope problem.
 
 ## Reviewing Requirements or a Design

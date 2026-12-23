@@ -11,12 +11,11 @@ ask two questions:
 - What does one run cost: reads, writes, subprocesses, network calls,
   imports?
 - What does that cost scale with? It should scale with the work in front
-  of it. A red flag is scaling with accumulated state (history, retained
-  records, child directories, log size) or with the host (process table,
+  of it. A red flag is scaling with accumulated state (history, stored records,
+  log size) or with the host (process table,
   file count).
 
-Frequency times cost is the finding. A 35 ms call is nothing once and
-0.4 of a core at 12 calls per second.
+Frequency times cost is the finding. A 10 ms call made 50 times a second takes half a core.
 
 ## Shapes that recur
 

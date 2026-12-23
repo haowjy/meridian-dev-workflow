@@ -1,9 +1,9 @@
-"""Grey-box SVG wireframe primitives.
+"""Gray-box SVG wireframe primitives.
 
 Copy this file beside a build.py that does `from svgkit import *`, draws each screen as a
 function returning SVG markup, and calls `page(...)`. Every primitive takes absolute
-coordinates on a W x H screen and draws in the grey palette below; `page()` refuses any
-other colour, an embedded image or a script. Labels are clipped with an ellipsis to the
+coordinates on a W x H screen and draws in the gray palette below; `page()` refuses any
+other color, an embedded image or a script. Labels are clipped with an ellipsis to the
 box they sit in, so a long name can't overflow its row.
 """
 
@@ -82,7 +82,7 @@ def bar(x, y, w, h=6, fill=SOFT):
 
 
 def lines(x, y, w, n, gap=14):
-    """n ragged grey bars: body text nobody reads at this stage."""
+    """n ragged gray bars: body text nobody reads at this stage."""
     rag = (1, .84, .93, .62, .88, .7)
     return "".join(bar(x, y + i * gap, w * rag[i % len(rag)]) for i in range(n))
 
@@ -125,7 +125,7 @@ def chip(x, y, s, on=False):
 
 
 def badge(cx, cy, n):
-    """A count on a dark dot, centred at (cx, cy)."""
+    """A count on a dark dot, centered at (cx, cy)."""
     return circle(cx, cy, 7, INK, None) + text(cx, cy + 3.2, str(n), 8.5, 700, "middle", PAPER)
 
 
@@ -386,10 +386,10 @@ def page(path, title, intro="", sections=(), questions=()):
 
 
 def check_page(out):
-    """Refuse colour outside the palette, embedded images and scripts."""
+    """Refuse color outside the palette, embedded images and scripts."""
     svg = "".join(re.findall(r"<svg.*?</svg>", out, re.S))
     bad = sorted({c for c in re.findall(r"#[0-9a-fA-F]{3,6}\b", svg) if c.lower() not in PALETTE})
-    problems = [f"colour {c} is outside the grey palette" for c in bad]
+    problems = [f"color {c} is outside the gray palette" for c in bad]
     for tag in ("<image", "<script", "<foreignObject", "url("):
         if tag in out:
             problems.append(f"{tag} is not part of the kit")

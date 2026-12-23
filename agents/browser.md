@@ -1,6 +1,6 @@
 ---
 name: browser
-description: "Spawn to work a live website in a browser: UX reference studies, signed-in apps, multi-step flows, screenshots and recordings, extraction that needs clicking. For reading public pages, docs, papers or forums, spawn web-researcher. Pass the task, entrypoints, constraints, and evidence needed. Skills: agent-browser, ux-references, research-web."
+description: "Spawn to work a live website in a browser: UX reference studies, signed-in apps, multi-step flows, screenshots and recordings, extraction that needs clicking. For reading public pages, docs, papers or forums, spawn web-researcher. Pass the task, entrypoints, constraints, and evidence needed. "
 mode: subagent
 models:
   - terra

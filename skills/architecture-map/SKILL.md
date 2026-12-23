@@ -40,7 +40,7 @@ library, an event-driven backend, a client that syncs) with the views each
 needs and the frames its "where it runs" page uses.
 
 The System page is the "where it runs" view: frame it by where each part
-runs, not by team or folder, and name a frame for its role ("Actor host"),
+runs, not by team or folder, and name a frame for its role ("Job runner"),
 with today's vendor in the box's text. A frame is a Mermaid `subgraph`.
 
 ## What the Map Holds

@@ -38,7 +38,7 @@ of these is noise.
   by scroll position, for 3D or footage too heavy to render live.
 - **Shader scenes.** A WebGL sky, fire, fluid or noise field behind the DOM,
   driven by the same progress values as everything else.
-- **Environment shift.** Light, colour or weather changing across the page
+- **Environment shift.** Light, color or weather changing across the page
   to mark time passing or a turn in the story.
 
 ## Build It on One Timeline
@@ -46,7 +46,7 @@ of these is noise.
 - **Model the page as named scenes on one timeline,** each with a scroll
   range and a local progress from 0 to 1. Every layer reads its state from
   those progress values, never from its own offsets. A moment that several
-  layers must agree on (when the creature lands, when the lights go out) is
+  layers must agree on (when the product lands, when the background turns dark) is
   a named cue on the timeline, not a number repeated in each layer.
 - **A pause is a scene.** To hold a moment longer, give it its own range on
   the timeline rather than stretching the curves inside another scene.
@@ -57,7 +57,7 @@ of these is noise.
   result back, so the first paint and the film agree. Script draws per-frame
   values: transforms, opacity, canvas.
 - **Separate the world from the stage.** Scenery that persists across scenes
-  (sky, mountains, ground) lives on a fixed layer behind the stage, so it
+  (a sky, a skyline, a floor) lives on a fixed layer behind the stage, so it
   stays when the stage scrolls away.
 - **Scrubbed values use linear or near-linear easing,** with light
   smoothing, so motion tracks the scroll. Easing curves belong inside a

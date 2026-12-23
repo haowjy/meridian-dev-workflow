@@ -54,8 +54,7 @@ errors propagate; a broad catch that falls back to a default turns a bug
 into a wrong answer. Weigh every guard against the project's rules and what
 the failure actually costs: don't spend code guarding unreachable states,
 or rare edge cases and timing windows whose outcome is mild or accepted by
-the project. Re-checking data nothing has touched since the last check
-catches nothing: verify a copy once, before deleting its source.
+the project. Don't re-check data nothing has touched since the last check.
 
 ## Efficiency by Construction
 

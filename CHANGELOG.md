@@ -4,6 +4,9 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- Cut sentences that defended the setup or came from one past project, across the agents and skills. `/design-craft` motion, `/uxdev`, and `/information-architecture` examples are now general.
+- American English spelling throughout.
+
 ## [0.37.0] - 2026-12-22
 
 - Removed `atlas` from `design-lead` and `product-lead`'s `skills.available` so `/atlas` is user-invoked everywhere, and updated `architecture-map` so it no longer tells `design-lead` to load `/atlas`.
