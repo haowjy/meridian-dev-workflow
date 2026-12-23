@@ -2,7 +2,7 @@
 
 Judge severity by the real consequence under the project's rules: a race whose outcome is mild or accepted by the project is a note, not a blocker.
 
-Think about what happens when two things run at the same time. Then think about what happens when one of them is cancelled halfway through.
+Think about what happens when two things run at the same time. Then think about what happens when one of them is canceled halfway through.
 
 ## Shared Mutable State
 
@@ -20,7 +20,7 @@ The root of most concurrency bugs. For every piece of shared state, ask:
 
 **Stale reads**: Reading a value, doing work, then acting on it, but the value changed in between. Common with caches, status checks, and configuration.
 
-**Resource leaks under cancellation**: If a task is cancelled or times out, are file handles closed? Locks released? Temporary files cleaned up? The happy path might clean up fine while the cancellation path leaks.
+**Resource leaks under cancellation**: If a task is canceled or times out, are file handles closed? Locks released? Temporary files cleaned up? The happy path might clean up fine while the cancellation path leaks.
 
 **Ordering assumptions**: "This always runs before that" without enforcement. Startup ordering, event processing, callback registration; any implicit ordering dependency is fragile.
 

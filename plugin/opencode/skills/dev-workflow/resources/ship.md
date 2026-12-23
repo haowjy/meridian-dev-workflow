@@ -9,7 +9,7 @@ When a feature branch is complete, passes the full gate and
 draft, without asking. Pass the PR body draft from `/meridian-dev-workflow:pre-dev`
 (`pr-body-<slug>.md`) as `--body-file`. If the repo ships a body checker such
 as `tools/ci/check-pr-body.mjs`, run it on the body first. Follow the
-project's conventions for when PRs open and how they are labelled.
+project's conventions for when PRs open and how they are labeled.
 
 Screenshots and videos go up with the PR, never into a commit. Reference
 each in the draft by its path relative to the draft

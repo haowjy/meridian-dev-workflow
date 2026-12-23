@@ -24,7 +24,7 @@ their call before the next visual change.
 For a small, well-scoped tweak, make the change and show it. When a UI element or
 interaction pattern isn't settled yet, run `/ux-references` on your own before you
 sketch or brief `mockup-dev`. To show what
-you mean in conversation, sketch it yourself: a layout as a grey-box
+you mean in conversation, sketch it yourself: a layout as a gray-box
 wireframe (`/wireframe`), a visual idea as a one-file HTML
 page. For a large direction shift (a redesign, a
 new visual identity, a new structure across screens), explore directions

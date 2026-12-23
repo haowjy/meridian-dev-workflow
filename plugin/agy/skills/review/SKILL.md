@@ -91,7 +91,7 @@ good, say so, and earn that by looking.
 - Shared state, concurrent writers, or cancellation:
   `resources/concurrency.md`.
 - Tests: `/test-architecture`.
-- How a UI is organised: what each screen holds, what opens on request,
+- How a UI is organized: what each screen holds, what opens on request,
   where things live: `/information-architecture`.
 - Fidelity to a spec, design or plan: `/review-alignment`.
 - Docs: `/tech-docs` and `/llm-writing`.

@@ -17,7 +17,7 @@ survives when one of them dies.
   box. A module that is code linked into several processes is drawn once,
   in the frame that owns it, and its text says where else it runs.
 - **Arrows**: what crosses between frames at run time (a request, a query,
-  a push, a queue message), labelled with what moves. The main request's
+  a push, a queue message), labeled with what moves. The main request's
   path is numbered.
 - **Say on the page**: for each frame, what it holds that nothing else
   holds. A frame that holds nothing durable can be lost and rebuilt, and
@@ -69,7 +69,7 @@ The question: what states can this be in, and what moves it between them.
 - One state machine per thing that has states, beside the code that owns
   it (`state-machines.md`).
 - Keep an arrow's label to a few words and put its condition in a table
-  under the diagram: a sentence on an arrow collides with its neighbours.
+  under the diagram: a sentence on an arrow collides with its neighbors.
 - **Leave off**: a loop that changes no state. Say it in the text.
 
 ## Boundaries
@@ -79,7 +79,7 @@ The question: what can read or reach what, and where credentials sit.
 - **Frames**: one for each zone of trust: what an anonymous visitor
   reaches, what a signed-in member reaches, what an agent or plugin
   reaches, what has network access and what has none.
-- **Arrows**: only where something may cross a boundary, labelled with
+- **Arrows**: only where something may cross a boundary, labeled with
   what is checked there.
 - **Boxes** carry `Keys`: the credentials each holds.
 - **Say on the page**: each rule as what cannot happen ("a sandbox has no

@@ -6,6 +6,7 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - Cut sentences that defended the setup or came from one past project, across the agents and skills. `/design-craft` motion, `/uxdev`, and `/information-architecture` examples are now general.
 - American English spelling throughout.
+- Bundles `meridian-base` 0.35.8 (`/swarm` without spawn limits, `/llm-writing` § Conversational Bleed, two-pass `cold-reader`) and `openui-dashboard` 0.1.22.
 
 ## [0.37.0] - 2026-12-22
 

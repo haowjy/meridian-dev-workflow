@@ -91,7 +91,7 @@ good, say so, and earn that by looking.
 - Shared state, concurrent writers, or cancellation:
   `resources/concurrency.md`.
 - Tests: `/meridian-dev-workflow:test-architecture`.
-- How a UI is organised: what each screen holds, what opens on request,
+- How a UI is organized: what each screen holds, what opens on request,
   where things live: `/meridian-dev-workflow:information-architecture`.
 - Fidelity to a spec, design or plan: `/meridian-dev-workflow:review-alignment`.
 - Docs: `/meridian-dev-workflow:tech-docs` and `/meridian-dev-workflow:llm-writing`.

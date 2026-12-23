@@ -1,4 +1,4 @@
-# Grey-Box Wireframes
+# Gray-Box Wireframes
 
 The kit is a fixed set of CSS classes in `assets/wireframe.css`. A wireframe
 page links that file and uses only its classes, so what's left to choose is

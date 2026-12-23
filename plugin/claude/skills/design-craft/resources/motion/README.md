@@ -45,7 +45,7 @@ existing motion tokens where they exist rather than a parallel set.
 
 A move that reads as physical has four parts: anticipation (a small
 gathering or wind-up against the main direction), the action, the reaction
-of what it touches (a shadow, a neighbour, the surface it lands on), and a
+of what it touches (a shadow, a neighbor, the surface it lands on), and a
 settle. Short UI moves keep only the action and the settle; longer and
 expressive ones use all four. Nothing appears from nothing: start an
 entrance from slightly smaller, offset, or transparent, not from `scale(0)`,

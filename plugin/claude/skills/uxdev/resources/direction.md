@@ -9,10 +9,10 @@ are.
 
 ## Start From the Audience
 
-Name who uses it, what they come to do, where (a lab bench, a dark reading
-room, between meetings), how often, and which tools they already live in.
+Name who uses it, what they come to do, where (at a desk, on a shop floor,
+between meetings), how often, and which tools they already live in.
 Derive density, pace, light or dark, and tone from those answers, and write
-each derivation down: "they compare twenty scans at a glance, so rows stay
+each derivation down: "they check forty orders before lunch, so rows stay
 dense and numbers align." A choice with no derivation is a default; replace
 it or make it on purpose.
 
@@ -51,9 +51,8 @@ live, empty, many items, error.
 
 For a new or replacement identity, draw it from the audience and the
 domain's own world, not from the product category. Borrow the domain's
-qualities (the precision of an instrument, the calm of a reading room), not
-its props: a working screen dressed as a fake terminal or lab label is a
-costume. Settle type, colour, density, and one or two signature moves, apply
+qualities (the calm of a library, the pace of a kitchen), not
+its props. Settle type, color, density, and one or two signature moves, apply
 them in every component, and make each choice with `/meridian-dev-workflow:design-craft`.
 Directions offered side by side differ in position, not in palette.
 
@@ -77,5 +76,5 @@ screenshot, and run `/meridian-dev-workflow:design-craft`'s page checks on each 
 report. Walk the primary task in a browser once, clicking through the
 cross-component changes and persistence you designed, and report which
 interactions work and which are only drawn. Include a short style sheet
-(type, colours, the core components) so the direction can be judged and
+(type, colors, the core components) so the direction can be judged and
 reused.

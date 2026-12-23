@@ -1,4 +1,4 @@
-/* Grey-box wireframe kit. A wireframe page links this file unchanged and adds no styles
+/* Gray-box wireframe kit. A wireframe page links this file unchanged and adds no styles
    of its own; scripts/validate.py checks both. Every class a page may use is defined here. */
 
 :root{--ink:#2b2b2b;--line:#8c8c8c;--fill:#f1f1f1;--soft:#dcdcdc;--dark:#bdbdbd;--muted:#5c5c5c;--paper:#fff;--rail:#fafafa;--side:#fcfcfc}

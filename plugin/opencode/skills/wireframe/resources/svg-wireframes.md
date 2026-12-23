@@ -1,6 +1,6 @@
 # SVG Wireframes
 
-The same grey-box wireframes, drawn as SVG by a short Python script. Every
+The same gray-box wireframes, drawn as SVG by a short Python script. Every
 box sits where you place it, and each screen scales to the page width.
 Nothing lays text out for you, so a label can run into what you placed
 beside it.
@@ -39,9 +39,9 @@ page; the script is the source.
 | Shapes | `rect`, `line`, `circle`, `bar`, for what no primitive draws |
 
 Draw with the palette constants (`INK`, `LINE`, `FILL`, `SOFT`, `DARK`,
-`MUTED`, `PAPER`); `page()` refuses any other colour, an embedded image or
+`MUTED`, `PAPER`); `page()` refuses any other color, an embedded image or
 a script. Pass a `width` to any text that sits beside something else, so a
-long name ends in an ellipsis instead of running under its neighbour; the
+long name ends in an ellipsis instead of running under its neighbor; the
 row and tab primitives do this already. The writing rules are the HTML
 kit's (`resources/wireframes.md`): real names and labels, a word for an
 icon, ↗ for a link that leaves the product.

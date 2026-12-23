@@ -18,9 +18,8 @@ has to find their place twice.
 - **The control stays put.** A click doesn't move the control that received
   it or anything the person wasn't acting on. A toggle, a disclosure or a
   sidebar button sits in the same place in both states, so a second click
-  undoes the first; a heading that jumps to the top of the viewport when its
-  section opens looks like a new page. Hover, focus and selection change
-  colour and weight, not position, width or height. Never reorder controls
+  undoes the first. Hover, focus and selection change
+  color and weight, not position, width or height. Never reorder controls
   by use: to shorten the path to a frequent action, add a copy of it in a
   fixed slot and leave the original where it is.
 - **Reserve the space or use none.** A row that sometimes appears (a
@@ -28,8 +27,8 @@ has to find their place twice.
   content. A toolbar for the current selection sits over the content: an
   empty row reserved for it costs height the work should have.
 - **Meant to resize.** A split the person drags, and a sidebar or panel they
-  open, hide or resize, may change their neighbours: the person asked for
-  it. Give each a visible control where they would look for it (a labelled
+  open, hide or resize, may change their neighbors: the person asked for
+  it. Give each a visible control where they would look for it (a labeled
   or familiar icon button in the toolbar, an edge that shows it drags), and
   remember the choice. A sidebar never squeezes a diagram or table into a
   clipped or unreadable strip: where the viewport is too narrow to hold both
@@ -50,9 +49,8 @@ whether the person keeps their place.
   a layer above what is there. Content they'll keep in view while they read
   or work on other things (a section, a row of details they compare with the
   rest, a resolved item they reread) expands in place and may push what is
-  below it down. The two failures: a peek that expands above a diagram or a
-  table and pushes or squeezes it, and an overlay that covers what the
-  person needs while they use the new content.
+  below it down. An overlay must not cover what the person needs
+  while they use it.
 - **The control sits at what it reveals.** An expander sits at the top of
   the content it opens and stays there, so the person sees where the content
   came from and closes it from the same spot. Something that opens far from

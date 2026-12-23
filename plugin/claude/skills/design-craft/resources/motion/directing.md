@@ -2,10 +2,7 @@
 
 A scroll film, an animated explainer, or a hero scene where characters and
 objects act is judged as a sequence: does the viewer understand what
-happened, and why? Good individual frames don't add up to that by
-themselves. Most failures in these pieces are failures between frames: an
-effect with no visible cause, a character facing the wrong way, scenery that
-vanishes, a moment the viewer's eye never reaches. Direct the piece the way
+happened, and why? Direct the piece the way
 an animation director would, before and after you build it.
 
 ## Write the Beats First
@@ -17,8 +14,7 @@ change; a built scene isn't. For each beat, write:
 - **What the viewer understands by its end.** One thing. A beat that has to
   land two things is two beats.
 - **What causes it.** When the cause happens on screen, show it before
-  its effect: if the dragon's breath freezes the sky, show the breath, then
-  the sky changing. An outcome with no visible cause reads as arbitrary,
+  its effect. An outcome with no visible cause reads as arbitrary,
   so when the cause stays off screen, let the viewer infer it from what
   they do see.
 - **Who acts.** Every character the story names gets an action the viewer
@@ -40,14 +36,10 @@ through code.
   people look. A darkening layer added so text stays readable goes away when
   the text does; otherwise it dims the action that follows.
 - **Balance the frame for the action, not the layout.** Visual weight piles
-  up where detail, contrast and motion gather. A side crowded with mountains
-  and aurora pulls the eye away from a character on the other side.
+  up where detail, contrast and motion gather.
 - **Scale and pose carry meaning.** Decide what each figure's size and
-  pose should say (power, weight, rest, fear) and check that they say it:
-  a creature at rest on the ground stops the flapping it used to fly; a
-  body thrown across the frame lands somewhere you can see.
-- **Show the reaction.** An action reads through what it does to the
-  surroundings: the party gives ground, the sky flares, the hit flinches.
+  pose should say (power, weight, rest, fear) and check that they say it.
+- **Show the reaction.** An action reads through what it does to the surroundings.
   An effect that the story says persists keeps going for as long as it
   matters, not for one pulse.
 - **Recompose for a phone; don't just crop.** Check each beat at phone width
@@ -55,7 +47,7 @@ through code.
 
 ## Keep Continuity
 
-Continuity is what lets the viewer trust the world. Check every beat
+Check every beat
 against these:
 
 - **Things persist within a continuous scene.** Whatever exists stays, in
@@ -69,23 +61,21 @@ against these:
   going left to right. Reverse it only to say something: a retreat, a
   return, a turn.
 - **Only the moving things move.** Background drift follows the camera or
-  the walkers it belongs to, and stops when they stop. A campfire doesn't
-  travel with the people standing up from it.
+  the walkers it belongs to, and stops when they stop.
 - **Repeated effects behave the same way** every time they appear. One that
   shows up in some beats and not others reads as a mistake. Make it
   consistent, or cut it.
 - **The story's own facts hold.** Weapons, powers and places match the
   written story; check with whoever owns it before inventing one.
 
-When something breaks continuity, find why it happens and fix that. Fading
-over a disappearing element, or darkening a muddy area, hides the defect
-from the viewer for one beat and moves it to the next.
+When something breaks continuity, find why it happens and fix that instead of
+fading or darkening over it.
 
 ## Review the Motion, Not the Frames
 
 Stills at a few points show composition; they can't show which way
-something travels, whether an attack connects, or whether the trees stay
-put. Review each beat as a sequence, in whatever drives it: scroll position
+something travels, whether an attack connects, or whether the scenery stays put.
+Review each beat as a sequence, in whatever drives it: scroll position
 for a scroll film, time for an autoplaying or click-started animation.
 
 1. Capture the beat densely: enough evenly spaced frames to read the motion
@@ -106,8 +96,8 @@ for a scroll film, time for an autoplaying or click-started animation.
    the middle of it: it plays in every direction and from every starting
    point.
 
-Report to the person in scene terms, with the frames: "the dragon lands on
-the shore and breathes upward; the party backs away", not the names of
+Report to the person in scene terms, with the frames: "the box opens and the
+parts slide into place", not the names of
 variables, beats or internal labels they never saw. Give them the video for
 what frames can't show, such as the size of a pulse or the speed of a
 swell, and ask them to watch it.

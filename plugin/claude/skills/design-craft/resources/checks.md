@@ -40,7 +40,7 @@ npx -y impeccable@4 detect --json <url-or-file>
 
 Exit code 2 means findings. It reports a failure once per element, so group
 findings by rule and snippet: forty low-contrast findings are often three
-colour pairs. It flags the generated look (gradients, glows, overused fonts,
+color pairs. It flags the generated look (gradients, glows, overused fonts,
 cream surfaces, side stripes) and rendering faults (low contrast, tiny text,
 overflow, clipped text, broken images).
 
@@ -53,7 +53,7 @@ npx -y impeccable@4 ignores add-value overused-font Inter --reason "DESIGN.md: o
 ```
 
 This writes the committed `.impeccable/config.json`. A project `DESIGN.md`
-whose frontmatter lists its colours, type and radii also turns on
+whose frontmatter lists its colors, type and radii also turns on
 impeccable's design-system rules, which flag values off that system; they
 run on local files and `file://` URLs, not on `http` pages. Faults (contrast, text
 size, overflow) are never choices. Taste rules such as
@@ -78,7 +78,7 @@ panel, a notice) and select or hover what can be selected, watching the
 regions beside it. Compare a screenshot before and after:
 `agent-browser diff screenshot --baseline before.png`. The control clicked
 must not move. Content below something that expands in place may move down;
-any other neighbour that moved or changed size is a fault unless the person
+any other neighbor that moved or changed size is a fault unless the person
 resized it on purpose (a dragged split, a sidebar they toggled).
 `resources/layout.md` says which content opens in place and which over the
 page, and how to fix it.

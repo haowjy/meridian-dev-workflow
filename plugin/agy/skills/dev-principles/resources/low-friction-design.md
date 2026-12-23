@@ -7,8 +7,8 @@ and making recovery cheap, rather than blocking upfront.
   cheaply, prefer visibility, attribution, and Undo over approval gates,
   refusals, or pre-commit safety friction; keep confirmation for irreversible
   actions and keep mechanical integrity fences (auth, schema validity,
-  truthful provenance). Resolve clashes deterministically rather than telling
-  callers to re-read and retry.
+  truthful provenance). Where two people's edits can clash, settle them with a
+  fixed rule instead of telling either one to re-read and retry.
 - **Show state, not standing explanations:** Teach once, then show state.
   Delete any label or hint whose removal loses nothing.
 - **Show failures only to someone who can act, only while they can:** Keep

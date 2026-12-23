@@ -17,7 +17,7 @@ Before you run anything, settle who uses this part of the system, what
 they came to do, and what they would look for: the result they expect,
 how they'd know it worked, what would worry them. Take it from the brief,
 or from the project's docs and the product itself where the brief doesn't
-say. A writer moving a chapter and a script parsing JSON output notice
+say. A person filling in a form and a script parsing JSON output notice
 different things. Keep that person in mind for the whole run.
 
 ## Two Modes
@@ -40,8 +40,8 @@ Run the built artifact the way its user reaches it, not the development
 toolchain. The project's test suites (`pytest`, `vitest`, `jest`,
 `cargo test`, `npm test`, etc.) are not evidence here: they verify developer
 assumptions, not user experience. A throwaway test or script you write in a
-scratch directory to reproduce one failure against the real stack is: use
-one where a user can't create the condition, such as a race or a crash
+scratch directory to reproduce one failure against the real stack does count:
+use one where a user can't create the condition, such as a race or a crash
 mid-write.
 
 After the happy path, go after the ways this change could fail; bad

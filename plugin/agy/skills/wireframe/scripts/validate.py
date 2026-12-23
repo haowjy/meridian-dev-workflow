@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Check a grey-box wireframe page against the kit.
+"""Check a gray-box wireframe page against the kit.
 
 Usage: python3 validate.py PAGE.html
 
 Exits 1 and lists each problem when the page leaves the kit: a class the kit doesn't
-define, a style beyond sizing and placement, a tag that brings colour, images or code,
+define, a style beyond sizing and placement, a tag that brings color, images or code,
 a screen without a caption, or a wireframe.css that differs from the kit's copy.
 """
 

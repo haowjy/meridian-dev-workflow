@@ -59,7 +59,7 @@ def s_phone():
 
 
 page("svg-example.html", "Wireframes: Project notes",
-     '<p>Structure only: no colour, type or visual choices. The things, how they nest and where each '
+     '<p>Structure only: no color, type or visual choices. The things, how they nest and where each '
      'one opens are in <a href="information-architecture.md">the information architecture</a>.</p>',
      [("Screens", [
          ("note", "A project, one note open", "Decides: the sidebar lists the project's notes, and a note opens as a tab. Open: whether comments get their own panel.", s_note),

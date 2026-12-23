@@ -1,6 +1,6 @@
 ---
 name: design-craft
-description: 'Load for any frontend work, HTML reports included: makes each visual and copy choice deliberate (colour, type, layout, motion, words on screen), directs animation that tells a story, and catches the AI-generated defaults that show up regardless of the brief.'
+description: 'Load for any frontend work, HTML reports included: makes each visual and copy choice deliberate (color, type, layout, motion, words on screen), directs animation that tells a story, and catches the AI-generated defaults that show up regardless of the brief.'
 metadata:
   type: reference
 ---
@@ -51,7 +51,7 @@ work. The cases, and how hidden content opens, are in `resources/layout.md`.
 
 Open the resource for the decision in front of you:
 
-- `resources/color.md`: contrast, neutrals, light or dark, colour strategy
+- `resources/color.md`: contrast, neutrals, light or dark, color strategy
   for a new identity.
 - `resources/typography.md`: type scale, pairing, line length, wrapping.
 - `resources/layout.md`: spacing, cards, z-index, dropdowns that escape
@@ -86,7 +86,7 @@ Separate labels and metadata with spacing, not a decorative `•`.
 
 Use standard controls and familiar icons for standard actions, and give
 every icon-only button an accessible name and a tooltip. Few icons are
-understood unlabelled in every context: add a visible label for primary
+understood unlabeled in every context: add a visible label for primary
 navigation, for actions costly to undo, and for icons specific to this
 product. An icon alone suits a familiar action, settled by its context, on a
 screen people use often.

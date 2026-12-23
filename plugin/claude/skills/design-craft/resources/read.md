@@ -5,7 +5,7 @@ writing carries them.
 
 - Open with the answer in words, not with a hero stat block or a card grid of
   numbers. A number earns emphasis when it is the answer.
-- Use cards, callouts, and coloured boxes for content that is different in
+- Use cards, callouts, and colored boxes for content that is different in
   kind (a warning, a decision to make), not as a frame around every section.
 - A "Key takeaways" or "Summary" box that restates the page is filler: make
   the opening carry it.

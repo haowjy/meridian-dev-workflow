@@ -70,8 +70,6 @@ Then run its review per `resources/reviewers.md`, and prepare `/meridian-dev-wor
 
 When you hand off a merge or rebase, attach `/meridian-dev-workflow:merge-prep`, skim the PRs
 being merged in, and tell the agent what matters from each side and where they could overlap:
-`/meridian-dev-workflow:merge-prep` has it read the sources, and your brief tells it what to look
-for.
 
 ## Knowledge Capture
 

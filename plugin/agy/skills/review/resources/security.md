@@ -1,6 +1,6 @@
 # Security Review
 
-Skip checks the project's rules explicitly leave out (such as anti-abuse checks on trusted inputs).
+Skip checks the project's rules explicitly leave out.
 
 Think like an attacker. What can be abused?
 

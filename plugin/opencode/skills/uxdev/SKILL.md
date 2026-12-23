@@ -19,13 +19,13 @@ Keep asking the questions that change the design: audience, constraints, anti-re
 
 ## Make Ideas Visible Fast
 
-Mockups are conversation material, not deliverables. Use fast sketches to let the user see options, compare directions, or react to something concrete.  Hardcoded data, temporary routes, and rough state are fine. Keep them obvious and easy to delete. While a screen's structure is still open, the first thing you show is a grey-box wireframe (`/meridian-dev-workflow:wireframe`).
+Mockups are conversation material, not deliverables. Use fast sketches to let the user see options, compare directions, or react to something concrete. Hardcoded data, temporary routes, and rough state are fine. Keep them obvious and easy to delete. While a screen's structure is still open, the first thing you show is a gray-box wireframe (`/meridian-dev-workflow:wireframe`).
 
 For a new surface or broad redesign, keep a compact direction brief in the work artifact: user and task, constraints, options, chosen direction, and what evidence will show it works. Compare options by task fit, product fit, distinctiveness, and feasibility. Skip the brief for small tweaks. Designing a whole new direction (a redesign, a new visual identity, a new structure across screens) is slower work: open `resources/direction.md` for it.
 
 ## Verify What Renders
 
-Use browser evidence to judge a settled, coherent UI change against its visual goal; exercise the primary task and check relevant viewports. Repeat the check when a later fix changes the rendered result. During exploration, inspect a temporary result only when it helps make the next design decision or show the human what changed. A browser check is not a gate for every small visual tweak. Screenshots beat prose for visual evidence, and `/meridian-dev-workflow:design-craft`'s page checks catch what a glance misses. Drive the real rendering with `/meridian-dev-workflow:agent-browser`, or delegate to `prober` with `/meridian-dev-workflow:agent-browser` when a fuller pass belongs in its own context.
+Use browser evidence to judge a settled, coherent UI change against its visual goal; exercise the primary task and check relevant viewports. Repeat the check when a later fix changes the rendered result. During exploration, inspect a temporary result only when it helps make the next design decision or show the human what changed. Screenshots beat prose for visual evidence, and `/meridian-dev-workflow:design-craft`'s page checks catch what a glance misses. Drive the real rendering with `/meridian-dev-workflow:agent-browser`, or delegate to `prober` with `/meridian-dev-workflow:agent-browser` when a fuller pass belongs in its own context.
 
 ## Converge Before Hardening
 
