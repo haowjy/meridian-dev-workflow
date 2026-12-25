@@ -5,8 +5,7 @@ mode: subagent
 models:
   - {model: neon, when: "Bugs, regressions, literal spec checks, and rethink-structure reviews."}
   - {model: opus, when: "Design taste and fit: whether the change belongs in the codebase it lands in."}
-  - {model: astra, when: "Bug hunts and proofs on risky changes: concurrency, security, edge cases."}
-  - sol
+  - {model: astra, no-fallback: true, when: "Only for a named concurrency or security risk to hunt: about 3x the subscription usage of the others, and its exhaustive findings need weighing against simplicity."}
   - {model: fable, no-fallback: true}
   - {model: grok, effort: high, no-fallback: true}
   - {model: deepseek, effort: high, no-fallback: true}
