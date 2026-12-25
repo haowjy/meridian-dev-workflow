@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.5] - 2026-12-25
+
 - All skills now set `model-invocable: false` so Meridian Flow scopes them to the agents that list them in `load` or `available` (Mars 0.51+ keeps them loadable in built plugins and shared-list harnesses).
 - Interactive leads (`product-lead`, `design-lead`, `tech-lead`, `ux-lead`, `solo-dev`) list `correct`, `brainstorm`, and `grill` in `available`; filled missing `available` links (`dev-workflow`, `qi-layer`, `knowledge-layers` on `design-lead`; `diagnose` on `coder`, `solo-dev`, `tech-lead`; `agent-browser` on `solo-dev`, `tech-lead`).
 - Set `[package].repository` and rebuilt `plugin/` with Mars 0.52.3 so manifests emit `repository` and `.mars-provenance.json` maps bundled skills and agents to their source packages.
