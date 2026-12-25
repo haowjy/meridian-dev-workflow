@@ -6,7 +6,7 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [0.38.0] - 2026-12-25
 
-- Rename /step-back-review to /rethink-structure
+- Renamed `/step-back-review` to `/rethink-structure`, to pair with `/rethink-spine` and stop it reading as one more review pass. Same skill and triggers; agents and skills that named it now name the new one.
 - AGENTS.md: model names come from meridian-base-models
 
 ## [0.37.1] - 2026-12-23
