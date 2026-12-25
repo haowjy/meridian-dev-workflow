@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- `reviewer`: description suggests mixing model families across review passes again (cut in 0.38.3), but no longer against the model that wrote the change.
+
 ## [0.38.3] - 2026-12-25
 
 - `design-lead`: drop `cross-family: lab`; runs on its default model whatever model spawned it.
