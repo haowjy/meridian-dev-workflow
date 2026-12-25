@@ -4,6 +4,7 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- The bundled `websearch`, `webfetch` and `research-web` skills (meridian-base 0.35.12) use the built-in web search and page fetch first.
 - `design-craft`: `persuade.md` covers titles and captions (caption says only what picture can't, no narrating, no run of commands, show source, cold read for videos and picture sequences). Description and Persuade pointer name video captions so agents load it for them.
 
 ## [0.38.6] - 2026-12-25
