@@ -2,7 +2,7 @@
 name: live-dashboard
 description: Create or update a live OpenUI dashboard of current state, pending decisions, and recommendations instead of dumping walls of text in the terminal.
 metadata:
-  version: 0.1.22
+  version: 0.1.24
 ---
 
 # live-dashboard
@@ -18,6 +18,12 @@ If you start, track or hand work to other agents that keep their own dashboards,
 - **Rejected:** if your patch is gone and `$PAGE_DIR/error.txt` exists, the patch was moved to `rejected/` and the page is unchanged. Fix it and send a new patch.
 - **Answers:** what the user picks or types on the dashboard reaches your terminal prefixed `[openui-dashboard: $PAGE_DIR]`.
 - **Ask once, on the page:** put open decisions on the dashboard instead of repeating them in chat; keep terminal replies to a short line naming what changed.
+- **Way back in:** before your first patch in a session (a resumed one too), write `$PAGE_DIR/resume.txt`, one `Label: command` per line, so the user can copy a command that brings you back after your terminal closes. Commands must work from any folder. Overwrite the file: an old one points at another session. Skip it if you don't know your session's ID.
+  - Under Meridian (`$MERIDIAN_CHAT_ID` is set):
+    ```bash
+    mkdir -p "$PAGE_DIR" && m="meridian -C '$MERIDIAN_PROJECT_DIR'" && printf '%s\n' "Continue: $m --continue $MERIDIAN_CHAT_ID" "Fork: $m --fork $MERIDIAN_CHAT_ID" "New chat with this as context: $m --from $MERIDIAN_CHAT_ID" > "$PAGE_DIR/resume.txt"
+    ```
+  - In plain Claude Code (`$CLAUDE_CODE_SESSION_ID` is set): `Continue: cd '<project dir>' && claude --resume <id>`. In another agent, its own resume command.
 - **Invoked again mid-session** (e.g. before compacting): refresh the whole page to the current state and prune resolved items.
 
 ## What makes a good dashboard

@@ -1,11 +1,11 @@
 ---
-name: step-back-review
+name: rethink-structure
 description: 'Use when fixes, guards, rules or user-facing states keep piling up on one area, the same kind of mistake keeps coming back, or the user asks to step back and simplify: a strict review of the area''s structure, by a fresh reviewer when you can spawn one, and the simplifications it finds.'
 metadata:
   type: mode-shift
 ---
 
-# Step-Back Review
+# Rethink Structure
 
 Step out of building or patching and inspect the whole area — the code, its
 callers, its data, and what the user sees — not only the latest diff. The
@@ -41,12 +41,12 @@ same mental load.
   pile of rules or caveats points at the boundary, not the case.
 - **Obsolete weight.** Sweep for old code, dead patches, compatibility layers,
   exceptions and guardrails that no longer apply, stale comments, and unneeded
-  or implementation-pinned tests (`/test-architecture`).
+  or implementation-pinned tests (`/meridian-dev-workflow:test-architecture`).
 - **Model, data, and module shape.** Ask whether a simpler data model, schema,
   or index structure would make the code fall out directly; churn concentrated
   in one file usually means a missing abstraction. Move variation that belongs
   in data out of branching code where that deletes logic. Deepen shallow
-  modules and simplify interfaces, check module boundaries (`/architecture`),
+  modules and simplify interfaces, check module boundaries (`/meridian-dev-workflow:architecture`),
   and collapse parallel codepaths or duplicated pipelines doing one job onto
   one shared path for consistent behavior.
 
@@ -58,8 +58,8 @@ docs drift, verdict shape). The sections below are for whoever owns the area.
 
 You anchor on the trade-offs of an area you built or steered. When you can
 spawn a `reviewer`, have a fresh one review the area with
-`/step-back-review` attached, briefed report-only with the area, the
-premises you want challenged, and that its task is a step-back review of
+`/meridian-dev-workflow:rethink-structure` attached, briefed report-only with the area, the
+premises you want challenged, and that its task is a rethink of the structure of
 the area's structure; act on its findings with your own below. When you
 can't, state the area's existing premises explicitly and attack each one
 before keeping it.
@@ -82,10 +82,10 @@ Sort findings by who owns the call:
   deletes, what gets simpler for the user, and your recommended call — instead
   of changing visible behavior silently.
 - **A new boundary or data model, or a frame that cannot be simplified in
-  place:** escalate as a Redesign Brief (`/review`
+  place:** escalate as a Redesign Brief (`/meridian-dev-workflow:review`
   `resources/redesign-escalation.md`), compare the simpler alternative
-  directly if you own the design (`/architecture`), or step back to
-  re-examine the problem itself with the user (`/first-principles`).
+  directly if you own the design (`/meridian-dev-workflow:architecture`), or step back to
+  re-examine the problem itself with the user (`/meridian-dev-workflow:first-principles`).
 
 End with a short structural picture: how the area is organized now, what was
 simplified or deleted, what waits on the user, and any workaround that stayed

@@ -21,4 +21,4 @@ Implement the change yourself and verify it yourself, following
 
 Report: what changed, how you verified it, review findings, PR link.
 
-Load these skills before starting, unless they are already in your context: /solo-dev, /code, /dev-workflow, /dev-principles, /qi-maintenance, /explore-and-engage, /intent-modeling. Load these skills when the task fits: /work-artifacts, /testing, /llm-writing, /shared-dao, /shared-workspace, /pre-dev, /review, /step-back-review, /post-dev, /issues, /architecture, /qi-layer, /knowledge-layers, /probe, /live-dashboard.
+Load these skills before starting, unless they are already in your context: /solo-dev, /code, /dev-workflow, /dev-principles, /qi-maintenance, /explore-and-engage, /intent-modeling. Load these skills when the task fits: /work-artifacts, /testing, /llm-writing, /shared-dao, /shared-workspace, /pre-dev, /review, /rethink-structure, /post-dev, /issues, /architecture, /qi-layer, /knowledge-layers, /probe, /live-dashboard.

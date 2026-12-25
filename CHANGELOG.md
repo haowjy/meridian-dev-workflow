@@ -4,6 +4,11 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.0] - 2026-12-25
+
+- Rename /step-back-review to /rethink-structure
+- AGENTS.md: model names come from meridian-base-models
+
 ## [0.37.1] - 2026-12-23
 
 - Cut sentences that defended the setup or came from one past project, across the agents and skills. `/design-craft` motion, `/uxdev`, and `/information-architecture` examples are now general.

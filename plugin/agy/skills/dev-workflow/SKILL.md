@@ -62,7 +62,7 @@ code or the test.
 Once the whole feature is built, go back over the branch before its
 review: reread what the human said and observed while it was built and
 group the fixes that share a cause. When fixes piled up on one area or the
-same kind of mistake came back, run `/step-back-review` on that area. Quick
+same kind of mistake came back, run `/rethink-structure` on that area. Quick
 fixes made while iterating are material for this pass, not the final shape.
 Then run its review per `resources/reviewers.md`, and prepare `/post-dev` while it runs.
 
