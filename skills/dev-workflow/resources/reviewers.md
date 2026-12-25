@@ -6,7 +6,7 @@ A feature's code gets one review, once all of it is built. Its plan gets
 one first when `/dev-workflow` Plan calls for it: a better structure found
 in the plan costs an edit, and found in code, a rewrite. A feature built in
 phases, moves, or part PRs still gets one code review, of everything it
-changed since its base. A `/step-back-review` before it is a
+changed since its base. A `/rethink-structure` before it is a
 separate pass on structure and doesn't replace it.
 
 ## Who Reviews

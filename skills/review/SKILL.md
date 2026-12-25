@@ -86,7 +86,7 @@ good, say so, and earn that by looking.
 
 - Tangled concerns, a misplaced boundary, an ownership question:
   `/architecture`; fixes, guards or special cases piling up on one area,
-  `/step-back-review`.
+  `/rethink-structure`.
 - Auth, secrets, permissions, or untrusted input reaching a query, shell,
   or page: `resources/security.md`.
 - Shared state, concurrent writers, or cancellation:

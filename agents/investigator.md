@@ -14,7 +14,7 @@ subagents: [explorer, prober, session-miner, web-researcher, coder, subagent]
 effort: high
 skills:
   load: [diagnose, dev-principles, work-artifacts, qi-maintenance]
-  available: [probe, issues, step-back-review, llm-writing, qi-layer, knowledge-layers, shared-workspace]
+  available: [probe, issues, rethink-structure, llm-writing, qi-layer, knowledge-layers, shared-workspace]
 tools:
   bash: allow
   write: allow

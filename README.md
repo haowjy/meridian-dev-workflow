@@ -183,7 +183,7 @@ facts), `session-miner` (past decisions), `kb-lead` (knowledge capture and doc s
 | Skill | What it covers |
 |---|---|
 | `review` | Base review method: code as it stands, standards and design, maintainability, efficiency, redesign escalation |
-| `step-back-review` | Step back when fixes pile up or mistakes repeat: a strict review of an area's concept, user surface, workarounds, obsolete weight and model/module shape, by a fresh reviewer when one can be spawned, with a review rubric |
+| `rethink-structure` | Step back when fixes pile up or mistakes repeat: a strict review of an area's concept, user surface, workarounds, obsolete weight and model/module shape, by a fresh reviewer when one can be spawned, with a review rubric |
 | `test-architecture` | Tests that pin implementation, mock rot, sprawl worth deleting |
 | `review-alignment` | Systematic check that one artifact matches another |
 
