@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.2] - 2026-12-25
+
 <<<<<<< HEAD
 ## [0.38.1] - 2026-12-25
 
