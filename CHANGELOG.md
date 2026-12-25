@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- `design-craft`: `persuade.md` covers titles and captions (caption says only what picture can't, no narrating, no run of commands, show source, cold read for videos and picture sequences). Description and Persuade pointer name video captions so agents load it for them.
+
 ## [0.38.6] - 2026-12-25
 
 - `coder`, `routine-coder`, `reviewer`, and `investigator`: removed `git restore`, `git checkout`, and `git revert` tool denies (plus `git clean` on `coder` and `routine-coder`) so agents can discard their own edits/instrumentation without triggering permission-laundering escalations (kept `git stash`, `git switch`, and `git reset --hard` denied everywhere, plus `git clean` denied on `reviewer` and `investigator`).
