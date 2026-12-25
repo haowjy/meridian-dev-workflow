@@ -1,21 +1,24 @@
 ---
 name: live-dashboard
-description: Create or update a live OpenUI dashboard of current state, pending decisions, and recommendations instead of dumping walls of text in the terminal.
+description: Keep a live OpenUI dashboard of current state, pending decisions, and recommendations for the rest of the session, instead of dumping walls of text in the terminal. Load it once; from then on, update the page whenever what it says changes, without being asked.
 metadata:
-  version: 0.1.25
+  version: 0.1.27
 ---
 
 # live-dashboard
 
-Create or update a live OpenUI Lang dashboard with your current state, pending decisions, and recommendations. Keep terminal replies short instead of repeating the dashboard in prose.
+Keep a live OpenUI Lang dashboard of your current state, pending decisions, and recommendations for the rest of the session. The user checks the page instead of asking you, so keep it current without being asked (see Keep it current) and keep terminal replies short instead of repeating the dashboard in prose.
 
 If `HC_TERMINAL_ID` is set, you run inside Herdr: read `references/herdr.md`. Otherwise read `references/standalone.md`. Either one gives you your `$PAGE_DIR` and where to find `PROMPT.md`, the OpenUI Lang guide to read before your first patch.
 
 If you start, track or hand work to other agents that keep their own dashboards, also read `references/hub.md`: your page becomes their hub.
 
 - **Patch:** write each update as a new file `$PAGE_DIR/patches/<unix-ms>-<word>.oui`. It is deleted once applied. `$PAGE_DIR/page.oui` holds the merged page; never write it.
-- **Reread `page.oui` before every patch** (once it exists): a patch replaces only the statements it names, so anything you leave out stays as it was. Rewrite every statement the new state changed (header subtitle, number cards, status callouts), not only the part you worked on, and drop answered decisions.
-- **Rejected:** if your patch is gone and `$PAGE_DIR/error.txt` exists, the patch was moved to `rejected/` and the page is unchanged. Fix it and send a new patch.
+- **Reread `page.oui` before every patch** (once it exists): a patch replaces only the statements it names, so anything you leave out stays as it was. Rewrite every statement the new state changed (header subtitle, number cards, status callouts), not only the part you worked on, and drop answered decisions. Leave the statements of a question that is still open as they are: rewriting one discards an answer the user has picked but not sent.
+- **Check that it landed:** wait ~2 seconds, then check `patches/` and `error.txt`:
+  - **Applied:** your patch is gone and there is no `error.txt`.
+  - **Rejected:** your patch moved to `rejected/` and `error.txt` names it. The page is unchanged; fix the error and write a new patch.
+  - **Still in `patches/`:** nothing is reading your page right now (the dashboard view or server isn't open). Don't rename or rewrite the patch. Tell the user once in the terminal that the page is behind and put any pending decisions there. Keep writing patches; they apply in filename order once it is open. Until then `page.oui` is missing what they say, so read them along with it.
 - **Answers:** what the user picks or types on the dashboard reaches your terminal prefixed `[openui-dashboard: $PAGE_DIR]`.
 - **Ask once, on the page:** put open decisions on the dashboard instead of repeating them in chat; keep terminal replies to a short line naming what changed.
 - **Way back in:** before your first patch in a session (a resumed one too), write `$PAGE_DIR/resume.txt`, one `Label: command` per line, so the user can copy a command that brings you back after your terminal closes. Commands must work from any folder. Overwrite the file: an old one points at another session. Skip it if you don't know your session's ID.
@@ -24,13 +27,28 @@ If you start, track or hand work to other agents that keep their own dashboards,
     mkdir -p "$PAGE_DIR" && m="meridian -C '$MERIDIAN_PROJECT_DIR'" && printf '%s\n' "Continue: $m --continue $MERIDIAN_CHAT_ID" "Fork: $m --fork $MERIDIAN_CHAT_ID" "New chat with this as context: $m --from $MERIDIAN_CHAT_ID" > "$PAGE_DIR/resume.txt"
     ```
   - In plain Claude Code (`$CLAUDE_CODE_SESSION_ID` is set): `Continue: cd '<project dir>' && claude --resume <id>`. In another agent, its own resume command.
-- **Invoked again mid-session** (e.g. before compacting): refresh the whole page to the current state and prune resolved items.
+- **Invoked again mid-session** (e.g. before compacting): the user may be telling you the page is behind. Reread `page.oui`, patch everything that's stale, and prune resolved items (leaving still-open questions untouched).
+
+## Keep it current
+
+Patch the page as soon as something on it stops being true or something new needs the user. Do it before you report in the terminal and before you start the next piece of work:
+
+- **The work moved:** a step finished or failed, a PR opened or merged, a release shipped, a helper came back with results, or you changed the plan.
+- **The user answered:** remove the question, and show what they chose and what you are doing about it.
+- **You need the user:** a new decision, a blocker, or something ready for them to look at or merge.
+- **You are about to be busy or waiting for a while:** say what is running and what comes next.
+
+Most of these take a patch of one to three statements. Skip the ones the user couldn't use, such as each command you run.
+
+**Before you end a turn,** compare the page with what you now know: the header, the number cards, every open question, every "waiting on" or "yours to merge". If a line is no longer true, patch it first.
+
+**Survive compaction and restarts:** right after your first patch, record `"I keep a live dashboard at <$PAGE_DIR>; load /live-dashboard and keep it current"` in your task list or work notes if you keep any, and in the summary when you compact. It is a note to yourself, so leave it out of your replies. After compacting or resuming, check `page.oui` against real state before going on with the work.
 
 ## What makes a good dashboard
 
 Lead with what needs the user's eyes or decision:
 - **Status at a glance:** open with a concise header and KPI cards (`OverviewCardBlock`) or status callouts so the user reads the current state in seconds.
-- **Decisions up front:** one card per open decision with concrete options and a clear recommendation. Never bury a question in prose.
+- **Decisions up front:** one card per open decision with concrete options and a clear recommendation. Never bury a question in prose. Before you ask, check the conversation (and in Herdr `$PAGE_DIR/answers.jsonl`) for an answer they already gave. Write the question for someone who hasn't seen your work: what it decides, and what each option leads to.
 
 ## Main page and sub-dashboards
 

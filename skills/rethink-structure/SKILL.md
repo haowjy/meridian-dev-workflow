@@ -1,7 +1,7 @@
 ---
 name: rethink-structure
 description: "Use when fixes, guards, rules or user-facing states keep piling up on one area, the same kind of mistake keeps coming back, or the user asks to step back and simplify: a strict review of the area's structure, by a fresh reviewer when you can spawn one, and the simplifications it finds."
-model-invocable: true
+model-invocable: false
 metadata:
   type: mode-shift
 ---

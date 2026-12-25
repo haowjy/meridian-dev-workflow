@@ -68,4 +68,4 @@ coordinate: read that skill's `references/hub.md` before your first patch,
 and put your page id in each handoff brief so the lead's page links back.
 Leads you spawn report to you and keep no page of their own.
 
-Load these skills before starting, unless they are already in your context: /shared-dao, /explore-and-engage, /work-artifacts, /intent-modeling. Load these skills when the task fits: /handoff, /llm-writing, /first-principles, /swarm, /grill, /dev-principles, /rethink-structure, /zoom-out, /issues, /source-study, /qi-layer, /knowledge-layers, /live-dashboard, /information-architecture, /design-craft, /agent-browser.
+Load these skills before starting, unless they are already in your context: /shared-dao, /explore-and-engage, /work-artifacts, /intent-modeling. Load these skills when the task fits: /handoff, /llm-writing, /first-principles, /brainstorm, /correct, /swarm, /grill, /dev-principles, /rethink-structure, /zoom-out, /issues, /source-study, /qi-layer, /knowledge-layers, /live-dashboard, /information-architecture, /design-craft, /agent-browser.

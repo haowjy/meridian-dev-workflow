@@ -1,7 +1,7 @@
 ---
 name: code
 description: "Load when you switch from coordinating or designing to changing code yourself, so the change follows the project's patterns, deletes what it replaces, and is verified on the real system."
-model-invocable: true
+model-invocable: false
 metadata:
   type: mode-shift
 ---

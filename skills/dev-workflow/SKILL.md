@@ -1,7 +1,7 @@
 ---
 name: dev-workflow
 description: "Load for the lifecycle of a code change, from the plan to the merged PR: keep going and when to stop, verify, failing tests, review rounds, merges and rebases, early knowledge capture, commits, the PR, and branch cleanup."
-model-invocable: true
+model-invocable: false
 metadata:
   type: reference
 ---

@@ -1,7 +1,7 @@
 ---
 name: wireframe
 description: "Load when drawing gray-box wireframes of screens before styling, to show the human a structure as layout: picks the fidelity (Mermaid graph, HTML kit, SVG kit) and checks each page by script and screenshot. Brings /information-architecture."
-model-invocable: true
+model-invocable: false
 metadata:
   type: reference
 ---

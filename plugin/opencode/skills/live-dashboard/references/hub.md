@@ -16,6 +16,6 @@ A question about one agent's work can sit on that agent's page, where the answer
 
 ## Finding their pages
 
-A page id is the agent's terminal id in Herdr, or the slug it chose in the browser backend. Your backend's reference names the page index command ("Other pages"): it lists each page's id, title, waiting answers, sub-dashboards and links. Run it again before each hub update: the waiting counts tell you which lines changed, and it flags links to pages that no longer exist.
+A page id is the agent's terminal id in Herdr, or the slug it chose in the browser backend. Your backend's reference names the page index command ("Other pages"): it lists each page's id, title, waiting answers, sub-dashboards and links. When an agent reports back, finishes, or ends, update its line then. Run the index again before each hub update: the waiting counts tell you which lines changed, and it flags links to pages that no longer exist.
 
 When you start an agent that keeps its own page, give it your page id so its page can link back to the hub: `Button("Hub", @OpenUrl("dashboard://<your pageId>"), "tertiary")`.

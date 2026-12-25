@@ -1,7 +1,7 @@
 ---
 name: architecture
 description: "Load when a decision places a boundary, a dependency direction, or a data model, or when a design needs settling: entanglement, tradeoff dimensions, structural risk."
-model-invocable: true
+model-invocable: false
 metadata:
   type: reference
 ---

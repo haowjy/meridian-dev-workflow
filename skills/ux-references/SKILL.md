@@ -1,7 +1,7 @@
 ---
 name: ux-references
 description: "Load before designing a UI element or interaction pattern the project hasn't settled yet: study how shipped apps look and behave, reading from and adding to a shared reference library. Not for changes inside an existing pattern."
-model-invocable: true
+model-invocable: false
 metadata:
   type: reference
 ---

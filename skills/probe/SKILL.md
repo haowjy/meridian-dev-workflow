@@ -1,7 +1,7 @@
 ---
 name: probe
 description: "Load when you need to know what the system actually does: run it, exercise workflows, reproduce bugs. Reading code and passing tests don't show that."
-model-invocable: true
+model-invocable: false
 metadata:
   type: mode-shift
 ---

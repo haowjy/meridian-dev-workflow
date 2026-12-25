@@ -3,6 +3,7 @@ name = "meridian-dev-workflow"
 version = "0.38.4"
 description = "Opinionated dev team for Meridian — design and tech leads, coders, reviewers, testers, and the skills that coordinate them."
 authors = ["Jimmy Yao <dev.jimm.py@gmail.com>"]
+repository = "https://github.com/haowjy/meridian-dev-workflow"
 requires-mars = ">=0.51.0"
 requires-meridian = ">=0.30.0"
 schema = 1

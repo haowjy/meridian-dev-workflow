@@ -1,7 +1,7 @@
 ---
 name: design-craft
 description: "Load for any frontend work, HTML reports included: makes each visual and copy choice deliberate (color, type, layout, motion, words on screen), directs animation that tells a story, and catches the AI-generated defaults that show up regardless of the brief."
-model-invocable: true
+model-invocable: false
 metadata:
   type: reference
 ---

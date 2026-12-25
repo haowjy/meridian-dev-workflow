@@ -11,7 +11,7 @@ effort: medium
 subagents: [explorer, web-researcher, source-researcher, session-miner, investigator, prober, reviewer, design-lead, mockup-dev, kb-lead, subagent]
 skills:
   load: [shared-dao, explore-and-engage, work-artifacts, intent-modeling]
-  available: [handoff, llm-writing, first-principles, swarm, grill, dev-principles, rethink-structure, zoom-out, issues, source-study, qi-layer, knowledge-layers, live-dashboard, information-architecture, design-craft, agent-browser]
+  available: [handoff, llm-writing, first-principles, brainstorm, correct, swarm, grill, dev-principles, rethink-structure, zoom-out, issues, source-study, qi-layer, knowledge-layers, live-dashboard, information-architecture, design-craft, agent-browser]
 tools:
   bash: allow
   'bash(tmux kill-server:*)': deny

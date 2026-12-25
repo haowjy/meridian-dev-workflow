@@ -30,6 +30,8 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
 
 ## Watching
 
+- **Flow-scoped `model-invocable: false` across `meridian-dev-workflow` skills and interactive-lead `available` (`correct`, `brainstorm`, `grill`, `diagnose`, `dev-workflow`, `agent-browser`):** On the next Meridian Flow and CLI runs: specialists stop seeing unrelated dev skills in Flow, `design-lead` reaches `/dev-workflow` and `coder`/`solo-dev`/`tech-lead` reach `/diagnose`, and leads load `/correct` when asked to diagnose a mistake without over-triggering on normal mid-task edits.
+
 - **`prober` and `web-researcher` on `deepseek` (`opencode-go/deepseek-v4.1-flash`, 1214 build via `opencode`, set in `~/.mars/config.toml`; 22 Dec 2026).** On the next `prober` runs: it drives CLI and browser (`agent-browser`) checks independently, catches soft UX glitches, and does not claim passes it didn't verify; once 2–3 real runs hold, decide whether to move `deepseek` ahead of `terra` in `agents/prober.md`. On the next `web-researcher` runs (`meridian-base`): citations and numbers match opened primary sources rather than drifting, and reports don't bloat (earlier `explorer` runs hit 40–46 KB). Also note OpenCode Go's DeepSeek ZDR agreement runs through 31 Dec 2026 and weekday 2× peak pricing hits 8–11 PM and 1–5 AM EST.
 - **`/source-study` non-duplication and exact citations (`skills/source-study/SKILL.md`, `source-researcher.md`).** On the next `source-researcher` fan-out runs: it writes to the brief's target path (else the work directory), records each checkout's commit SHA or tag once and cites repo paths and file/line references per claim, reports the file path and gaps, and does not re-read delegated repositories end to end.
 

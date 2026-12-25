@@ -1,7 +1,7 @@
 ---
 name: diagnose
 description: Load when diagnosing hard bugs or performance regressions. Structured loop from feedback loop through instrumentation to fix.
-model-invocable: true
+model-invocable: false
 metadata:
   type: reference
 ---

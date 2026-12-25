@@ -4,7 +4,6 @@ description: |
   Use to open a creative or problem space with the human and turn an unclear itch, premise, or stuck idea into grounded options worth building: pull their raw sparks first, diverge past obvious defaults, stress-test reality (scrap instead of patch), and shortlist for spark before feasibility.
 metadata:
   type: mode-shift
-disable-model-invocation: true
 ---
 
 # Brainstorm
