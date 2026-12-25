@@ -12,6 +12,9 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
   `web-researcher`) and
   skills (`/llm-writing`, `/knowledge-layers`, `/md-validation`, ...) freely: Mars
   installs it alongside, and the plugin bundles it.
+- **Model names (`opus`, `neon`) and their descriptions come from [meridian-base-models](https://github.com/haowjy/meridian-base-models)**,
+  through meridian-base. Add a model or change its description there (`../meridian-base-models/AGENTS.md`), never
+  in a `[models]` table here.
 - **Codex and OpenCode plugins carry skills only,** so no agent a skill names
   resolves for those users.
 - **`plugin/` and its catalogs are Mars output.** `plugin/`, `.claude-plugin/`,
