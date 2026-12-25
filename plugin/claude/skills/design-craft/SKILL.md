@@ -1,6 +1,6 @@
 ---
 name: design-craft
-description: 'Load for any frontend work, HTML reports included: makes each visual and copy choice deliberate (color, type, layout, motion, words on screen), directs animation that tells a story, and catches the AI-generated defaults that show up regardless of the brief.'
+description: 'Load for any frontend work, HTML reports and video captions included: makes each visual and copy choice deliberate (color, type, layout, motion, words on screen), directs animation that tells a story, and catches the AI-generated defaults that show up regardless of the brief.'
 metadata:
   type: reference
 ---
@@ -23,8 +23,8 @@ The defaults that make a result read as "AI made this" depend on the kind of
 surface. Name it from what the person comes to do there, not from the
 product, and open its resource:
 
-- **Persuade** (a landing or marketing page that has to win attention):
-  `resources/persuade.md`.
+- **Persuade** (a landing or marketing page, or a product video and its
+  captions, that has to win attention): `resources/persuade.md`.
 - **Operate** (an app screen, dashboard, tool, or settings page where people
   get work done): `resources/operate.md`.
 - **Read** (an HTML report, doc, or article people read to understand and

@@ -48,7 +48,7 @@ const DATA = {
     {
       "directory": "design-craft",
       "name": "design-craft",
-      "description": "Load for any frontend work, HTML reports included: makes each visual and copy choice deliberate (color, type, layout, motion, words on screen), directs animation that tells a story, and catches the AI-generated defaults that show up regardless of the brief."
+      "description": "Load for any frontend work, HTML reports and video captions included: makes each visual and copy choice deliberate (color, type, layout, motion, words on screen), directs animation that tells a story, and catches the AI-generated defaults that show up regardless of the brief."
     },
     {
       "directory": "dev-principles",
@@ -233,12 +233,12 @@ const DATA = {
     {
       "directory": "webfetch",
       "name": "webfetch",
-      "description": "Load when you need a page's content and the harness can't fetch it (no fetch tool, blocked, or nearly empty): `wfetch` renders JavaScript and escalates past blocks."
+      "description": "Use your built-in page fetch first. Load when you have none, its result came back blocked or nearly empty, or you need the page's exact text: `wfetch` renders JavaScript and escalates past blocks."
     },
     {
       "directory": "websearch",
       "name": "websearch",
-      "description": "Load when you need web search and the harness has none, or its results are blocked or thin: `wsearch` through SearXNG."
+      "description": "Use your built-in web search first. Load when you have none, or its results came back blocked or thin: `wsearch` through SearXNG."
     },
     {
       "directory": "wireframe",
