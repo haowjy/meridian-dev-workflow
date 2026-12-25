@@ -8,7 +8,6 @@ models:
   - astra
   - {model: sol, effort: high}
   - fable
-cross-family: lab
 effort: medium
 subagents: [explorer, web-researcher, reviewer, prober, browser, source-researcher, mockup-dev, session-miner, subagent]
 skills:

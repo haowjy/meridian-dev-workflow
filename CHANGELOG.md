@@ -4,6 +4,9 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- `design-lead`: drop `cross-family: lab`; runs on its default model whatever model spawned it.
+- `reviewer`: description no longer suggests mixing model families.
+
 ## [0.38.2] - 2026-12-25
 
 - `reviewer`: models back as in 0.38.0 (Astra and Sol both backups). Which one to prefer depends on current subscription usage, so it lives in the user's standing orders.
