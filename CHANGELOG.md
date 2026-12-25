@@ -4,10 +4,13 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+<<<<<<< HEAD
 ## [0.38.1] - 2026-12-25
 
 - `reviewer`: Sol is no longer a model it falls back to, and Astra runs only when asked for (it costs about 3x the subscription usage); its note says to keep it to a named concurrency or security risk.
 
+=======
+>>>>>>> parent of eaad52a (reviewer: no Sol, Astra on request only)
 ## [0.38.0] - 2026-12-25
 
 - Renamed `/step-back-review` to `/rethink-structure`, to pair with `/rethink-spine` and stop it reading as one more review pass. Same skill and triggers; agents and skills that named it now name the new one.
