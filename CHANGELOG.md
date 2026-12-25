@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.6] - 2026-12-25
+
 - `coder`, `routine-coder`, `reviewer`, and `investigator`: removed `git restore`, `git checkout`, and `git revert` tool denies (plus `git clean` on `coder` and `routine-coder`) so agents can discard their own edits/instrumentation without triggering permission-laundering escalations (kept `git stash`, `git switch`, and `git reset --hard` denied everywhere, plus `git clean` denied on `reviewer` and `investigator`).
 
 ## [0.38.5] - 2026-12-25
