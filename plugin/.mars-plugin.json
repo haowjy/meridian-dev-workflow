@@ -2,8 +2,8 @@
   "schema_version": 1,
   "mars_version": "0.52.1",
   "plugin_name": "meridian-dev-workflow",
-  "version": "0.38.3",
-  "inputs_hash": "sha256:dd4fb559c937d1ac251e98b8b6aeac8ae38106a87532274cff0c63419d6f9591",
+  "version": "0.38.4",
+  "inputs_hash": "sha256:1ef6a3b2447153bbed98f34f751142d47999af93bc5814a8966ccecf7726b58e",
   "dependencies": {
     "meridian-base": {
       "version": "0.35.10",
@@ -29,7 +29,7 @@
     "agy/agents/mockup-dev.md": "sha256:a6973a023276492ee51b0ed4a4c698271da54715975827ab26d2e7bfd939ff1e",
     "agy/agents/prober.md": "sha256:6534d4c0f759eb3d61ace1a4f81cea3c2ebfe1e479ee40cd1a924ecb6f5b383b",
     "agy/agents/product-lead.md": "sha256:f2eb235ca4e05810a1fb39f23a66706c060a274a44140981834933bc204e9489",
-    "agy/agents/reviewer.md": "sha256:ddfd58e9109441ca540dbcd927beabe86682be277121440936befb29cfc7a3ef",
+    "agy/agents/reviewer.md": "sha256:e3c235327c410233d69128e7ab851160eb1af46257e9711cf7f489444da9e3e3",
     "agy/agents/routine-coder.md": "sha256:692eba5c30ff0cb582dc1586a3238627a55b154f3486f98a5ce93bab5bd5ee26",
     "agy/agents/session-miner.md": "sha256:e40e7067646d691668b4fbc01d06e882e6affd2cbd24c937bfc61d7f4a7ed1c2",
     "agy/agents/solo-dev.md": "sha256:93756f2b022ff5b317b1d36d95d1683c2dca065a89096f99cf93d7ad92b6c0ef",
@@ -38,7 +38,7 @@
     "agy/agents/tech-lead.md": "sha256:3b3ad843f20969fea06e74bdb14552497b55edc1e4e0d0a1e740e7250029be91",
     "agy/agents/ux-lead.md": "sha256:b810832e9c0fb2bd6d62a1af772b3350e6f17d63818cff497bdb9f6c308cab8f",
     "agy/agents/web-researcher.md": "sha256:9c8ef82aefef8ad0645977fdb5157a9c53d74a1b7f402708f11a0b28648ad458",
-    "agy/plugin.json": "sha256:f8d0af3c9c41adb709dbb3e09b5eb1e6fb603c7d29146f08bebcb96881c5d124",
+    "agy/plugin.json": "sha256:5e1598c91f31ffbdd72b189cba2be2746120143ca45b349a8b8d3253af0a26d0",
     "agy/skills/agent-browser/SKILL.md": "sha256:c149f53f7a9bede770735d9b122748e546ed8306d88125e94a2fe7350b6057ec",
     "agy/skills/architecture-map/SKILL.md": "sha256:979828a784c4913c7ea399bca2d4801f532fa63b7ebaecbadd0e5a2c6d6a8c43",
     "agy/skills/architecture-map/resources/db-schema-alternatives.md": "sha256:8edeb17f2a484b4638b150f367d90836796b54ec38f68eff961f28f07130c35c",
@@ -253,7 +253,7 @@
     "agy/skills/wireframe/scripts/validate.py": "sha256:6eccaf190e9ac245c808ccaf8cc11fcbe011bfdd14dec74e4557497890491e12",
     "agy/skills/work-artifacts/SKILL.md": "sha256:f7a2470cae72b5a08f454862a7cadd19e275ff0cba13f0b782a0aff97836d2f2",
     "agy/skills/zoom-out/SKILL.md": "sha256:a38ddbc4ff33148490d9a6cbde20221ff4035613a9c3d739f3b40c3903b94431",
-    "claude/.claude-plugin/plugin.json": "sha256:f8d0af3c9c41adb709dbb3e09b5eb1e6fb603c7d29146f08bebcb96881c5d124",
+    "claude/.claude-plugin/plugin.json": "sha256:5e1598c91f31ffbdd72b189cba2be2746120143ca45b349a8b8d3253af0a26d0",
     "claude/agents/browser.md": "sha256:a070bb5521819d2ba2321325ecc3733fd4e1e698a94d7554aee49e67b9a3816e",
     "claude/agents/coder.md": "sha256:16d0994b03b4f61642a3c63f43c0ea076410a927d9c76bbed84581c0b1e032ba",
     "claude/agents/cold-reader.md": "sha256:d2ed5bcc2ca1ca50340be175659acecb2682af073c185aaa020ed233c517229a",
@@ -264,7 +264,7 @@
     "claude/agents/mockup-dev.md": "sha256:22202d49c072acb5ef2641bbef11abce83071436f3ce423355b6e121ce6f8495",
     "claude/agents/prober.md": "sha256:dfbd5601a87e967f3c2f86b4628da3e06c7d907d14b8d6625972783963244fbb",
     "claude/agents/product-lead.md": "sha256:486435ec8343d79991c339aacae1aba9b257a50f4241d75eddea321ef1bb0a69",
-    "claude/agents/reviewer.md": "sha256:41003f7fc07330e8f73509010ce61c57a70d75e2f24c43c495dfeb6360976287",
+    "claude/agents/reviewer.md": "sha256:a5aa8ba694ed8292b25e9fbd9a2f1c492232f2d87717348f4749c7ca890ee73e",
     "claude/agents/routine-coder.md": "sha256:e0ad761f320c40990069645645836b3fc8a35d85f0aa2c2a14ba44d90f71c3d9",
     "claude/agents/session-miner.md": "sha256:f66522079c7b75a4fa4d8253e16323d5043b1477d9e9e320fa6edb91fdac1de6",
     "claude/agents/solo-dev.md": "sha256:6e322119de101106e3b7269e9cad8f98729a72800cb1ccf61ec18532b184336c",
@@ -497,8 +497,8 @@
     "opencode/hooks/protect-tmux-server/mars-protect-tmux-server.hooks.ts": "sha256:2bffcd523840af1034bc717b78b539779ad79d951745c38030750baa44260088",
     "opencode/hooks/protect-tmux-server/run.py": "sha256:4266b3ecdffdcea57cd9c02f05a3e07665dd5c6201e05c94f79a3eee647d415f",
     "opencode/hooks/protect-tmux-server/run.sh": "sha256:d92bb2c9e2fde4eb0bd6332ffef8cad4428444b752c2e3c6bf38f76b4ea8ba81",
-    "opencode/index.mjs": "sha256:b532adfcf82df7c77b8e4ebb638c876c32f3a1f975ad7f604011cf73ac649cf3",
-    "opencode/package.json": "sha256:20acdb356c136458c721d94a5a50aaa70481fb7bcf8585b155393fe71d857eb3",
+    "opencode/index.mjs": "sha256:68efcadacfd116940e4783baed47842ae8e750055d43596f2b24d541f58314e1",
+    "opencode/package.json": "sha256:bd49e7a893b1fa1396e98ed53467f90ee28c17a9887d66fc99e0f9c169d6f4df",
     "opencode/skills/agent-browser/SKILL.md": "sha256:c149f53f7a9bede770735d9b122748e546ed8306d88125e94a2fe7350b6057ec",
     "opencode/skills/architecture-map/SKILL.md": "sha256:fcce9e52f7b42ea8339f92101854529bd157775e4379cfbec9f41fed03027641",
     "opencode/skills/architecture-map/resources/db-schema-alternatives.md": "sha256:8edeb17f2a484b4638b150f367d90836796b54ec38f68eff961f28f07130c35c",
@@ -716,7 +716,7 @@
   },
   "root_files": {
     ".claude-plugin/marketplace.json": "sha256:f3806da86a21330a13d3bea194f6e632c2b339b29538d64335986eb0dd4f5435",
-    "package.json": "sha256:cc9c8bc625224a0bdeb702c48010058532c2550be573a394e991d3a43a0880e9"
+    "package.json": "sha256:9bbef804398e2824614422376e8a184565ef0c5faa2a468b819eac9e6a70df06"
   },
   "root_directories": [
     ".claude-plugin"
