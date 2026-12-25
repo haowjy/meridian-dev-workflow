@@ -3,15 +3,15 @@
   "mars_version": "0.52.3",
   "plugin_name": "meridian-dev-workflow",
   "version": "0.38.5",
-  "inputs_hash": "sha256:ad88e5f302b5b30c825f5f368e1ce59e79f1a7649ded05f3394fd46627213473",
+  "inputs_hash": "sha256:90576964096b15c806199c021260a605b90d0deb811a1a178fd08fea24ffa012",
   "dependencies": {
     "meridian-base": {
       "version": "0.35.11",
       "commit": "a9992bcd2d0388d0f0320a13495ab337d5d3b8b1"
     },
     "meridian-base-models": {
-      "version": "0.1.0",
-      "commit": "8b2c92e32ee8897f3bd8b8c084c053016f4bc45e"
+      "version": "0.1.1",
+      "commit": "c408fee62025ef99587875e995c260c341f6ddc2"
     },
     "openui-dashboard": {
       "version": "0.1.27",
@@ -502,7 +502,7 @@
     "opencode/hooks/protect-tmux-server/mars-protect-tmux-server.hooks.ts": "sha256:2bffcd523840af1034bc717b78b539779ad79d951745c38030750baa44260088",
     "opencode/hooks/protect-tmux-server/run.py": "sha256:4266b3ecdffdcea57cd9c02f05a3e07665dd5c6201e05c94f79a3eee647d415f",
     "opencode/hooks/protect-tmux-server/run.sh": "sha256:d92bb2c9e2fde4eb0bd6332ffef8cad4428444b752c2e3c6bf38f76b4ea8ba81",
-    "opencode/index.mjs": "sha256:7736cbf2563a014ef84e03e63881ad169bade7ace21ee357924aaa50434c0c11",
+    "opencode/index.mjs": "sha256:5c7893db962177ba7610cc75c3fe1c938b70e48cc35b25f408c44c2d3b00e85f",
     "opencode/package.json": "sha256:364e4c3d5b41d044afdcd79f3625443771bc348c8e35a555321cdbc39e199a8f",
     "opencode/skills/agent-browser/SKILL.md": "sha256:c149f53f7a9bede770735d9b122748e546ed8306d88125e94a2fe7350b6057ec",
     "opencode/skills/architecture-map/SKILL.md": "sha256:fcce9e52f7b42ea8339f92101854529bd157775e4379cfbec9f41fed03027641",

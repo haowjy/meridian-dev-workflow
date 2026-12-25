@@ -360,16 +360,6 @@ const DATA = {
       "permissions": [
         {
           "action": "shell",
-          "resource": "git revert *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git checkout *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
           "resource": "git switch *",
           "effect": "deny"
         },
@@ -380,17 +370,7 @@ const DATA = {
         },
         {
           "action": "shell",
-          "resource": "git restore *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
           "resource": "git reset --hard *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git clean *",
           "effect": "deny"
         },
         {
@@ -621,27 +601,12 @@ const DATA = {
       "permissions": [
         {
           "action": "shell",
-          "resource": "git revert *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git checkout *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
           "resource": "git switch *",
           "effect": "deny"
         },
         {
           "action": "shell",
           "resource": "git stash *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git restore *",
           "effect": "deny"
         },
         {
@@ -991,27 +956,12 @@ const DATA = {
       "permissions": [
         {
           "action": "shell",
-          "resource": "git revert *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git checkout *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
           "resource": "git switch *",
           "effect": "deny"
         },
         {
           "action": "shell",
           "resource": "git stash *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git restore *",
           "effect": "deny"
         },
         {
@@ -1085,16 +1035,6 @@ const DATA = {
       "permissions": [
         {
           "action": "shell",
-          "resource": "git revert *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git checkout *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
           "resource": "git switch *",
           "effect": "deny"
         },
@@ -1105,17 +1045,7 @@ const DATA = {
         },
         {
           "action": "shell",
-          "resource": "git restore *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
           "resource": "git reset --hard *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git clean *",
           "effect": "deny"
         },
         {
