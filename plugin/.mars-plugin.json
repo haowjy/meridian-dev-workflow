@@ -2,8 +2,8 @@
   "schema_version": 1,
   "mars_version": "0.52.1",
   "plugin_name": "meridian-dev-workflow",
-  "version": "0.38.0",
-  "inputs_hash": "sha256:0662bd42f9c9f6b39f0843ffa0e1d111882acf5d6718597aac65c8afa39f914e",
+  "version": "0.38.1",
+  "inputs_hash": "sha256:ad43764e07dd1810004ae26ef4cfb46731ed37b5c518c2be7c1b226c30c9a3be",
   "dependencies": {
     "meridian-base": {
       "version": "0.35.10",
@@ -14,8 +14,8 @@
       "commit": "8b2c92e32ee8897f3bd8b8c084c053016f4bc45e"
     },
     "openui-dashboard": {
-      "version": "0.1.24",
-      "commit": "625620a6f03f7e63856e78443d303de1209811af"
+      "version": "0.1.25",
+      "commit": "a08c2e71547771194adaef9280abbe4982cad003"
     }
   },
   "files": {
@@ -38,7 +38,7 @@
     "agy/agents/tech-lead.md": "sha256:3b3ad843f20969fea06e74bdb14552497b55edc1e4e0d0a1e740e7250029be91",
     "agy/agents/ux-lead.md": "sha256:b810832e9c0fb2bd6d62a1af772b3350e6f17d63818cff497bdb9f6c308cab8f",
     "agy/agents/web-researcher.md": "sha256:9c8ef82aefef8ad0645977fdb5157a9c53d74a1b7f402708f11a0b28648ad458",
-    "agy/plugin.json": "sha256:0fd53e65a3bca185fa98f439dc11090f10c57439226d389fcf632327af3bd353",
+    "agy/plugin.json": "sha256:e1cb3b91ca90913e8dcb953dfc6d2bbae06dc18397b3399f09b47750a1fc1fce",
     "agy/skills/agent-browser/SKILL.md": "sha256:c149f53f7a9bede770735d9b122748e546ed8306d88125e94a2fe7350b6057ec",
     "agy/skills/architecture-map/SKILL.md": "sha256:979828a784c4913c7ea399bca2d4801f532fa63b7ebaecbadd0e5a2c6d6a8c43",
     "agy/skills/architecture-map/resources/db-schema-alternatives.md": "sha256:8edeb17f2a484b4638b150f367d90836796b54ec38f68eff961f28f07130c35c",
@@ -168,8 +168,8 @@
     "agy/skills/knowledge-layers/resources/code.md": "sha256:f27d03f8bfa9eb3e105f91944c9d404d1bf02862c1e503a165d8f1aca0fe156e",
     "agy/skills/knowledge-layers/resources/deferred-work.md": "sha256:f087990ecbcd5c08103107dac1e900a2537c029aa63cc7950b71be41909b8154",
     "agy/skills/knowledge-layers/resources/recurring-mistakes.md": "sha256:295acbb2d0c278d5e4e8705d8fdf311e163420a7632a47debaf1e76045903fcd",
-    "agy/skills/live-dashboard/SKILL.md": "sha256:72e9d760972304e209ec7ca991934cec259aa3b5572dbc0d6da1542316bd05ff",
-    "agy/skills/live-dashboard/references/herdr.md": "sha256:a50b88c4f1ddd49a5314e80ec26cc190827142732cefe4bc636b54428aa30dca",
+    "agy/skills/live-dashboard/SKILL.md": "sha256:18b2b83c189ee6be742790a253767bfa2694201f63a4658300945c303cd57689",
+    "agy/skills/live-dashboard/references/herdr.md": "sha256:a9b085841c8f0ac5e4313a8c16b6c1aba8fddbb87091dfa4ce7958e786168c96",
     "agy/skills/live-dashboard/references/hub.md": "sha256:202d8308bfff7e21830fbc4757b743b743e1a0e8d5bcc22a4b1d40f9a20e9f04",
     "agy/skills/live-dashboard/references/standalone.md": "sha256:004c077e0a83692d4810fc1dd82e43e6473e0bceb523606fa08f576b40c70567",
     "agy/skills/llm-writing/SKILL.md": "sha256:33c3fe0082a4898be32c6ae0989d4bb4d61d4ba7d3661549edd8fdd7ad3bd9bc",
@@ -253,7 +253,7 @@
     "agy/skills/wireframe/scripts/validate.py": "sha256:6eccaf190e9ac245c808ccaf8cc11fcbe011bfdd14dec74e4557497890491e12",
     "agy/skills/work-artifacts/SKILL.md": "sha256:f7a2470cae72b5a08f454862a7cadd19e275ff0cba13f0b782a0aff97836d2f2",
     "agy/skills/zoom-out/SKILL.md": "sha256:a38ddbc4ff33148490d9a6cbde20221ff4035613a9c3d739f3b40c3903b94431",
-    "claude/.claude-plugin/plugin.json": "sha256:0fd53e65a3bca185fa98f439dc11090f10c57439226d389fcf632327af3bd353",
+    "claude/.claude-plugin/plugin.json": "sha256:e1cb3b91ca90913e8dcb953dfc6d2bbae06dc18397b3399f09b47750a1fc1fce",
     "claude/agents/browser.md": "sha256:a070bb5521819d2ba2321325ecc3733fd4e1e698a94d7554aee49e67b9a3816e",
     "claude/agents/coder.md": "sha256:16d0994b03b4f61642a3c63f43c0ea076410a927d9c76bbed84581c0b1e032ba",
     "claude/agents/cold-reader.md": "sha256:d2ed5bcc2ca1ca50340be175659acecb2682af073c185aaa020ed233c517229a",
@@ -408,8 +408,8 @@
     "claude/skills/knowledge-layers/resources/code.md": "sha256:f27d03f8bfa9eb3e105f91944c9d404d1bf02862c1e503a165d8f1aca0fe156e",
     "claude/skills/knowledge-layers/resources/deferred-work.md": "sha256:f087990ecbcd5c08103107dac1e900a2537c029aa63cc7950b71be41909b8154",
     "claude/skills/knowledge-layers/resources/recurring-mistakes.md": "sha256:295acbb2d0c278d5e4e8705d8fdf311e163420a7632a47debaf1e76045903fcd",
-    "claude/skills/live-dashboard/SKILL.md": "sha256:72e9d760972304e209ec7ca991934cec259aa3b5572dbc0d6da1542316bd05ff",
-    "claude/skills/live-dashboard/references/herdr.md": "sha256:a50b88c4f1ddd49a5314e80ec26cc190827142732cefe4bc636b54428aa30dca",
+    "claude/skills/live-dashboard/SKILL.md": "sha256:18b2b83c189ee6be742790a253767bfa2694201f63a4658300945c303cd57689",
+    "claude/skills/live-dashboard/references/herdr.md": "sha256:a9b085841c8f0ac5e4313a8c16b6c1aba8fddbb87091dfa4ce7958e786168c96",
     "claude/skills/live-dashboard/references/hub.md": "sha256:202d8308bfff7e21830fbc4757b743b743e1a0e8d5bcc22a4b1d40f9a20e9f04",
     "claude/skills/live-dashboard/references/standalone.md": "sha256:004c077e0a83692d4810fc1dd82e43e6473e0bceb523606fa08f576b40c70567",
     "claude/skills/llm-writing/SKILL.md": "sha256:bca46d2bb8070bd725b8381005128f7f1f23b993e6c4f10d2d593dccf08e7019",
@@ -498,7 +498,7 @@
     "opencode/hooks/protect-tmux-server/run.py": "sha256:4266b3ecdffdcea57cd9c02f05a3e07665dd5c6201e05c94f79a3eee647d415f",
     "opencode/hooks/protect-tmux-server/run.sh": "sha256:d92bb2c9e2fde4eb0bd6332ffef8cad4428444b752c2e3c6bf38f76b4ea8ba81",
     "opencode/index.mjs": "sha256:969a35eeba305f63c1f5af03878b155863e64184145d5cc807b5593d2ee171ab",
-    "opencode/package.json": "sha256:8a7992e9e5ada118ca476b4e5927f810dd29cf22ba566e76a8cb4b84232f7f94",
+    "opencode/package.json": "sha256:cb4f9cb0fa239595454577dfc0fe26e60236cb2ae155d96d4a6cd9f549cee285",
     "opencode/skills/agent-browser/SKILL.md": "sha256:c149f53f7a9bede770735d9b122748e546ed8306d88125e94a2fe7350b6057ec",
     "opencode/skills/architecture-map/SKILL.md": "sha256:fcce9e52f7b42ea8339f92101854529bd157775e4379cfbec9f41fed03027641",
     "opencode/skills/architecture-map/resources/db-schema-alternatives.md": "sha256:8edeb17f2a484b4638b150f367d90836796b54ec38f68eff961f28f07130c35c",
@@ -628,8 +628,8 @@
     "opencode/skills/knowledge-layers/resources/code.md": "sha256:f27d03f8bfa9eb3e105f91944c9d404d1bf02862c1e503a165d8f1aca0fe156e",
     "opencode/skills/knowledge-layers/resources/deferred-work.md": "sha256:f087990ecbcd5c08103107dac1e900a2537c029aa63cc7950b71be41909b8154",
     "opencode/skills/knowledge-layers/resources/recurring-mistakes.md": "sha256:295acbb2d0c278d5e4e8705d8fdf311e163420a7632a47debaf1e76045903fcd",
-    "opencode/skills/live-dashboard/SKILL.md": "sha256:72e9d760972304e209ec7ca991934cec259aa3b5572dbc0d6da1542316bd05ff",
-    "opencode/skills/live-dashboard/references/herdr.md": "sha256:a50b88c4f1ddd49a5314e80ec26cc190827142732cefe4bc636b54428aa30dca",
+    "opencode/skills/live-dashboard/SKILL.md": "sha256:18b2b83c189ee6be742790a253767bfa2694201f63a4658300945c303cd57689",
+    "opencode/skills/live-dashboard/references/herdr.md": "sha256:a9b085841c8f0ac5e4313a8c16b6c1aba8fddbb87091dfa4ce7958e786168c96",
     "opencode/skills/live-dashboard/references/hub.md": "sha256:202d8308bfff7e21830fbc4757b743b743e1a0e8d5bcc22a4b1d40f9a20e9f04",
     "opencode/skills/live-dashboard/references/standalone.md": "sha256:004c077e0a83692d4810fc1dd82e43e6473e0bceb523606fa08f576b40c70567",
     "opencode/skills/llm-writing/SKILL.md": "sha256:bca46d2bb8070bd725b8381005128f7f1f23b993e6c4f10d2d593dccf08e7019",
@@ -716,7 +716,7 @@
   },
   "root_files": {
     ".claude-plugin/marketplace.json": "sha256:f3806da86a21330a13d3bea194f6e632c2b339b29538d64335986eb0dd4f5435",
-    "package.json": "sha256:33f484fd6ff74fffe93d22f38a2109dfc0f2ca47bb85e5526d715ff4b1f333fe"
+    "package.json": "sha256:411004fc884057e1f4e171d3a7fb4b733bc7fed28d686b6be75cdddd23a37089"
   },
   "root_directories": [
     ".claude-plugin"

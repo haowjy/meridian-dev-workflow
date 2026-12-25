@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.1] - 2026-12-25
+
 - `reviewer`: Sol is no longer a model it falls back to, and Astra runs only when asked for (it costs about 3x the subscription usage); its note says to keep it to a named concurrency or security risk.
 
 ## [0.38.0] - 2026-12-25
