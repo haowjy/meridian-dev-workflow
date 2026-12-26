@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- The bundled `research-web` (meridian-base 0.35.14) covers how people live, by country, age and class, and names specific trends instead of categories.
+
 ## [0.38.9] - 2026-12-26
 
 - `product-demo`: new skill (with `resources/capture-and-inspect.md` and `resources/blind-review.md`) for planning, capturing, pacing, integrating, and blind-reviewing product demos (silent landing-page clips, launch videos, interactive sandboxes, live walkthroughs); wired into `available` on `product-lead` and `ux-lead` (other workers receive it via `--skills product-demo`).
