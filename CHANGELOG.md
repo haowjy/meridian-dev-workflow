@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.10] - 2026-12-26
+
 - The bundled `research-web` (meridian-base 0.35.14) covers how people live, by country, age and class, and names specific trends instead of categories.
 
 ## [0.38.9] - 2026-12-26
