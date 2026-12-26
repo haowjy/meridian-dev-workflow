@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- The bundled web skills (meridian-base 0.35.13): `wfetch` is faster and returns whole lists, Reddit questions go to an OpenAI model's search, and `research-web` covers current trends.
+
 ## [0.38.7] - 2026-12-25
 
 - The bundled `websearch`, `webfetch` and `research-web` skills (meridian-base 0.35.12) use the built-in web search and page fetch first.
