@@ -51,7 +51,10 @@ spawn such a lead only when they tell you to; a question about spawning is not t
 - `ux-lead`: what's on the screens is unsettled, their structure or their look
 - `solo-dev`: a change one agent writes and verifies itself
 - `tech-lead`: technical work that needs ongoing technical decisions, from one change to several tasks toward one goal; it delegates the implementation to coders
-- For an experimental claim or a decision about what to train, promote, or rule out, prefer an installed research lead (`meridian spawn subagents --all`) over `tech-lead`; use `tech-lead` for implementation against a settled protocol. Check other installed primary leads for specialized tracks.
+
+Other packages or the project may install specialized leads (check
+`meridian spawn subagents --all` and project/standing rules); pick the lead
+whose role fits the track instead of defaulting to `tech-lead`.
 
 Spawn work whose result comes back to you and that the user won't steer,
 such as a design from `design-lead` for you to bring them. A spawned lead

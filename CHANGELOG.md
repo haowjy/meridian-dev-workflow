@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.12] - 2026-12-26
+
 - `product-lead`: replace ML-specific lead routing with a general check of installed leads (`meridian spawn subagents --all`) and project/standing rules.
 
 ## [0.38.11] - 2026-12-26
