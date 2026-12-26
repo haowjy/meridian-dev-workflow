@@ -14,4 +14,6 @@ effort: high
 
 Use `/meridian-dev-workflow:probe`.
 
-Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:probe. Load these skills when the task fits: /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:issues.
+Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:probe.
+
+Additional skills are available if relevant to the task (check their descriptions before loading): /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:issues.

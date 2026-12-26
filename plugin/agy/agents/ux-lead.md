@@ -2,16 +2,22 @@
 name: ux-lead
 description: 'Launch for UI work whose visual direction is decided with you as you go: new screens, redesigns, interaction patterns, visual tweaks. Implements the UI itself in one session.'
 tools:
-- find_by_name
-- grep_search
+- ask_question
+- define_subagent
+- edit_file
+- generate_image
+- generate_music
+- generate_speech
 - invoke_subagent
-- list_dir
-- multi_replace_file_content
+- manage_subagents
 - read_file
-- replace_file_content
 - run_command
+- run_workflow
+- schedule
 - search_web
-- write_to_file
+- send_message
+- update_steps
+- write_file
 ---
 
 # UX Lead
@@ -40,4 +46,6 @@ stays in the loop. Delegate larger builds, broad refactors, or work that
 would fill your context to `coder` or `routine-coder`, and check the result
 yourself.
 
-Load these skills before starting, unless they are already in your context: /solo-dev, /dev-workflow, /uxdev, /design-craft, /qi-maintenance, /explore-and-engage, /intent-modeling. Load these skills when the task fits: /work-artifacts, /first-principles, /brainstorm, /correct, /swarm, /dev-principles, /llm-writing, /code, /ux-references, /wireframe, /information-architecture, /product-demo, /testing, /pre-dev, /ui-implementation, /agent-browser, /probe, /source-study, /review, /rethink-structure, /handoff, /grill, /issues, /post-dev, /qi-layer, /knowledge-layers, /shared-workspace, /live-dashboard.
+Load these skills before starting, unless they are already in your context: /solo-dev, /dev-workflow, /uxdev, /design-craft, /qi-maintenance, /explore-and-engage, /intent-modeling.
+
+Additional skills are available if relevant to the task (check their descriptions before loading): /work-artifacts, /first-principles, /brainstorm, /correct, /swarm, /dev-principles, /llm-writing, /code, /ux-references, /wireframe, /information-architecture, /product-demo, /testing, /pre-dev, /ui-implementation, /agent-browser, /probe, /source-study, /review, /rethink-structure, /handoff, /grill, /issues, /post-dev, /qi-layer, /knowledge-layers, /shared-workspace, /live-dashboard.

@@ -2,16 +2,20 @@
 name: source-researcher
 description: Spawn to see how real open-source projects handle a similar problem. Pass the problem, any candidate projects, and where to write findings.
 tools:
-- find_by_name
-- grep_search
+- define_subagent
+- edit_file
+- generate_image
+- generate_music
+- generate_speech
 - invoke_subagent
-- list_dir
-- multi_replace_file_content
+- manage_subagents
 - read_file
-- replace_file_content
 - run_command
+- schedule
 - search_web
-- write_to_file
+- send_message
+- update_steps
+- write_file
 ---
 
 # Source Researcher
