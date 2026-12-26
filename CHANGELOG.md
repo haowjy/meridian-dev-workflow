@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.8] - 2026-12-26
+
 - The bundled web skills (meridian-base 0.35.13): `wfetch` is faster and returns whole lists, Reddit questions go to an OpenAI model's search, and `research-web` covers current trends.
 
 ## [0.38.7] - 2026-12-25
