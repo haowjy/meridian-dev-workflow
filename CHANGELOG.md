@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.11] - 2026-12-26
+
 - `product-lead`: route experimental claims and train/promote/kill tracks to an installed research lead over `tech-lead` (discovered via `meridian spawn subagents --all`), keeping `tech-lead` for implementation against a settled protocol.
 
 ## [0.38.10] - 2026-12-26
