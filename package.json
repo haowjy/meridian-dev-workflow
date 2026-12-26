@@ -1,6 +1,6 @@
 {
   "name": "meridian-dev-workflow",
-  "version": "0.38.8",
+  "version": "0.38.9",
   "repository": "https://github.com/haowjy/meridian-dev-workflow",
   "main": "plugin/opencode/index.mjs",
   "files": [

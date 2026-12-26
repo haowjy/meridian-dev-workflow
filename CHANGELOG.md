@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.9] - 2026-12-26
+
 - `product-demo`: new skill (with `resources/capture-and-inspect.md` and `resources/blind-review.md`) for planning, capturing, pacing, integrating, and blind-reviewing product demos (silent landing-page clips, launch videos, interactive sandboxes, live walkthroughs); wired into `available` on `product-lead` and `ux-lead` (other workers receive it via `--skills product-demo`).
 - `design-craft`: upgraded `resources/persuade.md` with above-the-fold clarity (cover-the-logo test, ≤4 visual groups, killing false floors), scannable headings and comparison tables, claim-level proof with a no-fabrication guard, two-sided honesty, still-first media, 2026 AI-slop tells, cold-glance check with captions, and pointer to `/product-demo`.
 
