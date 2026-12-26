@@ -64,6 +64,7 @@
     "skills/post-dev": "meridian-dev-workflow",
     "skills/pre-dev": "meridian-dev-workflow",
     "skills/probe": "meridian-dev-workflow",
+    "skills/product-demo": "meridian-dev-workflow",
     "skills/qi-layer": "meridian-base",
     "skills/qi-maintenance": "meridian-base",
     "skills/research-web": "meridian-base",
