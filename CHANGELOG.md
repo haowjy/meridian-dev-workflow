@@ -4,6 +4,11 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- `reviewer`: drop the mixed-family hint from `description`; callers pick models from `models:` `when` notes via Meridian's standing subagent guidance.
+- `coder`: drop "visual" from `astra`'s `when` note ("3D and spatial scenes").
+- `mockup-dev`: default to `neon` at `effort: medium` for wireframes, IA, dense layouts, and mockups inside an existing design system, keeping `opus` (`effort: high`) for blank-slate styled visual directions; trimmed the counterfactual-layout scaffold and guarded `/ux-references` in `/uxdev` `resources/direction.md`.
+- `product-lead`: state direct routing affirmatively without asking first—message the lead that has to act on a user decision, bug report, or cross-lead overlap, letting it sequence the work.
+
 ## [0.38.14] - 2026-12-27
 
 - Bundle `meridian-base` `0.35.17`: `kb-lead` and `/kb-capture` optimize KB structure for agent retrieval (word counts vs. hop depth) with `kb_metrics.py`, plus `wsearch` TinyFish fallback.
