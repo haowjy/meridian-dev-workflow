@@ -5,9 +5,9 @@ mode: subagent
 models:
   - { model: opus, effort: medium, when: "New features and from-scratch builds." }
   - { model: neon, effort: medium, when: "Fix rounds, polish, and simplifying existing code." }
-  - { model: sol, when: "3D and low-level optimization, a step behind astra." }
+  - sol
   - helium
-  - { model: astra, no-fallback: true, when: "3D and spatial scenes (Three.js, Blender, shaders), and scoped hard problems with a finish line it can check, such as low-level performance work." }
+  - { model: astra, no-fallback: true, when: "3D and spatial scenes, and scoped hard problems with a finish line it can check, such as low-level performance work." }
 effort: high
 skills:
   load: [code, dev-principles, testing, work-artifacts, qi-maintenance]

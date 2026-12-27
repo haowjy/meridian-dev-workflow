@@ -3,7 +3,7 @@ name: mockup-dev
 description: "Spawn for a large visual direction shift (a redesign, a new visual identity, a new structure across screens). Given no structure to build on, it returns gray-box wireframes of one direction; given one (what the human accepted, as wireframes or a written information architecture, or the product's current structure for a new identity only), it builds one styled direction on it as a clickable throwaway HTML mockup with screenshots. One spawn per direction. Pass the direction to take, who uses the product, the screens and states to show, the existing design system, and the structure to build on when there is one. For a quick sketch of what you mean, draw it yourself instead."
 mode: subagent
 models:
-  - {model: neon, effort: medium, when: "Wireframes, information architecture, dense layouts, and mockups inside an existing design system."}
+  - {model: neon, effort: medium}
   - {model: opus, effort: high, when: "Blank-slate styled visual directions and fresh visual identity."}
   - sonnet
   - helium

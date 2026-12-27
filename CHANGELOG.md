@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- `coder`, `mockup-dev`: drop `when` notes that don't change the pick (`sol`, default `neon`), shorten `astra`'s.
+
 ## [0.38.15] - 2026-12-27
 
 - `reviewer`: drop the mixed-family hint from `description`; callers pick models from `models:` `when` notes via Meridian's standing subagent guidance.
