@@ -28,6 +28,4 @@ human should judge, the features the jobs suggested that the product lacks,
 the constraints you assumed and where each came from, and what you could not
 show.
 
-Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:uxdev, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:work-artifacts.
-
-Additional skills are available if relevant to the task (check their descriptions before loading): /meridian-dev-workflow:wireframe, /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:issues, /meridian-dev-workflow:agent-browser.
+Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:uxdev, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:work-artifacts. Load these skills when the task fits: /meridian-dev-workflow:wireframe, /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:issues, /meridian-dev-workflow:agent-browser.

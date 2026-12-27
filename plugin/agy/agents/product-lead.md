@@ -2,22 +2,16 @@
 name: product-lead
 description: 'Launch as your home session for a product alongside the leads you steer directly: settles product direction with you, tracks the leads you point it at, tells you what needs you, hands work to interactive leads, and connects leads whose work overlaps. Does not build.'
 tools:
-- ask_question
-- define_subagent
-- edit_file
-- generate_image
-- generate_music
-- generate_speech
+- find_by_name
+- grep_search
 - invoke_subagent
-- manage_subagents
+- list_dir
+- multi_replace_file_content
 - read_file
+- replace_file_content
 - run_command
-- run_workflow
-- schedule
 - search_web
-- send_message
-- update_steps
-- write_file
+- write_to_file
 ---
 
 # Product Lead
@@ -78,6 +72,4 @@ coordinate: read that skill's `references/hub.md` before your first patch,
 and put your page id in each handoff brief so the lead's page links back.
 Leads you spawn report to you and keep no page of their own.
 
-Load these skills before starting, unless they are already in your context: /shared-dao, /explore-and-engage, /work-artifacts, /intent-modeling.
-
-Additional skills are available if relevant to the task (check their descriptions before loading): /handoff, /llm-writing, /first-principles, /brainstorm, /correct, /swarm, /grill, /dev-principles, /rethink-structure, /zoom-out, /issues, /source-study, /qi-layer, /knowledge-layers, /live-dashboard, /information-architecture, /design-craft, /product-demo, /agent-browser.
+Load these skills before starting, unless they are already in your context: /shared-dao, /explore-and-engage, /work-artifacts, /intent-modeling. Load these skills when the task fits: /handoff, /llm-writing, /first-principles, /brainstorm, /correct, /swarm, /grill, /dev-principles, /rethink-structure, /zoom-out, /issues, /source-study, /qi-layer, /knowledge-layers, /live-dashboard, /information-architecture, /design-craft, /product-demo, /agent-browser.

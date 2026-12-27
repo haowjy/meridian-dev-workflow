@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- Bundle `meridian-base` `0.35.17`: `kb-lead` and `/kb-capture` optimize KB structure for agent retrieval (word counts vs. hop depth) with `kb_metrics.py`, plus `wsearch` TinyFish fallback.
+
 ## [0.38.13] - 2026-12-26
 
 - Bundled `meridian-base` (`0.35.15`) drops boilerplate `notebook: deny` from agents; rebuilt `plugin/` with Mars `0.55.3` (`agy 1.6.4` tools and separate passive paragraph for `skills.available`).

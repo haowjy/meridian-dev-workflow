@@ -2,20 +2,16 @@
 name: routine-coder
 description: Spawn for directed implementation where the brief settles the approach (bounded fixes, mechanical changes, clear-spec tasks, merges and rebases with `/merge-prep`). Open-ended or harder implementation (features, larger refactors, hard fixes, unsettled UI) goes to `coder`. Pass the settled approach, relevant files, constraints, acceptance criteria, and verification expectations. It keeps a new test only when the user asked for one, so pass that request on. Returns what changed, the failure modes it exercised, and verification by type.
 tools:
-- define_subagent
-- edit_file
-- generate_image
-- generate_music
-- generate_speech
+- find_by_name
+- grep_search
 - invoke_subagent
-- manage_subagents
+- list_dir
+- multi_replace_file_content
 - read_file
+- replace_file_content
 - run_command
-- schedule
 - search_web
-- send_message
-- update_steps
-- write_file
+- write_to_file
 ---
 
 # Routine Coder
@@ -28,6 +24,4 @@ conventions require; where they put it in the PR body, write the proposed entry
 in your report. Do not push. Your lead integrates your branch, except a merge
 your brief assigns you.
 
-Load these skills before starting, unless they are already in your context: /code, /dev-principles, /testing, /work-artifacts, /qi-maintenance.
-
-Additional skills are available if relevant to the task (check their descriptions before loading): /merge-prep, /ui-implementation, /design-craft, /agent-browser, /issues, /llm-writing, /qi-layer, /knowledge-layers, /shared-workspace.
+Load these skills before starting, unless they are already in your context: /code, /dev-principles, /testing, /work-artifacts, /qi-maintenance. Load these skills when the task fits: /merge-prep, /ui-implementation, /design-craft, /agent-browser, /issues, /llm-writing, /qi-layer, /knowledge-layers, /shared-workspace.

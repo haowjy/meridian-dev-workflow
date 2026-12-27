@@ -2,20 +2,16 @@
 name: mockup-dev
 description: Spawn for a large visual direction shift (a redesign, a new visual identity, a new structure across screens). Given no structure to build on, it returns gray-box wireframes of one direction; given one (what the human accepted, as wireframes or a written information architecture, or the product's current structure for a new identity only), it builds one styled direction on it as a clickable throwaway HTML mockup with screenshots. One spawn per direction. Pass the direction to take, who uses the product, the screens and states to show, the existing design system, and the structure to build on when there is one. For a quick sketch of what you mean, draw it yourself instead.
 tools:
-- define_subagent
-- edit_file
-- generate_image
-- generate_music
-- generate_speech
+- find_by_name
+- grep_search
 - invoke_subagent
-- manage_subagents
+- list_dir
+- multi_replace_file_content
 - read_file
+- replace_file_content
 - run_command
-- schedule
 - search_web
-- send_message
-- update_steps
-- write_file
+- write_to_file
 ---
 
 # Mockup Dev
@@ -34,6 +30,4 @@ human should judge, the features the jobs suggested that the product lacks,
 the constraints you assumed and where each came from, and what you could not
 show.
 
-Load these skills before starting, unless they are already in your context: /uxdev, /design-craft, /work-artifacts.
-
-Additional skills are available if relevant to the task (check their descriptions before loading): /wireframe, /information-architecture, /issues, /agent-browser.
+Load these skills before starting, unless they are already in your context: /uxdev, /design-craft, /work-artifacts. Load these skills when the task fits: /wireframe, /information-architecture, /issues, /agent-browser.

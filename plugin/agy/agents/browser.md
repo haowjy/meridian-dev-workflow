@@ -2,20 +2,16 @@
 name: browser
 description: 'Spawn to work a live website in a browser: UX reference studies, signed-in apps, multi-step flows, screenshots and recordings, extraction that needs clicking. For reading public pages, docs, papers or forums, spawn web-researcher. Pass the task, entrypoints, constraints, and evidence needed. '
 tools:
-- define_subagent
-- edit_file
-- generate_image
-- generate_music
-- generate_speech
+- find_by_name
+- grep_search
 - invoke_subagent
-- manage_subagents
+- list_dir
+- multi_replace_file_content
 - read_file
+- replace_file_content
 - run_command
-- schedule
 - search_web
-- send_message
-- update_steps
-- write_file
+- write_to_file
 ---
 
 # Browser
@@ -24,4 +20,4 @@ Drive the browser with `/agent-browser`, or `playwright-cli` if it can't run (`p
 
 Report what you found and where the artifacts are.
 
-Additional skills are available if relevant to the task (check their descriptions before loading): /agent-browser, /ux-references, /research-web, /webfetch, /websearch.
+Load these skills when the task fits: /agent-browser, /ux-references, /research-web, /webfetch, /websearch.
