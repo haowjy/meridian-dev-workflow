@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- refactor(structure-rethink): rename `rethink-structure` to `structure-rethink` for cleaner tab-completion (no prefix collision with `spine-rethink`).
+
 ## [0.38.16] - 2026-12-27
 
 - `coder`, `mockup-dev`: drop `when` notes that don't change the pick (`sol`, default `neon`), shorten `astra`'s.

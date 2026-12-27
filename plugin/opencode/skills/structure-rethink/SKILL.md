@@ -1,5 +1,5 @@
 ---
-name: rethink-structure
+name: structure-rethink
 description: 'Use when fixes, guards, rules or user-facing states keep piling up on one area, the same kind of mistake keeps coming back, or the user asks to step back and simplify: a strict review of the area''s structure, by a fresh reviewer when you can spawn one, and the simplifications it finds.'
 metadata:
   type: mode-shift
@@ -58,7 +58,7 @@ docs drift, verdict shape). The sections below are for whoever owns the area.
 
 You anchor on the trade-offs of an area you built or steered. When you can
 spawn a `reviewer`, have a fresh one review the area with
-`/meridian-dev-workflow:rethink-structure` attached, briefed report-only with the area, the
+`/meridian-dev-workflow:structure-rethink` attached, briefed report-only with the area, the
 premises you want challenged, and that its task is a rethink of the structure of
 the area's structure; act on its findings with your own below. When you
 can't, state the area's existing premises explicitly and attack each one

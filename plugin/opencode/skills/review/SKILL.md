@@ -85,7 +85,7 @@ good, say so, and earn that by looking.
 
 - Tangled concerns, a misplaced boundary, an ownership question:
   `/meridian-dev-workflow:architecture`; fixes, guards or special cases piling up on one area,
-  `/meridian-dev-workflow:rethink-structure`.
+  `/meridian-dev-workflow:structure-rethink`.
 - Auth, secrets, permissions, or untrusted input reaching a query, shell,
   or page: `resources/security.md`.
 - Shared state, concurrent writers, or cancellation:
