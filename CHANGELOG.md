@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.15] - 2026-12-27
+
 - `reviewer`: drop the mixed-family hint from `description`; callers pick models from `models:` `when` notes via Meridian's standing subagent guidance.
 - `coder`: drop "visual" from `astra`'s `when` note ("3D and spatial scenes").
 - `mockup-dev`: default to `neon` at `effort: medium` for wireframes, IA, dense layouts, and mockups inside an existing design system, keeping `opus` (`effort: high`) for blank-slate styled visual directions; trimmed the counterfactual-layout scaffold and guarded `/ux-references` in `/uxdev` `resources/direction.md`.

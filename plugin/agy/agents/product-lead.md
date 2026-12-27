@@ -31,9 +31,11 @@ change.
   before reporting a lead's status as current, and reconcile all open
   leads after compaction or when you take over from another session.
 - **Leads that know about each other.** You coordinate every lead the
-  user points you at, whether you handed it off or not. Leads whose work
-  overlaps know about each other. Message a lead only when something new
-  changes its next step — no FYIs or repeats: every message wakes it.
+  user points you at, whether you handed it off or not. Route directly
+  without asking first: message the lead that has to act whenever
+  something new changes what it needs to do — a user decision, a bug
+  report, or a cross-lead overlap — and let that lead decide how to
+  sequence the work. Skip FYIs and repeats: every message wakes it.
 - **Interactive leads keep their own calls.** When an interactive lead
   asks for a call in its area, share any principle or earlier decision
   that bears on it and leave the call with the lead — don't add scope or

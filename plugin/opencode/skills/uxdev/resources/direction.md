@@ -29,8 +29,8 @@ most of their time in. They carry the direction, so design them hardest and
 let the rest follow their language.
 
 To see how real products handle a job (an empty state, onboarding, a
-settings flow), use `/meridian-dev-workflow:ux-references` (or the findings already in your
-brief). Take from them how a job is done, not the look: the identity comes
+settings flow), use the reference findings in your brief (or `/meridian-dev-workflow:ux-references`
+when available). Take from them how a job is done, not the look: the identity comes
 from this audience.
 
 Make the mockup explain itself. Give it a notes layer the viewer can toggle
@@ -56,10 +56,8 @@ its props. Settle type, color, density, and one or two signature moves, apply
 them in every component, and make each choice with `/meridian-dev-workflow:design-craft`.
 Directions offered side by side differ in position, not in palette.
 
-Test for defaults: sketch the layout you would make for a different product
-in the same category. For each choice the two share, name what in this
-audience's jobs justifies it; keep the conventions that earn their place and
-rethink the ones you can't explain.
+Test for defaults: for each category convention in your layout, check what
+in this audience's jobs justifies it, and rethink any you can't explain.
 
 ## Trace Constraints to the Human
 
