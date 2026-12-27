@@ -2,7 +2,7 @@
   "schema_version": 1,
   "mars_version": "0.55.2",
   "plugin_name": "meridian-dev-workflow",
-  "version": "0.38.16",
+  "version": "0.38.17",
   "inputs_hash": "sha256:1fd146e667478234f1961044930a3269a510a089679ed18c5cb72fa66a3f62b3",
   "dependencies": {
     "meridian-base": {
@@ -19,7 +19,7 @@
     }
   },
   "files": {
-    "agy/.mars-provenance.json": "sha256:4ff56d5476c03e2e87e1de75384c906d908890ea0b339e0545d36f92052258d3",
+    "agy/.mars-provenance.json": "sha256:a0ea4fcddb1bd815f58943aa078bfe8b4e8b6d23f97cd046d9805acf37532da7",
     "agy/agents/browser.md": "sha256:a8e93ace30ad433d82274d1c2867b55bc0b04bf3e1ad5f5984e7d7cc0587cb39",
     "agy/agents/coder.md": "sha256:67bf640daa67f4ca92457d405487ac4b4b50d1d977a8571c0d51a11f9aa032d0",
     "agy/agents/cold-reader.md": "sha256:13ad9d0c197021c3dc3a00739f5c4827e7b576adb96022c9f988978da946d8c3",
@@ -39,7 +39,7 @@
     "agy/agents/tech-lead.md": "sha256:06cfe22deeb46b07d8095078d84e4f1378de9ecc7e6f9f6d3c20abb447e4e080",
     "agy/agents/ux-lead.md": "sha256:4b44385da6626f37ba25820ceb23af4c0af72f626a08af24b07c8832c9956d2e",
     "agy/agents/web-researcher.md": "sha256:9c8ef82aefef8ad0645977fdb5157a9c53d74a1b7f402708f11a0b28648ad458",
-    "agy/plugin.json": "sha256:5fc3ec4dc2cd395c441152ecc5764b373bcea0cdc8d97954b02d1c989578f08b",
+    "agy/plugin.json": "sha256:fd4df1e7b15ab420e4e8545b17f9482336ca0b844a321a0cc1f3d0d4efffb267",
     "agy/skills/agent-browser/SKILL.md": "sha256:c149f53f7a9bede770735d9b122748e546ed8306d88125e94a2fe7350b6057ec",
     "agy/skills/architecture-map/SKILL.md": "sha256:979828a784c4913c7ea399bca2d4801f532fa63b7ebaecbadd0e5a2c6d6a8c43",
     "agy/skills/architecture-map/resources/db-schema-alternatives.md": "sha256:8edeb17f2a484b4638b150f367d90836796b54ec38f68eff961f28f07130c35c",
@@ -261,8 +261,8 @@
     "agy/skills/wireframe/scripts/validate.py": "sha256:6eccaf190e9ac245c808ccaf8cc11fcbe011bfdd14dec74e4557497890491e12",
     "agy/skills/work-artifacts/SKILL.md": "sha256:f7a2470cae72b5a08f454862a7cadd19e275ff0cba13f0b782a0aff97836d2f2",
     "agy/skills/zoom-out/SKILL.md": "sha256:a38ddbc4ff33148490d9a6cbde20221ff4035613a9c3d739f3b40c3903b94431",
-    "claude/.claude-plugin/plugin.json": "sha256:5fc3ec4dc2cd395c441152ecc5764b373bcea0cdc8d97954b02d1c989578f08b",
-    "claude/.mars-provenance.json": "sha256:bfd2d7f2e7e98d75c1b1ad4202ae7f3b1ca36775458ca3a06c7299eeea74e6ef",
+    "claude/.claude-plugin/plugin.json": "sha256:fd4df1e7b15ab420e4e8545b17f9482336ca0b844a321a0cc1f3d0d4efffb267",
+    "claude/.mars-provenance.json": "sha256:3c24fe3618dc2fe91bb2c57e67369dd8a1f40fdaf83fdc83f60f271659cd94d1",
     "claude/agents/browser.md": "sha256:a070bb5521819d2ba2321325ecc3733fd4e1e698a94d7554aee49e67b9a3816e",
     "claude/agents/coder.md": "sha256:25250d4a0560454422985c74c2b075a48a60a4b349157a0a018cd68a83c020fb",
     "claude/agents/cold-reader.md": "sha256:d2ed5bcc2ca1ca50340be175659acecb2682af073c185aaa020ed233c517229a",
@@ -509,13 +509,13 @@
     "claude/skills/wireframe/scripts/validate.py": "sha256:6eccaf190e9ac245c808ccaf8cc11fcbe011bfdd14dec74e4557497890491e12",
     "claude/skills/work-artifacts/SKILL.md": "sha256:fcc20de3663015e0030692825434cc558e0b6c12356eb5a06106a22ba519ae7c",
     "claude/skills/zoom-out/SKILL.md": "sha256:a38ddbc4ff33148490d9a6cbde20221ff4035613a9c3d739f3b40c3903b94431",
-    "opencode/.mars-provenance.json": "sha256:9a02d0366de01f02d8005d1503e25ec65d6ebff99ca76e0c52e28ad60f423bb3",
+    "opencode/.mars-provenance.json": "sha256:5cad9cf3a0c21778606931ddf63801a798613b5ee47ec1f94adadea3c522dfc8",
     "opencode/hooks/protect-tmux-server/hook.toml": "sha256:0d7f8dac941f5edffb8caf226d8384151275696d242e6f568802e43be4f51a4f",
     "opencode/hooks/protect-tmux-server/mars-protect-tmux-server.hooks.ts": "sha256:2bffcd523840af1034bc717b78b539779ad79d951745c38030750baa44260088",
     "opencode/hooks/protect-tmux-server/run.py": "sha256:4266b3ecdffdcea57cd9c02f05a3e07665dd5c6201e05c94f79a3eee647d415f",
     "opencode/hooks/protect-tmux-server/run.sh": "sha256:d92bb2c9e2fde4eb0bd6332ffef8cad4428444b752c2e3c6bf38f76b4ea8ba81",
     "opencode/index.mjs": "sha256:16c506c13297270f73dd9801fb8801c2ab549d20e8374f6956989bc60a80e67b",
-    "opencode/package.json": "sha256:5e20586c833ff61aef50345030e308814bc1efc434af179a41c10e594891fcb3",
+    "opencode/package.json": "sha256:c34cd44ec1ed4caf8ba0f7d5f12c3e5d200f0ee89af49c71283fcf0c1d9f3c54",
     "opencode/skills/agent-browser/SKILL.md": "sha256:c149f53f7a9bede770735d9b122748e546ed8306d88125e94a2fe7350b6057ec",
     "opencode/skills/architecture-map/SKILL.md": "sha256:fcce9e52f7b42ea8339f92101854529bd157775e4379cfbec9f41fed03027641",
     "opencode/skills/architecture-map/resources/db-schema-alternatives.md": "sha256:8edeb17f2a484b4638b150f367d90836796b54ec38f68eff961f28f07130c35c",
@@ -740,7 +740,7 @@
   },
   "root_files": {
     ".claude-plugin/marketplace.json": "sha256:5bdcdcba815e4b9e791829e43a26faf45af961efc0941a554772ec11589d89c0",
-    "package.json": "sha256:c3bbb047444dcd55d55fdb22182c7253785d1c1a8f0b42c1a0cd008cadfed378"
+    "package.json": "sha256:d234fe60e6af97126ed6639b99f8ccc8402e000a599ae57b9d3967c6100f2cbc"
   },
   "root_directories": [
     ".claude-plugin"

@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.17] - 2026-12-27
+
 - refactor(structure-rethink): rename `rethink-structure` to `structure-rethink` for cleaner tab-completion (no prefix collision with `spine-rethink`).
 
 ## [0.38.16] - 2026-12-27
