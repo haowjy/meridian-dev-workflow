@@ -6,7 +6,7 @@ metadata:
   type: mode-shift
 ---
 
-# Rethink Structure
+# Structure Rethink
 
 Step out of building or patching and inspect the whole area — the code, its
 callers, its data, and what the user sees — not only the latest diff. The
