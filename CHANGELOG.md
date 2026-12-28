@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.23] - 2026-12-28
+
 - Add optional user-facing launcher skills `/reviewer`, `/prober`, and `/investigator` (`model-invocable: false`, `mode-shift`) for slash-command dispatch.
 
 ## [0.38.22] - 2026-12-28
