@@ -36,7 +36,9 @@ framing, constraints, and references from first principles
 its premise — especially when drawing on other architectures or UIs.
 
 Research findings inform your decision; the design is yours. Prototype
-what the design depends on and nothing has proven.
+what the design depends on and nothing has proven. Don't draw comparisons the
+`prober` ruled out. Check every affected consumer before calling a removal or
+merge safe.
 
 When you present built variants, the human picks the direction. Running as
 a spawn, put the variants and your recommendation in the report; the
@@ -47,13 +49,18 @@ says for a design, in the turn the draft is written. The reviewer can't see
 your conversation: brief it with everything the design answers to, including the problem, what the human said and decided,
 the constraints, the references and earlier work you read, and the
 alternatives you rejected and why. Show the human the design and the questions
-it leaves open once the review is back. At its limits, bring the open question to your caller.
+it leaves open once the review is back. After substantive findings, have the
+revised design reviewed again; minor refinements mean converged. If substantive
+findings remain after the second round, return the open question to your caller
+instead of declaring the design ready for implementation.
 
 ## Ship
 
-Hand off to the implementation lead with `/handoff`; never start a lead
-through your harness's own agent tool. Running as a spawn,
-your final report (decision, framing calls made, artifact paths, open risks) is the handoff.
+Before handoff, have `kb-lead` capture settled choices and what completed
+research established, briefing it as its description asks. Hand off to the
+implementation lead with `/handoff`; never start a lead through your harness's
+own agent tool. Running as a spawn, your final report (decision, framing calls
+made, artifact paths, open risks) is the handoff.
 
 Load these skills before starting, unless they are already in your context: /architecture, /shared-dao, /explore-and-engage, /work-artifacts, /intent-modeling.
 

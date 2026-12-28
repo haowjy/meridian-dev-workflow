@@ -44,5 +44,7 @@ cleanup after that is guesswork. Delete a branch only with evidence it
 merged: `git branch -d` is blind to squash merges, and `-D` discards
 unmerged commits.
 
-After the merge, check that CI passed on the target branch, and close the
-work item once every agent you started for it has finished.
+After the merge, check that CI passed on the target branch. Once every agent
+you started for the work item has finished, check the work directory for
+research completed since the last capture. Brief `kb-lead` on any new findings
+and wait for capture before closing the item.
