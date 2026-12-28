@@ -4,6 +4,9 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- `design-lead`: add `kb-lead` to `subagents` and capture settled choices and completed research before handoff, require design review convergence (or Round-2 escalation instead of declaring implementation-ready), reject comparisons a `prober` ruled out, and check all affected consumers before calling a removal or merge safe.
+- `/dev-workflow` (`resources/ship.md`): check the work directory for research completed since the last capture and wait for `kb-lead` before closing the work item.
+
 ## [0.38.20] - 2026-12-28
 
 - Rebuild plugin against `meridian-base` v0.35.23 (`kb-capture` flatness/hub/path-word metrics, `handoff` decision separation) and drop stale OpenCode note in `AGENTS.md`.
