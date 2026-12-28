@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- Rebuild plugin against `meridian-base` v0.35.23 (`kb-capture` flatness/hub/path-word metrics, `handoff` decision separation) and drop stale OpenCode note in `AGENTS.md`.
+
 ## [0.38.19] - 2026-12-28
 
 ## [0.38.18] - 2026-12-27
