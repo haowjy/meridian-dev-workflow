@@ -15,7 +15,7 @@ plugin for Claude Code, Codex, Cursor and OpenCode.
 - **Model names (`opus`, `neon`) and their descriptions come from [meridian-base-models](https://github.com/haowjy/meridian-base-models)**,
   through meridian-base. Add a model or change its description there (`../meridian-base-models/AGENTS.md`), never
   in a `[models]` table here.
-- **Codex and OpenCode plugins carry skills only,** so no agent a skill names
+- **Codex plugins carry skills only,** so no agent a skill names
   resolves for those users.
 - **`plugin/` and its catalogs are Mars output.** `plugin/`, `.claude-plugin/`,
   `.cursor-plugin/` and `package.json` are rebuilt at each release; never edit them by
