@@ -3,18 +3,18 @@
   "package": "meridian-dev-workflow",
   "packages": {
     "meridian-base": {
-      "version": "0.35.23",
+      "version": "0.35.26",
       "repository": "https://github.com/haowjy/meridian-base",
-      "commit": "e5e752f3d6bce6bed2cb931e5a541a93acd59824"
+      "commit": "17f7a22ba07fd11a2b8a86f66dc6df5687af81e9"
     },
     "meridian-dev-workflow": {
-      "version": "0.38.21",
+      "version": "0.38.22",
       "repository": "https://github.com/haowjy/meridian-dev-workflow"
     },
     "openui-dashboard": {
-      "version": "0.1.27",
+      "version": "0.1.28",
       "repository": "https://github.com/haowjy/openui-dashboard",
-      "commit": "76328fc72b5304dab16cb21ec9cb40a1f3471087"
+      "commit": "e4d40a7a3a8af35622d96dd7fc767eba12c9a484"
     }
   },
   "items": {
@@ -43,12 +43,15 @@
     "skills/atlas": "meridian-base",
     "skills/brainstorm": "meridian-base",
     "skills/code": "meridian-dev-workflow",
+    "skills/cold-reader": "meridian-base",
+    "skills/cold-reader-skill": "meridian-base",
     "skills/correct": "meridian-base",
     "skills/design-craft": "meridian-dev-workflow",
     "skills/dev-principles": "meridian-dev-workflow",
     "skills/dev-workflow": "meridian-dev-workflow",
     "skills/diagnose": "meridian-dev-workflow",
     "skills/explore-and-engage": "meridian-base",
+    "skills/explorer-skill": "meridian-base",
     "skills/first-principles": "meridian-base",
     "skills/grill": "meridian-base",
     "skills/handoff": "meridian-base",
@@ -56,6 +59,8 @@
     "skills/intent-modeling": "meridian-base",
     "skills/issues": "meridian-dev-workflow",
     "skills/kb-capture": "meridian-base",
+    "skills/kb-lead": "meridian-base",
+    "skills/kb-lead-skill": "meridian-base",
     "skills/knowledge-layers": "meridian-base",
     "skills/live-dashboard": "openui-dashboard",
     "skills/llm-writing": "meridian-base",
@@ -70,6 +75,8 @@
     "skills/research-web": "meridian-base",
     "skills/review": "meridian-dev-workflow",
     "skills/review-alignment": "meridian-dev-workflow",
+    "skills/session-miner": "meridian-base",
+    "skills/session-miner-skill": "meridian-base",
     "skills/shared-dao": "meridian-base",
     "skills/shared-workspace": "meridian-base",
     "skills/solo-dev": "meridian-dev-workflow",
@@ -82,6 +89,7 @@
     "skills/ui-implementation": "meridian-dev-workflow",
     "skills/ux-references": "meridian-dev-workflow",
     "skills/uxdev": "meridian-dev-workflow",
+    "skills/web-researcher": "meridian-base",
     "skills/webfetch": "meridian-base",
     "skills/websearch": "meridian-base",
     "skills/wireframe": "meridian-dev-workflow",

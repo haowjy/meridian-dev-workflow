@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.22] - 2026-12-28
+
 ## [0.38.21] - 2026-12-28
 
 - `design-lead`: add `kb-lead` to `subagents` and capture settled choices and completed research before handoff, require design review convergence (or Round-2 escalation instead of declaring implementation-ready), reject comparisons a `prober` ruled out, and check all affected consumers before calling a removal or merge safe.

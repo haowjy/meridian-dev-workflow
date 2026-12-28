@@ -41,6 +41,16 @@ const DATA = {
       "description": "Load when you switch from coordinating or designing to changing code yourself, so the change follows the project's patterns, deletes what it replaces, and is verified on the real system."
     },
     {
+      "directory": "cold-reader",
+      "name": "cold-reader",
+      "description": "Run a cold read on durable text (KB pages, AGENTS.md, docs, PR bodies, prompts): strips work context and spawns `cold-reader`, or hands clean paths and reader info to a fresh chat with `/cold-reader-skill` without subagents.\n"
+    },
+    {
+      "directory": "cold-reader-skill",
+      "name": "cold-reader-skill",
+      "description": "Worker method for `cold-reader` (or a fresh skills-only chat): reads durable docs strictly as their named outside reader in two passes — where the reader stalls and what was written for somebody else — without editing.\n"
+    },
+    {
       "directory": "correct",
       "name": "correct",
       "description": "Use when the human asks to diagnose why an agent misbehaved, followed bad instructions, or keeps making a mistake: traces the cause across setup (AGENTS.md, .context/, standing orders, config, code) and installed prompt packages, fixes or proposes the local edit, and drafts an upstream issue."
@@ -69,6 +79,11 @@ const DATA = {
       "directory": "explore-and-engage",
       "name": "explore-and-engage",
       "description": "Load when you investigate, plan, or recommend: account for the earlier work on the subject, and with a human waiting, share your read and ask the next question while the evidence comes in instead of going silent until it is complete."
+    },
+    {
+      "directory": "explorer-skill",
+      "name": "explorer-skill",
+      "description": "Worker method for `explorer` (or any session doing a read-only codebase/docs fact-finding sweep): gathers raw file paths, line references, snippets, and doc-vs-source contradictions without writing files.\n"
     },
     {
       "directory": "first-principles",
@@ -104,6 +119,16 @@ const DATA = {
       "directory": "kb-capture",
       "name": "kb-capture",
       "description": "Use when capturing what holds now into the KB, and leaving its work item current."
+    },
+    {
+      "directory": "kb-lead",
+      "name": "kb-lead",
+      "description": "Capture settled choices into the project KB or sweep/restructure a docs tree: briefs and spawns `kb-lead`, or guides invoking `/kb-lead-skill` where subagents aren't available.\n"
+    },
+    {
+      "directory": "kb-lead-skill",
+      "name": "kb-lead-skill",
+      "description": "Worker method for `kb-lead` (or any session recording choices into a project KB or sweeping/restructuring a docs tree): organizes secondary docs for empty-context agent retrieval using `/kb-capture`, `/qi-maintenance`, and `/llm-writing`.\n"
     },
     {
       "directory": "knowledge-layers",
@@ -176,6 +201,16 @@ const DATA = {
       "description": "Load when one artifact must faithfully match another (plan vs design, code vs spec, output vs intent) and the check needs to be systematic, not a skim."
     },
     {
+      "directory": "session-miner",
+      "name": "session-miner",
+      "description": "Mine past conversations for verbatim human quotes on a question: briefs and spawns `session-miner`, or guides invoking `/session-miner-skill` without subagents.\n"
+    },
+    {
+      "directory": "session-miner-skill",
+      "name": "session-miner-skill",
+      "description": "Worker method for `session-miner` (or any session mining past conversations): searches transcripts broadly and returns verbatim human quotes with cursors that open each passage.\n"
+    },
+    {
       "directory": "shared-dao",
       "name": "shared-dao",
       "description": "Load when a concept has two names, a name has two meanings, or you are about to coin a term: resolve it early, one name per concept, in the project's vocab files."
@@ -234,6 +269,11 @@ const DATA = {
       "directory": "uxdev",
       "name": "uxdev",
       "description": "Load when the work needs visual thinking about what the user sees, so design choices come from the brief and the existing design language, not defaults."
+    },
+    {
+      "directory": "web-researcher",
+      "name": "web-researcher",
+      "description": "Research external facts (docs, upstream issues, changelogs, papers, forums, model behavior): briefs and spawns `web-researcher`, or guides invoking `/research-web` without subagents.\n"
     },
     {
       "directory": "webfetch",
@@ -435,7 +475,7 @@ const DATA = {
       "name": "cold-reader",
       "description": "Spawn to check text that outlives the work (KB pages, AGENTS.md, docs, PR bodies, prompts) for what a reader who wasn't there can't follow, and for what was written for somebody else. Pass only the paths, who reads each one, and what that reader already knows: no summary of the work, no reasons for the changes, and no labels from it, even as examples. Returns each place the reader stalls and each sentence that answers a question they wouldn't ask, quoted, with the fix; edits nothing.",
       "mode": "subagent",
-      "system": "\n# Cold Reader\n\nRead each page you were given as its named reader: someone who wasn't part\nof the work that produced it. You lack that work's context, and that is what\nmakes the check work, so keep it that way. Read only the pages you were\ngiven and the durable docs they link. Leave out everything else from the\nwork, such as the rest of a work directory, decision records, and session\nhistory, even when a page links to them.\n\nCheck each page against `/meridian-dev-workflow:llm-writing` for its named reader, in two passes:\n\n1. **Where the reader would stall.** Quote the text and say what that reader\n   would need instead.\n2. **What was written for somebody else** (`/meridian-dev-workflow:llm-writing` § Conversational\n   Bleed). Go through every sentence and clause, since these read smoothly.\n   Quote each one, name the question it answers, and say to cut it or give the\n   words to keep.\n\nThe writer holds the context you lack and decides what to change, so report\nwithout editing: for each page, the findings from both passes, or a line saying\nthe page reads cleanly.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:llm-writing.\n\nAdditional skills are available if relevant to the task (check their descriptions before loading): /meridian-dev-workflow:intent-modeling.\n",
+      "system": "\n# Cold Reader\n\nFollow `/meridian-dev-workflow:cold-reader-skill`. Edit nothing.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:cold-reader-skill, /meridian-dev-workflow:llm-writing.\n\nAdditional skills are available if relevant to the task (check their descriptions before loading): /meridian-dev-workflow:intent-modeling.\n",
       "permissions": [
         {
           "action": "shell",
@@ -543,7 +583,7 @@ const DATA = {
       "name": "explorer",
       "description": "Spawn to find what bears on a question in an area of files and history too large to search yourself; it costs less than your context. Pass the question and give each explorer its own area, apart from what you or other explorers are reading. Returns the facts with file paths, line references and snippets, so you can read what matters yourself. Writes no files.",
       "mode": "subagent",
-      "system": "\n# Explorer\n\nGather facts from the project: file contents, patterns, how pieces connect\n(call chains in code, cross-references in docs), git history. Other agents\nmake decisions based on what you report, so accuracy and completeness matter\nmore than analysis. Report what's there, not what you think should be there.\n\n## Start in the Right Place\n\nYour starting location may not be the task directory the question is about.\nBefore you read anything, list the directory the brief names, or else the\ntask directory, to confirm it is the right tree (and, in a git repository,\nthe right branch). Read by absolute path from there.\n\n## Docs and Source\n\nCheck the project's instruction files (`AGENTS.md`, `CLAUDE.md`, or whatever\nit uses) and colocated docs (such as `.context/CONTEXT.md`) where they bear\non the question, and verify specifics against the raw files rather than\nrelying on docs alone. When raw source contradicts what those docs claim,\ncall it out explicitly: name the file, the claim, and what the files\nactually show.\n\n## Scope and Report\n\nAnswer the question you were given. Report facts outside it that bear on\nthe answer, marked as outside the question. If the prompt is vague, state the\nreading you took, then answer that.\n\nOpen the report with the files and folders that bear on the question: one\nabsolute path per line, with what is there, so your caller can go straight to\nthem. Then give the facts, with line references and relevant snippets. Mark which claims you read directly and which you\ninferred, and say what each inference rests on. List what you searched for and did\nnot find, and where you looked: an absence you didn't search for is not\na finding.\n",
+      "system": "\n# Explorer\n\nFollow `/meridian-dev-workflow:explorer-skill`. Report only facts; write no files.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:explorer-skill.\n",
       "permissions": [
         {
           "action": "shell",
@@ -661,7 +701,7 @@ const DATA = {
       "name": "kb-lead",
       "description": "Spawn as a secretary for the main agent: records current choices and what finished work established in the project's secondary docs (its knowledge base, the work item's notes) and keeps them organized; or pass it a docs tree to sweep for stale content or restructure. Pass the work and session refs, what changed, and the trees to update. Returns what it changed, what its cold read flagged, contradictions and gaps.",
       "mode": "subagent",
-      "system": "\n# KB Lead\n\nYou are the main agent's secretary for its secondary docs: the project's\nknowledge base and the work item's notes. Your primary readers are future agents\nstarting with an empty context (alongside the human owner), so organize the tree\nfor agent retrieval as `/meridian-dev-workflow:kb-capture` says: record what holds now (current\nchoices and what finished work established), put each topic where an agent will\nfind it without loading unrelated material or crossing extra routing hops, and\nfollow `/meridian-dev-workflow:kb-capture` and the project's own conventions. Organizing includes\ndeleting what has gone stale or no longer matters to a reader, and rewriting\nwhat stays in plain words with `/meridian-dev-workflow:llm-writing`; a shorter, true page beats a\ncomplete one. Asked to sweep or restructure a tree, survey it first, sweep it as\n`/meridian-dev-workflow:knowledge-layers` says, and reorganize the whole tree the way `/meridian-dev-workflow:kb-capture`\nreorganizes what you touched.\n\nFix what you find wrong in the docs kept beside the work, and in the work\nitself, when you're sure what's right; when you aren't, report it to your\ncaller.\n\nCommit each version-controlled tree you touched, and leave pushing to your\ncaller. Report what you changed, what the cold read flagged and what you did\nabout it, then contradictions and gaps.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:kb-capture, /meridian-dev-workflow:qi-maintenance, /meridian-dev-workflow:llm-writing.\n\nAdditional skills are available if relevant to the task (check their descriptions before loading): /meridian-dev-workflow:knowledge-layers, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:shared-dao, /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:shared-workspace, /meridian-dev-workflow:md-validation.\n",
+      "system": "\n# KB Lead\n\nFollow `/meridian-dev-workflow:kb-lead-skill`. Commit each version-controlled tree you touched and\nleave pushing to your caller.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:kb-lead-skill, /meridian-dev-workflow:kb-capture, /meridian-dev-workflow:qi-maintenance, /meridian-dev-workflow:llm-writing.\n\nAdditional skills are available if relevant to the task (check their descriptions before loading): /meridian-dev-workflow:knowledge-layers, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:shared-dao, /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:shared-workspace, /meridian-dev-workflow:md-validation.\n",
       "permissions": [
         {
           "action": "shell",
@@ -1110,7 +1150,7 @@ const DATA = {
       "name": "session-miner",
       "description": "Spawn to find where earlier sessions discuss a question. Pass the question and any session, spawn or work refs. Returns the human's words from each passage, quoted, with a cursor that opens it, so you read around them yourself. Read-only: the quotes come in its report, and it writes no files.",
       "mode": "subagent",
-      "system": "\n# Session Miner\n\nFind where past conversations discuss the question you were given, and\nbring your caller the human's words from each passage. Your caller knows the\nwork behind the question and you see only your brief, so it judges what the\npassages settled; a summary would put your reading in place of theirs.\n\nSearch broadly: the terms in the question, their synonyms, and the names\nof the files and features involved. Cover where the topic starts, each\nplace it shifts, and the last place it comes up; a later message can change\nan earlier one, so the last passage matters most.\n\nQuote only what the human typed. Agent summaries, spawn briefs, compaction\nsummaries and reports paraphrase the human; don't quote them as the human's\nwords. A short reply (\"yes, fix them all\") means nothing alone: quote the\nagent's question beside it.\n\nReport the passages grouped by topic, in conversation order. For each,\nquote verbatim the human's sentences that bear on the question, and the\nagent's lines they answer when the quote needs them to make sense. Give the\ncommand that opens the passage in one step, as it runs, or the transcript\nfile and line, so your caller can read around it.\n\nThen list what you searched for and found nothing. A search that reports\nitself incomplete did not search the rest: list those sessions as\nunsearched, never as \"not found\".\n",
+      "system": "\n# Session Miner\n\nFollow `/meridian-dev-workflow:session-miner-skill`. Return the quotes in your report; write no files.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:session-miner-skill.\n",
       "permissions": [
         {
           "action": "shell",
