@@ -111,6 +111,11 @@ const DATA = {
       "description": "Use before acting on human instructions: separate what they said from what they meant."
     },
     {
+      "directory": "investigator",
+      "name": "investigator",
+      "description": "Track down the root cause of broken or suspicious behavior: passes the symptom, reproduction, and whether to fix or stop at root cause to `investigator`, or guides invoking `/diagnose` without subagents.\n"
+    },
+    {
       "directory": "issues",
       "name": "issues",
       "description": "Load when you defer work or file a GitHub issue: where each item lands, and what an issue shows so someone without your session can act on it."
@@ -171,6 +176,11 @@ const DATA = {
       "description": "Load when you need to know what the system actually does: run it, exercise workflows, reproduce bugs. Reading code and passing tests don't show that."
     },
     {
+      "directory": "prober",
+      "name": "prober",
+      "description": "Gather runtime evidence by exercising workflows, reproducing bugs, or stressing boundaries as a real user: briefs and spawns `prober`, or guides invoking `/probe` where subagents aren't available.\n"
+    },
+    {
       "directory": "product-demo",
       "name": "product-demo",
       "description": "Load when planning, recording, building, or reviewing a product demo (silent clip, launch video, interactive sandbox, or walkthrough): premise plausibility, format choice, pacing and framing, capture, and blind-viewer checks. Not for change-evidence videos (`/agent-browser`)."
@@ -199,6 +209,11 @@ const DATA = {
       "directory": "review-alignment",
       "name": "review-alignment",
       "description": "Load when one artifact must faithfully match another (plan vs design, code vs spec, output vs intent) and the check needs to be systematic, not a skim."
+    },
+    {
+      "directory": "reviewer",
+      "name": "reviewer",
+      "description": "Review a plan, design, or finished code change for correctness, regressions, structure, efficiency, security, and end-user impact: briefs and spawns `reviewer`, or hands the brief and artifact to a fresh chat with `/review` without subagents.\n"
     },
     {
       "directory": "session-miner",
