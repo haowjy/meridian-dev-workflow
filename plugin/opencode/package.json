@@ -1,6 +1,6 @@
 {
   "name": "meridian-dev-workflow",
-  "version": "0.38.19",
+  "version": "0.38.20",
   "repository": "https://github.com/haowjy/meridian-dev-workflow",
   "main": "index.mjs"
 }
