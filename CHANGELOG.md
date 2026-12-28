@@ -4,6 +4,8 @@ Caveman style. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.19] - 2026-12-28
+
 ## [0.38.18] - 2026-12-27
 
 - docs(structure-rethink): update `# Rethink Structure` heading to `# Structure Rethink`.

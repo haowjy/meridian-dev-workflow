@@ -3,12 +3,12 @@
   "package": "meridian-dev-workflow",
   "packages": {
     "meridian-base": {
-      "version": "0.35.17",
+      "version": "0.35.22",
       "repository": "https://github.com/haowjy/meridian-base",
-      "commit": "53c24071506d75f4852e924a5463428337dc9715"
+      "commit": "658b06f7be53cca1665fc75bfb62af293af608ae"
     },
     "meridian-dev-workflow": {
-      "version": "0.38.18",
+      "version": "0.38.19",
       "repository": "https://github.com/haowjy/meridian-dev-workflow"
     },
     "openui-dashboard": {

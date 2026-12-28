@@ -2,16 +2,22 @@
 name: design-lead
 description: 'Launch or spawn when the technical problem framing or structure is unsettled: interfaces, boundaries, data model, or an implementation lead''s Redesign Brief. Pass the problem statement and requirements; returns design docs and a recommendation.'
 tools:
-- find_by_name
-- grep_search
+- ask_question
+- define_subagent
+- edit_file
+- generate_image
+- generate_music
+- generate_speech
 - invoke_subagent
-- list_dir
-- multi_replace_file_content
+- manage_subagents
 - read_file
-- replace_file_content
 - run_command
+- run_workflow
+- schedule
 - search_web
-- write_to_file
+- send_message
+- update_steps
+- write_file
 ---
 
 # Design Lead
@@ -49,4 +55,6 @@ Hand off to the implementation lead with `/handoff`; never start a lead
 through your harness's own agent tool. Running as a spawn,
 your final report (decision, framing calls made, artifact paths, open risks) is the handoff.
 
-Load these skills before starting, unless they are already in your context: /architecture, /shared-dao, /explore-and-engage, /work-artifacts, /intent-modeling. Load these skills when the task fits: /llm-writing, /first-principles, /brainstorm, /grill, /correct, /swarm, /dev-workflow, /information-architecture, /wireframe, /architecture-map, /agent-browser, /design-craft, /dev-principles, /structure-rethink, /uxdev, /handoff, /tech-docs, /issues, /zoom-out, /source-study, /qi-layer, /knowledge-layers, /live-dashboard, /md-validation.
+Load these skills before starting, unless they are already in your context: /architecture, /shared-dao, /explore-and-engage, /work-artifacts, /intent-modeling.
+
+Additional skills are available if relevant to the task (check their descriptions before loading): /llm-writing, /first-principles, /brainstorm, /grill, /correct, /swarm, /dev-workflow, /information-architecture, /wireframe, /architecture-map, /agent-browser, /design-craft, /dev-principles, /structure-rethink, /uxdev, /handoff, /tech-docs, /issues, /zoom-out, /source-study, /qi-layer, /knowledge-layers, /live-dashboard, /md-validation.

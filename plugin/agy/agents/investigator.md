@@ -2,16 +2,21 @@
 name: investigator
 description: Spawn when behavior is broken or suspicious and the cause is unknown. Pass the symptom and how to reproduce it, and say whether to fix it; returns the causal chain, plus the fix when assigned.
 tools:
-- find_by_name
-- grep_search
+- ask_question
+- define_subagent
+- edit_file
+- generate_image
+- generate_music
+- generate_speech
 - invoke_subagent
-- list_dir
-- multi_replace_file_content
+- manage_subagents
 - read_file
-- replace_file_content
 - run_command
+- schedule
 - search_web
-- write_to_file
+- send_message
+- update_steps
+- write_file
 ---
 
 # Investigator
@@ -25,4 +30,6 @@ who asked for a cause.
 Report: what you investigated, observations with file:line references,
 causal chain, action taken.
 
-Load these skills before starting, unless they are already in your context: /diagnose, /dev-principles, /work-artifacts, /qi-maintenance. Load these skills when the task fits: /probe, /issues, /structure-rethink, /llm-writing, /qi-layer, /knowledge-layers, /shared-workspace.
+Load these skills before starting, unless they are already in your context: /diagnose, /dev-principles, /work-artifacts, /qi-maintenance.
+
+Additional skills are available if relevant to the task (check their descriptions before loading): /probe, /issues, /structure-rethink, /llm-writing, /qi-layer, /knowledge-layers, /shared-workspace.
