@@ -4,6 +4,16 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+### Added
+
+- user-invocable primary lead skills `/tech-lead`, `/design-lead`, `/ux-lead`, and `/product-lead`, and promoted `/solo-dev` to the full lead method so every lead can be started directly in any chat (including skills-only hosts). ([#21](https://github.com/haowjy/meridian-dev-workflow/pull/21))
+
+### Changed
+
+- collapsed `retro-skill` into `/retro` (runs inline by default, with `/handoff` guidance when you want a separate interactive `retro-lead` session). ([#21](https://github.com/haowjy/meridian-dev-workflow/pull/21))
+- hide 18 internal and worker skills from `/` menus (`user-invocable: false`), adopt Mars 0.56.14 skill cascades across all 14 agents and 37 skills, and update `/reviewer`, `/prober`, and `/investigator` launchers to load their hidden worker skills directly on skills-only hosts. ([#21](https://github.com/haowjy/meridian-dev-workflow/pull/21))
+- The plugin bundles [meridian-base 0.35.30](https://github.com/haowjy/meridian-base/blob/v0.35.30/CHANGELOG.md), up from 0.35.29.
+
 ## [0.38.24] - 2026-12-29
 
 ### Added
