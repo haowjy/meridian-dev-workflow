@@ -1,7 +1,10 @@
 ---
 name: pre-dev
 description: "Run before the first source edit of a change, yours or a spawned implementer's. It is the only point where before-state evidence still exists."
+user-invocable: false
 model-invocable: false
+skills:
+  available: [agent-browser]
 metadata:
   type: checkpoint
 ---

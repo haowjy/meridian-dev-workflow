@@ -1,7 +1,10 @@
 ---
 name: uxdev
 description: "Load when the work needs visual thinking about what the user sees, so design choices come from the brief and the existing design language, not defaults."
+user-invocable: false
 model-invocable: false
+skills:
+  available: [design-craft, wireframe, information-architecture, ux-references, ui-implementation, agent-browser, intent-modeling]
 metadata:
   type: mode-shift
 ---

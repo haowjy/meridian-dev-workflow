@@ -12,10 +12,8 @@ models:
   - {model: deepseek, effort: high, no-fallback: true}
   - {model: luna, effort: high, no-fallback: true}
 effort: medium
-subagents: [explorer, web-researcher, investigator, subagent]
 skills:
-  load: [dev-principles, review]
-  available: [code, ui-implementation, design-craft, agent-browser, shared-dao, md-validation, information-architecture, structure-rethink, test-architecture, review-alignment, architecture, tech-docs, llm-writing, probe]
+  load: [review]
 tools:
   bash: allow
   read: allow

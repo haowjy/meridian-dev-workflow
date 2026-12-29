@@ -3,7 +3,10 @@ name: tech-docs
 description: >-
   Use when writing design documents. Architecture specs, behavioral specs,
   component docs, feasibility reports.
+user-invocable: false
 model-invocable: false
+skills:
+  available: [knowledge-layers, llm-writing, md-validation]
 metadata:
   type: reference
 ---

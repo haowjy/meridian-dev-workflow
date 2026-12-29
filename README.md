@@ -29,7 +29,7 @@ included, so one install is enough:
 | Cursor | `agent plugin marketplace add https://github.com/haowjy/meridian-dev-workflow.git`, then install from Customize | Agents and skills |
 | OpenCode | `opencode plugin add git+https://github.com/haowjy/meridian-dev-workflow.git` | Skills only |
 
-The prompts are written for any harness, but meridian-cli adds what a plugin can't:
+The prompts are written for any harness, and every lead can also be started directly in a chat as a slash command (`/tech-lead`, `/solo-dev`, `/design-lead`, `/ux-lead`, `/product-lead`, `/retro`), including on skills-only hosts like Codex and OpenCode. Meridian adds what a plugin can't:
 per-Agent model routing, spawns that run in the background, work items, and session history.
 
 ## How It Works
@@ -125,6 +125,7 @@ each entry.
 | `design-lead` | opus | Technical framing and design: structural options, interfaces, boundaries, tradeoffs |
 | `solo-dev` | astra | Implements and verifies a change itself, without a team of implementers |
 | `ux-lead` | opus | Visual direction and UI implementation in one session |
+| `retro-lead` | opus | Periodic cross-session retro and environment hardening via deterministic checks and clean skill issues |
 
 **Implementation**
 
@@ -160,7 +161,7 @@ facts), `session-miner` (past decisions), `kb-lead` (knowledge capture and doc s
 | Skill | What it covers |
 |---|---|
 | `pre-dev` | Before the first edit: worktree, PR body draft, before-state evidence |
-| `solo-dev` | Single-session implementation: when to review and probe, verification, when to stop patching |
+| `solo-dev` | Full single-session lead method: implement and verify a change yourself while spawning review, probing, merges, and exploration |
 | `dev-workflow` | Commits, opening PRs, branch cleanup |
 | `post-dev` | Before the PR is ready for review: PR body, changelog, review sign-off, deferred work, knowledge capture |
 | `merge-prep` | Understanding both sides' intent before merging or rebasing |

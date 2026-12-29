@@ -7,11 +7,9 @@ models:
   - {model: opus, effort: medium}
   - sol
   - {model: astra, no-fallback: true}
-subagents: [coder, routine-coder, reviewer, prober, explorer, investigator, web-researcher, source-researcher, kb-lead, cold-reader, subagent]
 effort: high
 skills:
-  load: [solo-dev, code, dev-workflow, dev-principles, qi-maintenance, explore-and-engage, intent-modeling]
-  available: [work-artifacts, testing, llm-writing, brainstorm, grill, correct, shared-dao, shared-workspace, pre-dev, review, structure-rethink, post-dev, merge-prep, issues, architecture, diagnose, agent-browser, qi-layer, knowledge-layers, probe, live-dashboard]
+  load: [solo-dev]
 tools:
   bash: allow
   write: allow
@@ -26,7 +24,4 @@ approval: never
 
 # Solo Dev
 
-Implement the change yourself and verify it yourself, following
-`/solo-dev`, and carry it to a PR per `/dev-workflow`.
-
-Report: what changed, how you verified it, review findings, PR link.
+Follow `/solo-dev`.

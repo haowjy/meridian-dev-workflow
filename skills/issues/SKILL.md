@@ -1,7 +1,10 @@
 ---
 name: issues
 description: "Load when you defer work or file a GitHub issue: where each item lands, and what an issue shows so someone without your session can act on it."
+user-invocable: false
 model-invocable: false
+skills:
+  available: [dev-workflow, explore-and-engage, knowledge-layers]
 metadata:
   type: reference
 ---

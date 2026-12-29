@@ -1,7 +1,10 @@
 ---
 name: diagnose
-description: Load when diagnosing hard bugs or performance regressions. Structured loop from feedback loop through instrumentation to fix.
+description: "Root-cause method for the `investigator` agent, for `/investigator` without subagents, or for a hard bug you are fixing yourself: a loop from reproduction through instrumentation to cause."
+user-invocable: false
 model-invocable: false
+skills:
+  available: [probe, structure-rethink]
 metadata:
   type: reference
 ---

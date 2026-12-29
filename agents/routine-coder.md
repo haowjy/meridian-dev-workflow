@@ -10,8 +10,8 @@ models:
   - sonnet
 effort: high
 skills:
-  load: [code, dev-principles, testing, work-artifacts, qi-maintenance]
-  available: [merge-prep, ui-implementation, design-craft, agent-browser, issues, llm-writing, qi-layer, knowledge-layers, shared-workspace]
+  load: [code, testing, work-artifacts, qi-maintenance]
+  available: [merge-prep, ui-implementation, design-craft, agent-browser, issues, llm-writing, shared-workspace]
 tools:
   bash: allow
   write: allow

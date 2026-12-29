@@ -1,7 +1,10 @@
 ---
 name: design-craft
 description: "Load for any frontend work, landing pages, HTML reports, and video captions: makes each visual and copy choice deliberate (color, type, layout, motion, words on screen), directs animation that tells a story, and catches the AI-generated defaults that show up regardless of the brief."
+user-invocable: false
 model-invocable: false
+skills:
+  available: [information-architecture]
 metadata:
   type: reference
 ---
