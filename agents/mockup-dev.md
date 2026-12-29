@@ -11,7 +11,7 @@ models:
 effort: high
 skills:
   load: [uxdev, design-craft, work-artifacts]
-  available: [wireframe, information-architecture, issues, agent-browser]
+  available: [issues]
 tools:
   bash: allow
   write: allow

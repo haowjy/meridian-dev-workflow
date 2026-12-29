@@ -2,6 +2,8 @@
 name: im-going-to-sleep
 description: "Load when the user is going to sleep or away for hours and asks for work to continue without them: tighter overnight guardrails that route broader work onto one shared integration branch, hold high-risk or unsettled work off `main`, and leave a verified morning briefing."
 model-invocable: false
+skills:
+  available: [autopilot, dev-workflow, handoff, live-dashboard, merge-prep, post-dev, work-artifacts]
 metadata:
   type: mode-shift
 ---

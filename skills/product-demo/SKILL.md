@@ -2,6 +2,8 @@
 name: product-demo
 description: "Load when planning, recording, building, or reviewing a product demo (silent clip, launch video, interactive sandbox, or walkthrough): premise plausibility, format choice, pacing and framing, capture, and blind-viewer checks. Not for change-evidence videos (`/agent-browser`)."
 model-invocable: false
+skills:
+  available: [design-craft]
 metadata:
   type: reference
 ---

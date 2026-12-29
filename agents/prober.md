@@ -14,7 +14,6 @@ models:
 effort: high
 skills:
   load: [probe]
-  available: [agent-browser, issues]
 tools:
   bash: allow
   write: allow

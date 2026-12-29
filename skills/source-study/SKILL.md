@@ -1,6 +1,7 @@
 ---
 name: source-study
 description: Load when you need evidence from real codebases before designing, scoping, or choosing an approach.
+user-invocable: false
 model-invocable: false
 metadata:
   type: reference

@@ -2,6 +2,8 @@
 name: autopilot
 description: "Load when the user asks you to run autonomously without pausing for approvals while they check in periodically: launch leads on settled work, risk-tiered merges onto `main` or one shared integration branch, and a live catch-up briefing."
 model-invocable: false
+skills:
+  available: [dev-workflow, handoff, live-dashboard, merge-prep, post-dev, work-artifacts]
 metadata:
   type: mode-shift
 ---

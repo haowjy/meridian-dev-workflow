@@ -4,7 +4,7 @@ version = "0.38.24"
 description = "Opinionated dev team for Meridian — design and tech leads, coders, reviewers, testers, and the skills that coordinate them."
 authors = ["Jimmy Yao <dev.jimm.py@gmail.com>"]
 repository = "https://github.com/haowjy/meridian-dev-workflow"
-requires-mars = ">=0.51.0"
+requires-mars = ">=0.56.14"
 requires-meridian = ">=0.30.0"
 schema = 1
 
@@ -17,7 +17,7 @@ description = "A multi-agent development team: leads you work with in a session,
 
 [dependencies.meridian-base]
 url = "https://github.com/haowjy/meridian-base"
-version = ">=0.35.0, <0.36.0"
+version = ">=0.35.30, <0.36.0"
 
 [dependencies.openui-dashboard]
 url = "https://github.com/haowjy/openui-dashboard"

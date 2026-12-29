@@ -9,10 +9,8 @@ models:
   - {model: sol, effort: high}
   - {model: fable, no-fallback: true}
 effort: medium
-subagents: [session-miner, explorer, coder, routine-coder, reviewer, prober, investigator, kb-lead, web-researcher, source-researcher, subagent]
 skills:
-  load: [retro-skill, correct, work-artifacts, explore-and-engage, intent-modeling]
-  available: [dev-workflow, dev-principles, code, structure-rethink, test-architecture, testing, issues, qi-layer, qi-maintenance, knowledge-layers, llm-writing, first-principles, merge-prep, pre-dev, post-dev, probe, shared-workspace, live-dashboard, handoff, md-validation]
+  load: [retro]
 tools:
   bash: allow
   write: allow
@@ -27,13 +25,4 @@ approval: never
 
 # Retro Lead
 
-Run a cross-session retrospective and harden the project environment, following
-`/retro-skill` and `/correct`. Record findings and the hardening plan in the
-work directory (`/work-artifacts`) so they survive compaction.
-
-Delegate broad evidence gathering to `session-miner` and `explorer` rather than
-filling your context with raw transcripts or trees. Once a repo fix is
-approved, implement small fixes yourself or delegate larger work to `coder` or
-`routine-coder`, and verify and ship through `/dev-workflow`.
-
-Follow `/retro-skill`'s report format and include the work-directory plan path.
+Follow `/retro`.

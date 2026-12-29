@@ -1,15 +1,20 @@
 ---
 name: dev-workflow
 description: "Load for the lifecycle of a code change, from the plan to the merged PR: keep going and when to stop, verify, failing tests, review rounds, merges and rebases, early knowledge capture, commits, the PR, and branch cleanup."
+user-invocable: false
 model-invocable: false
+skills:
+  load: [intent-modeling, explore-and-engage]
+  available: [dev-principles, testing, pre-dev, post-dev, merge-prep, review, structure-rethink, issues]
 metadata:
   type: reference
 ---
 
 # Dev Workflow
 
-Where a named agent isn't available, do its job yourself in a separate pass
-with the skills it loads.
+Where a named agent isn't available, do its job yourself in a separate pass:
+`/review` for `reviewer`, `/probe` for `prober`, `/diagnose` for
+`investigator`.
 
 ## Plan
 

@@ -1,6 +1,7 @@
 ---
 name: merge-prep
 description: "Load before merging or rebasing a branch. Build comprehension of what each side intended so conflict resolution serves the work, not the text."
+user-invocable: false
 model-invocable: false
 metadata:
   type: checkpoint

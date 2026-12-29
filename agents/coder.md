@@ -10,8 +10,8 @@ models:
   - { model: astra, no-fallback: true, when: "3D and spatial scenes, and scoped hard problems with a finish line it can check, such as low-level performance work." }
 effort: high
 skills:
-  load: [code, dev-principles, testing, work-artifacts, qi-maintenance]
-  available: [diagnose, ui-implementation, design-craft, uxdev, information-architecture, wireframe, agent-browser, issues, llm-writing, qi-layer, knowledge-layers, shared-workspace]
+  load: [code, testing, work-artifacts, qi-maintenance]
+  available: [diagnose, ui-implementation, design-craft, uxdev, information-architecture, wireframe, agent-browser, issues, llm-writing, shared-workspace]
 tools:
   bash: allow
   write: allow

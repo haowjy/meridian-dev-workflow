@@ -2,6 +2,8 @@
 name: information-architecture
 description: "Load before organizing information for a reader (a product or redesign before its first mockup, a dashboard, a status or catch-up page, a docs set) or reviewing what opens first vs. behind a click: names the things, groups, labels and places them, and writes the structure down."
 model-invocable: false
+skills:
+  available: [design-craft, wireframe]
 metadata:
   type: reference
 ---

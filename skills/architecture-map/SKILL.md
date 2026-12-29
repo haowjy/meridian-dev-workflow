@@ -3,6 +3,8 @@ name: architecture-map
 description: "Load when building or reshaping a codebase's architecture map: choosing views (where it runs, code, data, request path, lifecycles, boundaries, limits, journeys), holding arrows to code, and keeping maps current."
 model-invocable: false
 user-invocable: true
+skills:
+  available: [atlas]
 metadata:
   type: reference
 ---

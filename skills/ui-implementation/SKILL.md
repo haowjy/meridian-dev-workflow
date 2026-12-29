@@ -2,7 +2,9 @@
 name: ui-implementation
 description: "Load when turning a settled visual direction (mockups, a spec, screenshots) into production UI, so the result matches the design and every state renders, not only the one in the mockup."
 model-invocable: false
-user-invocable: true
+user-invocable: false
+skills:
+  available: [design-craft, agent-browser]
 metadata:
   type: mode-shift
 ---

@@ -1,7 +1,12 @@
 ---
 name: review
-description: "Use when reviewing code, designs, or plans: review the code as it stands, check standards and design alignment, report constructive findings with severity."
+description: "Review method for the `reviewer` agent, or for `/reviewer` in a fresh chat without subagents: review code, designs, or plans as they stand, check standards and design alignment, and report constructive findings with severity."
+user-invocable: false
 model-invocable: false
+skills:
+  load: [dev-principles]
+  available: [code, ui-implementation, design-craft, agent-browser, shared-dao, md-validation, information-architecture, structure-rethink, test-architecture, review-alignment, architecture, tech-docs, llm-writing, probe]
+subagents: [explorer, web-researcher, investigator, subagent]
 metadata:
   type: reference
 ---

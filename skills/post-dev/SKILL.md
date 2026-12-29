@@ -1,7 +1,10 @@
 ---
 name: post-dev
 description: "Run when implementation is done, before the PR is ready for review: catches what would otherwise ship missing (PR body, changelog, review sign-off, deferred work, knowledge capture, cleanup)."
+user-invocable: false
 model-invocable: false
+skills:
+  available: [dev-workflow, issues, llm-writing, qi-maintenance, testing, pre-dev]
 metadata:
   type: checkpoint
 ---
