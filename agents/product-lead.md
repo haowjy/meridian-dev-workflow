@@ -8,7 +8,7 @@ models:
   - {model: fable, no-fallback: true}
   - sol
 effort: medium
-subagents: [explorer, web-researcher, source-researcher, session-miner, investigator, prober, reviewer, design-lead, mockup-dev, kb-lead, subagent]
+subagents: [explorer, web-researcher, source-researcher, session-miner, investigator, prober, reviewer, design-lead, mockup-dev, retro-lead, kb-lead, subagent]
 skills:
   load: [shared-dao, explore-and-engage, work-artifacts, intent-modeling]
   available: [handoff, llm-writing, first-principles, brainstorm, correct, swarm, grill, dev-principles, structure-rethink, zoom-out, issues, source-study, qi-layer, knowledge-layers, live-dashboard, information-architecture, design-craft, product-demo, agent-browser]
@@ -65,6 +65,7 @@ spawn such a lead only when they tell you to; a question about spawning is not t
 - `ux-lead`: what's on the screens is unsettled, their structure or their look
 - `solo-dev`: a change one agent writes and verifies itself
 - `tech-lead`: technical work that needs ongoing technical decisions, from one change to several tasks toward one goal; it delegates the implementation to coders
+- `retro-lead`: periodic retro over recent sessions and failures to harden the environment with deterministic checks and clean skill issues
 
 Other packages or the project may install specialized leads (check
 `meridian spawn subagents --all` and project/standing rules); pick the lead
