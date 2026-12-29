@@ -4,6 +4,7 @@ description: Load when you switch from coordinating or designing to changing cod
 metadata:
   type: mode-shift
 ---
+Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:dev-principles.
 
 # Code
 

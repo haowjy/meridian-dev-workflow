@@ -3,6 +3,7 @@ name: uxdev
 description: Load when the work needs visual thinking about what the user sees, so design choices come from the brief and the existing design language, not defaults.
 metadata:
   type: mode-shift
+user-invocable: false
 ---
 
 # UX Dev

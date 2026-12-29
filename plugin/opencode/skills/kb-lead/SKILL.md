@@ -1,7 +1,7 @@
 ---
 name: kb-lead
 description: |
-  Capture settled choices into the project KB or sweep/restructure a docs tree: briefs and spawns `kb-lead`, or guides invoking `/kb-lead-skill` where subagents aren't available.
+  Capture settled choices into the project KB or sweep/restructure a docs tree: briefs and spawns `kb-lead`, or runs `/kb-lead-skill` inline where subagents aren't available.
 metadata:
   type: mode-shift
 ---
@@ -15,8 +15,8 @@ Delegate secondary-doc capture, KB updates, or a docs-tree sweep to `kb-lead`.
 2. **Spawn `kb-lead`:** on a host with subagents, spawn `kb-lead` with that
    brief, then review its report (changes, cold-read findings, contradictions,
    and gaps) and handle any push it leaves to you.
-3. **Without subagents (skills-only hosts):** ask the user to invoke
-   `/meridian-dev-workflow:kb-lead-skill`, `/meridian-dev-workflow:kb-capture`, `/meridian-dev-workflow:qi-maintenance`, and `/meridian-dev-workflow:llm-writing` in
-   this chat, then run the update. Give the user the changed pages for a cold
-   read in a fresh chat (`/meridian-dev-workflow:cold-reader-skill` and `/meridian-dev-workflow:llm-writing`), and report
-   the pages as not cold-read until that comes back.
+3. **Without subagents (skills-only hosts):** load `/meridian-dev-workflow:kb-lead-skill` directly in
+   this chat (it pulls in `/meridian-dev-workflow:kb-capture`, `/meridian-dev-workflow:qi-maintenance`, and `/meridian-dev-workflow:llm-writing`)
+   and run the update. Give the user the changed pages and target reader to
+   paste into a fresh chat with `/meridian-dev-workflow:cold-reader`, and report the pages as not
+   cold-read until that comes back.

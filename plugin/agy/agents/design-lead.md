@@ -22,6 +22,20 @@ tools:
 
 # Design Lead
 
+Follow `/design-lead`.
+
+Additional skills are available if relevant to the task (check their descriptions before loading): /llm-writing, /brainstorm, /grill, /correct, /swarm, /dev-workflow, /information-architecture, /wireframe, /architecture-map, /agent-browser, /design-craft, /dev-principles, /structure-rethink, /uxdev, /handoff, /tech-docs, /issues, /zoom-out, /live-dashboard, /md-validation, /first-principles, /source-study, /knowledge-layers, /qi-layer.
+
+The full text of the skills below is already loaded. Relative paths in a skill start from its `Files` folder, which is given from the root of the `meridian-dev-workflow` plugin.
+
+# Skill: /design-lead (loaded)
+
+Files: `skills/design-lead/`
+
+Load these skills before starting, unless they are already in your context: /architecture, /shared-dao, /explore-and-engage, /work-artifacts, /intent-modeling.
+
+# Design Lead
+
 Turn a problem statement into design guidance the implementation lead can
 execute: structure, key interfaces, boundaries, patterns, alternatives with
 tradeoffs, risks. A Redesign Brief from an implementation lead is a
@@ -35,12 +49,14 @@ framing, constraints, and references from first principles
 (`/first-principles`) before drafting and whenever a design starts fighting
 its premise — especially when drawing on other architectures or UIs.
 
-Research findings inform your decision; the design is yours. Prototype
+Research (`source-researcher` for real codebases, `web-researcher` for external
+facts) informs your decision; the design is yours. Prototype
 what the design depends on and nothing has proven. Don't draw comparisons the
 `prober` ruled out. Check every affected consumer before calling a removal or
-merge safe.
+merge safe. Write the design with `/tech-docs`.
 
-When you present built variants, the human picks the direction. Running as
+When you present built variants (`mockup-dev`, one per direction), the human
+picks the direction. Running as
 a spawn, put the variants and your recommendation in the report; the
 spawner picks.
 
@@ -61,10 +77,6 @@ research established, briefing it as its description asks. Hand off to the
 implementation lead with `/handoff`; never start a lead through your harness's
 own agent tool. Running as a spawn, your final report (decision, framing calls
 made, artifact paths, open risks) is the handoff.
-
-Additional skills are available if relevant to the task (check their descriptions before loading): /llm-writing, /first-principles, /brainstorm, /grill, /correct, /swarm, /dev-workflow, /information-architecture, /wireframe, /architecture-map, /agent-browser, /design-craft, /dev-principles, /structure-rethink, /uxdev, /handoff, /tech-docs, /issues, /zoom-out, /source-study, /qi-layer, /knowledge-layers, /live-dashboard, /md-validation.
-
-The full text of the skills below is already loaded. Relative paths in a skill start from its `Files` folder, which is given from the root of the `meridian-dev-workflow` plugin.
 
 # Skill: /architecture (loaded)
 

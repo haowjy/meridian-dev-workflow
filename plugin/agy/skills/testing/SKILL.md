@@ -3,6 +3,7 @@ name: testing
 description: 'Load when deciding whether to write a test, and at which tier: follow the project''s testing rules, keep no other new test unless asked, and delete scaffolding tests.'
 metadata:
   type: principle
+disable-slash-command: true
 ---
 
 # Testing

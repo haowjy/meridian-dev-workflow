@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.39.0] - 2026-12-29
+
 ### Added
 
 - user-invocable primary lead skills `/tech-lead`, `/design-lead`, `/ux-lead`, and `/product-lead`, and promoted `/solo-dev` to the full lead method so every lead can be started directly in any chat (including skills-only hosts). ([#21](https://github.com/haowjy/meridian-dev-workflow/pull/21))

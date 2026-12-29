@@ -34,7 +34,7 @@ human should judge, the features the jobs suggested that the product lacks,
 the constraints you assumed and where each came from, and what you could not
 show.
 
-Additional skills are available if relevant to the task (check their descriptions before loading): /wireframe, /information-architecture, /issues, /agent-browser.
+Additional skills are available if relevant to the task (check their descriptions before loading): /issues, /wireframe, /information-architecture, /ux-references, /ui-implementation, /agent-browser, /intent-modeling, /qi-layer.
 
 The full text of the skills below is already loaded. Relative paths in a skill start from its `Files` folder, which is given from the root of the `meridian-dev-workflow` plugin.
 

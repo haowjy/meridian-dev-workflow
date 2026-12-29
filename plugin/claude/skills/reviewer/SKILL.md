@@ -1,7 +1,7 @@
 ---
 name: reviewer
 description: |
-  Review a plan, design, or finished code change for correctness, regressions, structure, efficiency, security, and end-user impact: briefs and spawns `reviewer`, or hands the brief and artifact to a fresh chat with `/review` without subagents.
+  Review a plan, design, or finished code change for correctness, regressions, structure, efficiency, security, and end-user impact: briefs and spawns `reviewer`, or runs `/review` in a fresh chat without subagents.
 metadata:
   type: mode-shift
 disable-model-invocation: true
@@ -17,5 +17,7 @@ Get an independent review of a plan, design artifact, or finished code change.
    and commit findings).
 2. **Spawn `reviewer`:** on a host with subagents, spawn `reviewer` with that
    brief, then judge its findings and verify any fixes it committed.
-3. **Without subagents (skills-only hosts):** hand the user the brief and
-   artifact to paste into a fresh chat with `/meridian-dev-workflow:review` and `/meridian-dev-workflow:dev-principles`.
+3. **Without subagents (skills-only hosts):** if this chat is already a fresh
+   review chat with only the brief and artifact, load `/meridian-dev-workflow:review` directly (it
+   pulls in `/meridian-dev-workflow:dev-principles`) and run the review here. Otherwise hand the user
+   the brief and artifact to paste into a fresh chat with `/meridian-dev-workflow:reviewer`.

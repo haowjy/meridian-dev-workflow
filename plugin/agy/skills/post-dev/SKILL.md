@@ -3,6 +3,7 @@ name: post-dev
 description: 'Run when implementation is done, before the PR is ready for review: catches what would otherwise ship missing (PR body, changelog, review sign-off, deferred work, knowledge capture, cleanup).'
 metadata:
   type: checkpoint
+disable-slash-command: true
 ---
 
 # Post-Dev Checkpoint

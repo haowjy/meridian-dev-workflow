@@ -3,6 +3,7 @@ name: review-alignment
 description: Load when one artifact must faithfully match another (plan vs design, code vs spec, output vs intent) and the check needs to be systematic, not a skim.
 metadata:
   type: reference
+user-invocable: false
 ---
 
 # Review Alignment

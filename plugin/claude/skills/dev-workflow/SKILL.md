@@ -3,12 +3,15 @@ name: dev-workflow
 description: 'Load for the lifecycle of a code change, from the plan to the merged PR: keep going and when to stop, verify, failing tests, review rounds, merges and rebases, early knowledge capture, commits, the PR, and branch cleanup.'
 metadata:
   type: reference
+user-invocable: false
 ---
+Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:explore-and-engage.
 
 # Dev Workflow
 
-Where a named agent isn't available, do its job yourself in a separate pass
-with the skills it loads.
+Where a named agent isn't available, do its job yourself in a separate pass:
+`/meridian-dev-workflow:review` for `reviewer`, `/meridian-dev-workflow:probe` for `prober`, `/meridian-dev-workflow:diagnose` for
+`investigator`.
 
 ## Plan
 

@@ -1,15 +1,19 @@
 ---
 name: solo-dev
-description: 'Load when you implement and verify a change yourself, in one session, instead of delegating it: what you do yourself and what still goes to a spawn.'
+description: Implement and verify a change yourself in one session instead of delegating to coders, carrying it through to a verified PR while still spawning independent review, probing, and exploration.
 metadata:
-  type: reference
+  type: mode-shift
 ---
+Load these skills before starting, unless they are already in your context: /code, /dev-workflow, /qi-maintenance.
 
 # Solo Dev
 
-Write the production code yourself, following `/code`.
+Implement and verify the change yourself following `/code`, and carry it to a
+PR per `/dev-workflow`.
 
 Spawn what needs a context of its own: the work `/dev-workflow` staffs
-(review, probe, merges, knowledge capture), an investigation, exploration
-that would fill your context, and disposable alternatives built in
-parallel for comparison.
+(review, probe, merges via `routine-coder`, knowledge capture), an
+investigation (`investigator`), exploration that would fill your context
+(`explorer`), and disposable alternatives built in parallel for comparison.
+
+Report: what changed, how you verified it, review findings, PR link.

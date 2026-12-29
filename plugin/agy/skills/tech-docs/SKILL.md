@@ -3,6 +3,7 @@ name: tech-docs
 description: Use when writing design documents. Architecture specs, behavioral specs, component docs, feasibility reports.
 metadata:
   type: reference
+disable-slash-command: true
 ---
 
 # Tech Docs

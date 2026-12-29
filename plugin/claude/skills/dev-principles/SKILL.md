@@ -3,6 +3,7 @@ name: dev-principles
 description: 'Load when implementing, reviewing, refactoring, or designing code: the engineering values every code decision is judged against.'
 metadata:
   type: principle
+user-invocable: false
 ---
 
 # Dev Principles

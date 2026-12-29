@@ -1,9 +1,12 @@
 ---
 name: review
-description: 'Use when reviewing code, designs, or plans: review the code as it stands, check standards and design alignment, report constructive findings with severity.'
+description: 'Review method for the `reviewer` agent, or for `/reviewer` in a fresh chat without subagents: review code, designs, or plans as they stand, check standards and design alignment, and report constructive findings with severity.'
 metadata:
   type: reference
+disable-slash-command: true
 ---
+Load these skills before starting, unless they are already in your context: /dev-principles.
+
 # Review
 
 Find what would hurt the people who use this change and the people who next

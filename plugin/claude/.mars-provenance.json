@@ -3,12 +3,12 @@
   "package": "meridian-dev-workflow",
   "packages": {
     "meridian-base": {
-      "version": "0.35.29",
+      "version": "0.35.30",
       "repository": "https://github.com/haowjy/meridian-base",
-      "commit": "b553ff2186f419ddc4df8333d1518837f622a1c5"
+      "commit": "e59c4e427d0414f5acf63d5aab1fc81fb0152f9d"
     },
     "meridian-dev-workflow": {
-      "version": "0.38.24",
+      "version": "0.39.0",
       "repository": "https://github.com/haowjy/meridian-dev-workflow"
     },
     "openui-dashboard": {
@@ -51,6 +51,7 @@
     "skills/cold-reader-skill": "meridian-base",
     "skills/correct": "meridian-base",
     "skills/design-craft": "meridian-dev-workflow",
+    "skills/design-lead": "meridian-dev-workflow",
     "skills/dev-principles": "meridian-dev-workflow",
     "skills/dev-workflow": "meridian-dev-workflow",
     "skills/diagnose": "meridian-dev-workflow",
@@ -77,11 +78,11 @@
     "skills/probe": "meridian-dev-workflow",
     "skills/prober": "meridian-dev-workflow",
     "skills/product-demo": "meridian-dev-workflow",
+    "skills/product-lead": "meridian-dev-workflow",
     "skills/qi-layer": "meridian-base",
     "skills/qi-maintenance": "meridian-base",
     "skills/research-web": "meridian-base",
     "skills/retro": "meridian-dev-workflow",
-    "skills/retro-skill": "meridian-dev-workflow",
     "skills/review": "meridian-dev-workflow",
     "skills/review-alignment": "meridian-dev-workflow",
     "skills/reviewer": "meridian-dev-workflow",
@@ -94,9 +95,11 @@
     "skills/structure-rethink": "meridian-dev-workflow",
     "skills/swarm": "meridian-base",
     "skills/tech-docs": "meridian-dev-workflow",
+    "skills/tech-lead": "meridian-dev-workflow",
     "skills/test-architecture": "meridian-dev-workflow",
     "skills/testing": "meridian-dev-workflow",
     "skills/ui-implementation": "meridian-dev-workflow",
+    "skills/ux-lead": "meridian-dev-workflow",
     "skills/ux-references": "meridian-dev-workflow",
     "skills/uxdev": "meridian-dev-workflow",
     "skills/web-researcher": "meridian-base",

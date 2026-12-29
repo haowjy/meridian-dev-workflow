@@ -3,6 +3,7 @@ name: ui-implementation
 description: Load when turning a settled visual direction (mockups, a spec, screenshots) into production UI, so the result matches the design and every state renders, not only the one in the mockup.
 metadata:
   type: mode-shift
+user-invocable: false
 ---
 
 # UI Implementation

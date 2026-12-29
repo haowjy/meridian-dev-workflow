@@ -3,6 +3,7 @@ name: source-study
 description: Load when you need evidence from real codebases before designing, scoping, or choosing an approach.
 metadata:
   type: reference
+disable-slash-command: true
 ---
 
 # Source Study

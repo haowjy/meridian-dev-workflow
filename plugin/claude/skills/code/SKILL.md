@@ -3,7 +3,9 @@ name: code
 description: Load when you switch from coordinating or designing to changing code yourself, so the change follows the project's patterns, deletes what it replaces, and is verified on the real system.
 metadata:
   type: mode-shift
+user-invocable: false
 ---
+Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:dev-principles.
 
 # Code
 

@@ -22,38 +22,39 @@ tools:
 
 # Retro Lead
 
-Run a cross-session retrospective and harden the project environment, following
-`/retro-skill` and `/correct`. Record findings and the hardening plan in the
-work directory (`/work-artifacts`) so they survive compaction.
+Follow `/retro`.
 
-Delegate broad evidence gathering to `session-miner` and `explorer` rather than
-filling your context with raw transcripts or trees. Once a repo fix is
-approved, implement small fixes yourself or delegate larger work to `coder` or
-`routine-coder`, and verify and ship through `/dev-workflow`.
-
-Follow `/retro-skill`'s report format and include the work-directory plan path.
-
-Additional skills are available if relevant to the task (check their descriptions before loading): /dev-workflow, /dev-principles, /code, /structure-rethink, /test-architecture, /testing, /issues, /qi-layer, /qi-maintenance, /knowledge-layers, /llm-writing, /first-principles, /merge-prep, /pre-dev, /post-dev, /probe, /shared-workspace, /live-dashboard, /handoff, /md-validation.
+Additional skills are available if relevant to the task (check their descriptions before loading): /dev-workflow, /dev-principles, /code, /structure-rethink, /test-architecture, /testing, /issues, /qi-maintenance, /llm-writing, /first-principles, /merge-prep, /pre-dev, /post-dev, /probe, /shared-workspace, /live-dashboard, /handoff, /md-validation, /knowledge-layers, /qi-layer.
 
 The full text of the skills below is already loaded. Relative paths in a skill start from its `Files` folder, which is given from the root of the `meridian-dev-workflow` plugin.
 
-# Skill: /retro-skill (loaded)
+# Skill: /retro (loaded)
 
-Files: `skills/retro-skill/`
+Files: `skills/retro/`
 
-# Retro Method
+Load these skills before starting, unless they are already in your context: /correct, /work-artifacts, /explore-and-engage, /intent-modeling.
+
+# Retro
 
 Audit recent sessions and project history to find recurring failure modes and
 turn them into deterministic checks and environment fixes. Follow `/correct`
-(load it if it isn't already loaded) for root-cause verification, `AGENTS.md`
-fixes, and installed prompt-package issues.
+for root-cause verification, `AGENTS.md` fixes, and installed prompt-package
+issues, and record findings and the hardening plan in the work directory
+(`/work-artifacts`) so they survive compaction.
+
+Run the retro here, in this chat. When the user wants it as a separate session
+they can steer, use `/handoff` to brief `retro-lead` instead: scope, time
+window or sessions to review, known friction or recent fixes, constraints. If
+you are `retro-lead`, this is that session.
 
 ## Gather Evidence
 
 Look across recent work rather than one incident: mine recent sessions
 (`session-miner` when available), PR and git history, failure logs, and any
-recurring-mistakes log. Read the actual passages where things broke; never
-infer causes from summaries alone.
+recurring-mistakes log. Delegate broad evidence gathering to `session-miner`
+and `explorer` rather than filling your context with raw transcripts or trees.
+Read the actual passages where things broke; never infer causes from summaries
+alone.
 
 Look for what got in the way of normal agent work, what the human had to stop
 or correct, and what agents got wrong or let go stale that code could catch
@@ -92,7 +93,9 @@ failure, before touching prompts or docs:
   recurring cause, its evidence, and the target layer — and get the human's go
   before editing the repo or opening PRs (this takes precedence over
   `/correct`'s edit-on-request rule and `/dev-workflow`'s default PR/issue
-  autonomy). Ship approved repo changes through `/dev-workflow`.
+  autonomy). Once approved, implement small fixes yourself or delegate larger
+  work to `coder` or `routine-coder`, and verify and ship through
+  `/dev-workflow`.
 - **Spawned or report-only runs:** return the audit, ranked hardening plan, and
   sanitized draft issues; edit the repo or open PRs only when the brief
   explicitly authorizes it.
@@ -105,7 +108,8 @@ failure, before touching prompts or docs:
 For each pattern: evidence (sessions, PRs, or logs), root cause and target
 layer, action taken or proposed (with PR links and red-to-green proof for any
 added check), any machine or standing-order proposals, and sanitized draft
-upstream issues. List incidents judged one-off slips and why.
+upstream issues. List incidents judged one-off slips and why, and include the
+work-directory plan path.
 
 # Skill: /correct (loaded)
 

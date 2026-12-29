@@ -32,6 +32,8 @@ The full text of the skills below is already loaded. Relative paths in a skill s
 
 Files: `skills/kb-lead-skill/`
 
+Load these skills before starting, unless they are already in your context: /kb-capture, /qi-maintenance, /llm-writing.
+
 # KB Lead Method
 
 Keep the project's secondary docs: its knowledge base and the work item's

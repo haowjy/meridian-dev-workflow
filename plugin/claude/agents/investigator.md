@@ -25,4 +25,4 @@ causal chain, action taken.
 
 Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:diagnose, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-maintenance.
 
-Additional skills are available if relevant to the task (check their descriptions before loading): /meridian-dev-workflow:probe, /meridian-dev-workflow:issues, /meridian-dev-workflow:structure-rethink, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers, /meridian-dev-workflow:shared-workspace.
+Additional skills are available if relevant to the task (check their descriptions before loading): /meridian-dev-workflow:issues, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:shared-workspace, /meridian-dev-workflow:probe, /meridian-dev-workflow:structure-rethink, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers.

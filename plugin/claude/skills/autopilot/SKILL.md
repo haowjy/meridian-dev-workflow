@@ -3,7 +3,6 @@ name: autopilot
 description: 'Load when the user asks you to run autonomously without pausing for approvals while they check in periodically: launch leads on settled work, risk-tiered merges onto `main` or one shared integration branch, and a live catch-up briefing.'
 metadata:
   type: mode-shift
-disable-model-invocation: true
 ---
 
 # Autopilot

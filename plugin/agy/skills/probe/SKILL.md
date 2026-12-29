@@ -1,8 +1,9 @@
 ---
 name: probe
-description: 'Load when you need to know what the system actually does: run it, exercise workflows, reproduce bugs. Reading code and passing tests don''t show that.'
+description: 'Runtime-check method for the `prober` agent, for `/prober` without subagents, or for checking your own change: run the real system, exercise workflows, reproduce bugs. For independent evidence, spawn `prober`.'
 metadata:
   type: mode-shift
+disable-slash-command: true
 ---
 
 # Probe

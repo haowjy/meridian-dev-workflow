@@ -4,10 +4,10 @@ description: Spawn for directed implementation where the brief settles the appro
 model: sonnet
 skills:
 - meridian-dev-workflow:code
-- meridian-dev-workflow:dev-principles
 - meridian-dev-workflow:testing
 - meridian-dev-workflow:work-artifacts
 - meridian-dev-workflow:qi-maintenance
+- meridian-dev-workflow:dev-principles
 disallowedTools:
 - Workflow
 - AskUserQuestion
@@ -24,6 +24,6 @@ conventions require; where they put it in the PR body, write the proposed entry
 in your report. Do not push. Your lead integrates your branch, except a merge
 your brief assigns you.
 
-Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:code, /meridian-dev-workflow:dev-principles, /meridian-dev-workflow:testing, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-maintenance.
+Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:code, /meridian-dev-workflow:testing, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-maintenance, /meridian-dev-workflow:dev-principles.
 
-Additional skills are available if relevant to the task (check their descriptions before loading): /meridian-dev-workflow:merge-prep, /meridian-dev-workflow:ui-implementation, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:issues, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers, /meridian-dev-workflow:shared-workspace.
+Additional skills are available if relevant to the task (check their descriptions before loading): /meridian-dev-workflow:merge-prep, /meridian-dev-workflow:ui-implementation, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:issues, /meridian-dev-workflow:llm-writing, /meridian-dev-workflow:shared-workspace, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:knowledge-layers.
