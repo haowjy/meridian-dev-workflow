@@ -35,22 +35,20 @@ guards a costly invariant cheaply; name one-off bad runs and leave them alone
 ## Harden Deterministically
 
 Choose the strongest deterministic fix that prevents the whole class of
-failure, before touching prompts or tests:
+failure, before touching prompts or docs:
 
 1. **Fix the environment or design:** change tooling, defaults, types, or code
    structure so normal work succeeds cleanly and the wrong path stops working.
    When fixes or guards keep piling up on one area, run `/structure-rethink`.
-2. **Add or tighten deterministic checks:** lints, drift checks, or formal
-   verification (such as Quint or TLA+ for state invariants) — check existing
-   gates first so you extend or fix a gap instead of adding a duplicate. Prove
-   every new or changed check fails on a real past mistake (or a minimal
-   reproduction of it) and passes on the fixed tree, with an error message
-   naming what to use or update instead.
-3. **Cut weak tests instead of adding unit tests:** don't answer recurring
-   mistakes by piling on brittle unit tests (`/testing`). When slow, flaky, or
-   implementation-pinned tests are part of the friction, prune them with
-   `/test-architecture`.
-4. **Fix prompts or docs last — via `/correct`:** prefer deleting stale,
+2. **Add, tighten, or remove deterministic checks and tests:** lints, drift
+   checks, formal verification (such as Quint or TLA+ for state invariants),
+   and tests — check existing gates first so you extend or fix a gap instead of
+   adding a duplicate, and prove every new or changed check fails on a real
+   past mistake (or a minimal reproduction of it) and passes on the fixed tree,
+   with an error message naming what to use or update instead. Prefer pruning
+   slow, flaky, or implementation-pinned tests (`/test-architecture`) over
+   piling on brittle unit tests (`/testing`).
+3. **Fix prompts or docs last — via `/correct`:** prefer deleting stale,
    conflicting, or over-prescriptive rules over adding new ones, and handle
    installed prompt-package faults and upstream issues through `/correct`.
 
