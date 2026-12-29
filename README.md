@@ -166,6 +166,8 @@ facts), `session-miner` (past decisions), `kb-lead` (knowledge capture and doc s
 | `merge-prep` | Understanding both sides' intent before merging or rebasing |
 | `issues` | Routing deferred work to `.context/` or GitHub issues |
 | `live-dashboard` | Live OpenUI dashboard for current state, pending decisions, and drill-down links (from `openui-dashboard`) |
+| `autopilot` | Autonomous mode while the user checks in periodically: settled-work lead launches, context-aware session wake/handoff, risk-tiered merges onto `main` or one shared integration branch, and a live catch-up briefing |
+| `im-going-to-sleep` | Overnight autonomous mode: tighter guardrails routing broader work onto one shared integration branch, keeping high-risk or unsettled work off `main`, and leaving a verified morning briefing |
 
 **Engineering**
 
