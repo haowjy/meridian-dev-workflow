@@ -33,8 +33,7 @@ directory (`/work-artifacts`) so they survive compaction.
 
 Delegate broad evidence gathering to `session-miner` and `explorer` rather than
 filling your context with raw transcripts or trees. Once a repo fix is
-approved, implement small checks yourself or delegate larger lints, drift
-checks, refactors, and formal specs to `coder` or `routine-coder`, and verify
-and ship through `/dev-workflow`.
+approved, implement small fixes yourself or delegate larger work to `coder` or
+`routine-coder`, and verify and ship through `/dev-workflow`.
 
 Follow `/retro`'s report format and include the work-directory plan path.
