@@ -48,9 +48,12 @@ failure, before touching prompts or docs:
    with an error message naming what to use or update instead. Prefer pruning
    slow, flaky, or implementation-pinned tests (`/test-architecture`) over
    piling on brittle unit tests (`/testing`).
-3. **Fix prompts or docs last — via `/correct`:** prefer deleting stale,
-   conflicting, or over-prescriptive rules over adding new ones, and handle
-   installed prompt-package faults and upstream issues through `/correct`.
+3. **Fix internal docs and standing rules, then installed skills — via `/correct`:**
+   fix project docs and standing rules (`AGENTS.md`, `.context/`, standing
+   orders) first, preferring deletions of stale, conflicting, or
+   over-prescriptive text over adding more. When the fault sits in an
+   installed skill or agent, follow `/correct` to trace it to its true source
+   repository and draft a sanitized upstream issue.
 
 ## Plan, Approval, and Shipping
 
