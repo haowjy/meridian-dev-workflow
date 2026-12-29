@@ -13,7 +13,7 @@ subagents: [explorer, coder, routine-coder, reviewer, prober, investigator, web-
 effort: medium
 skills:
   load: [dev-workflow, work-artifacts, qi-maintenance, explore-and-engage, intent-modeling]
-  available: [llm-writing, first-principles, brainstorm, grill, correct, swarm, dev-principles, testing, shared-dao, shared-workspace, pre-dev, uxdev, code, handoff, architecture, diagnose, agent-browser, review, structure-rethink, test-architecture, post-dev, issues, zoom-out, qi-layer, knowledge-layers, live-dashboard, sleep-protocol]
+  available: [llm-writing, first-principles, brainstorm, grill, correct, swarm, dev-principles, testing, shared-dao, shared-workspace, pre-dev, uxdev, code, handoff, architecture, diagnose, agent-browser, review, structure-rethink, test-architecture, post-dev, merge-prep, issues, zoom-out, qi-layer, knowledge-layers, live-dashboard, autopilot, im-going-to-sleep]
 tools:
   bash: allow
   write: allow
