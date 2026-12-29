@@ -4,6 +4,16 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+### Added
+
+- `/autopilot` and `/im-going-to-sleep` user-invoked skills for autonomous check-in and overnight runs — settled-work lead launches, context-aware session wake vs. fresh handoff, risk-tiered merges onto `main` or one shared integration branch with an up-to-date PR body, and a live briefing. ([#19](https://github.com/haowjy/meridian-dev-workflow/pull/19))
+- `retro-lead` agent and `/retro` skill for periodic coding retrospectives that turn recurring agent friction, human pushback, and drift into deterministic environment fixes, lints, drift checks, and formal verification instead of unit-test or prompt bloat. ([#20](https://github.com/haowjy/meridian-dev-workflow/pull/20))
+
+### Changed
+
+- added `merge-prep` to `tech-lead` and `solo-dev` available skills so owning leads can resolve integration-branch merge conflicts directly. ([#19](https://github.com/haowjy/meridian-dev-workflow/pull/19))
+- The plugin bundles [meridian-base 0.35.29](https://github.com/haowjy/meridian-base/blob/v0.35.29/CHANGELOG.md), up from 0.35.26.
+
 ## [0.38.23] - 2026-12-28
 
 - Add optional user-facing launcher skills `/reviewer`, `/prober`, and `/investigator` (`model-invocable: false`, `mode-shift`) for slash-command dispatch.
