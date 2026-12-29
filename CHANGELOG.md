@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.38.24] - 2026-12-29
+
 ### Added
 
 - `/autopilot` and `/im-going-to-sleep` user-invoked skills for autonomous check-in and overnight runs — settled-work lead launches, context-aware session wake vs. fresh handoff, risk-tiered merges onto `main` or one shared integration branch with an up-to-date PR body, and a live briefing. ([#19](https://github.com/haowjy/meridian-dev-workflow/pull/19))

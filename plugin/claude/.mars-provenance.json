@@ -3,12 +3,12 @@
   "package": "meridian-dev-workflow",
   "packages": {
     "meridian-base": {
-      "version": "0.35.26",
+      "version": "0.35.29",
       "repository": "https://github.com/haowjy/meridian-base",
-      "commit": "17f7a22ba07fd11a2b8a86f66dc6df5687af81e9"
+      "commit": "b553ff2186f419ddc4df8333d1518837f622a1c5"
     },
     "meridian-dev-workflow": {
-      "version": "0.38.23",
+      "version": "0.38.24",
       "repository": "https://github.com/haowjy/meridian-dev-workflow"
     },
     "openui-dashboard": {
@@ -28,6 +28,7 @@
     "agents/mockup-dev": "meridian-dev-workflow",
     "agents/prober": "meridian-dev-workflow",
     "agents/product-lead": "meridian-dev-workflow",
+    "agents/retro-lead": "meridian-dev-workflow",
     "agents/reviewer": "meridian-dev-workflow",
     "agents/routine-coder": "meridian-dev-workflow",
     "agents/session-miner": "meridian-base",
@@ -43,6 +44,7 @@
     "skills/architecture": "meridian-dev-workflow",
     "skills/architecture-map": "meridian-dev-workflow",
     "skills/atlas": "meridian-base",
+    "skills/autopilot": "meridian-dev-workflow",
     "skills/brainstorm": "meridian-base",
     "skills/code": "meridian-dev-workflow",
     "skills/cold-reader": "meridian-base",
@@ -57,6 +59,7 @@
     "skills/first-principles": "meridian-base",
     "skills/grill": "meridian-base",
     "skills/handoff": "meridian-base",
+    "skills/im-going-to-sleep": "meridian-dev-workflow",
     "skills/information-architecture": "meridian-dev-workflow",
     "skills/intent-modeling": "meridian-base",
     "skills/investigator": "meridian-dev-workflow",
@@ -77,6 +80,8 @@
     "skills/qi-layer": "meridian-base",
     "skills/qi-maintenance": "meridian-base",
     "skills/research-web": "meridian-base",
+    "skills/retro": "meridian-dev-workflow",
+    "skills/retro-skill": "meridian-dev-workflow",
     "skills/review": "meridian-dev-workflow",
     "skills/review-alignment": "meridian-dev-workflow",
     "skills/reviewer": "meridian-dev-workflow",

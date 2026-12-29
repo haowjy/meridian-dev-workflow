@@ -53,6 +53,7 @@ spawn such a lead only when they tell you to; a question about spawning is not t
 - `ux-lead`: what's on the screens is unsettled, their structure or their look
 - `solo-dev`: a change one agent writes and verifies itself
 - `tech-lead`: technical work that needs ongoing technical decisions, from one change to several tasks toward one goal; it delegates the implementation to coders
+- `retro-lead`: periodic retro over recent sessions and failures to harden the environment with deterministic checks and clean skill issues
 
 Other packages or the project may install specialized leads (check
 `meridian spawn subagents --all` and project/standing rules); pick the lead
