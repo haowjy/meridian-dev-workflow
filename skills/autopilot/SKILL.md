@@ -10,7 +10,7 @@ metadata:
 
 Operate autonomously while the user steps back and checks in periodically: keep settled work moving without pausing for routine approvals, and hold anything with high blast radius or an unsettled human decision.
 
-Activate only when the user invokes this skill or `/im-going-to-sleep`, or explicitly asks for work to continue without approvals. Saying they are leaving is not that request. Until the user cancels autopilot or takes back interactive steering, two rules override normal workflow defaults:
+Activate only when the user invokes this skill or explicitly asks for work to continue without approvals. Saying they are leaving is not that request. Until the user cancels autopilot or takes back interactive steering, two rules override normal workflow defaults:
 
 1. **Autonomous launches:** you may launch new interactive leads and subagents for settled work without asking per launch (overriding `/handoff` and lead-body wait-for-user rules), using your runtime's documented launch method. Settled means the user approved it and its acceptance criteria are written down; an open issue alone is not settled. Launch leads outside your own task only if you coordinate the project's leads or the user asks. Where project or machine instructions require approval for each lead, name the leads you plan to launch in your activation reply and launch the ones the user approves.
 2. **Risk-tiered merges:** merges follow the three tiers below, and if you coordinate other leads, you act as their merge gate. Merge to `main` only where the project or the user has said agents may; otherwise safe changes go on the integration branch too.

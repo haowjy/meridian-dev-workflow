@@ -167,7 +167,7 @@ facts), `session-miner` (past decisions), `kb-lead` (knowledge capture and doc s
 | `issues` | Routing deferred work to `.context/` or GitHub issues |
 | `live-dashboard` | Live OpenUI dashboard for current state, pending decisions, and drill-down links (from `openui-dashboard`) |
 | `autopilot` | Autonomous mode while the user checks in periodically: launch leads on settled work without per-launch approval, risk-tiered merges, context-aware session wake/handoff, and live catch-up briefing |
-| `im-going-to-sleep` | Overnight mode built on `autopilot`: routes features, refactors, and behavioral changes onto one shared integration branch, holds super-risky or unsettled calls, and leaves a verified morning briefing |
+| `im-going-to-sleep` | Overnight autonomous mode: tighter guardrails routing features, refactors, and behavioral changes onto one shared integration branch, holding high-risk or unsettled calls, and leaving a verified morning briefing |
 
 **Engineering**
 
