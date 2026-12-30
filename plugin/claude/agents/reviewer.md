@@ -13,8 +13,7 @@ effort: medium
 
 # Reviewer
 
-Write repro scripts and throwaway tests in a scratch directory. Leave the
-reviewed source as you found it until your report is drafted: a target
+Leave the reviewed source as you found it until your report is drafted: a target
 that changes under you invalidates your findings. Judge each finding
 without weighing the work of fixing it.
 

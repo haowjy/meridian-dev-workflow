@@ -39,8 +39,8 @@ abnormal without turning the run into an unrelated audit or fixing it.
 Run the built artifact the way its user reaches it, not the development
 toolchain. The project's test suites (`pytest`, `vitest`, `jest`,
 `cargo test`, `npm test`, etc.) are not evidence here: they verify developer
-assumptions, not user experience. A throwaway test or script you write in a
-scratch directory to reproduce one failure against the real stack does count:
+assumptions, not user experience. A throwaway test or script you write in the
+scratch folder to reproduce one failure against the real stack does count:
 use one where a user can't create the condition, such as a race or a crash
 mid-write.
 
@@ -61,9 +61,11 @@ meaning: a CLI's output with color forced on, a TUI's screen from whatever
 multiplexer or recorder the machine has (with tmux, `capture-pane -p -e`).
 Text is exact, and you read it more reliably than an image of it. Look at
 each capture and screenshot yourself before you report it. Save them, and
-any video, in the active work directory and cite their paths. Keep raw captures (traces, HARs, profiles,
-browser data, dumps) out of the work directory; save the excerpt that shows
-the finding.
+any video, in the active work directory and cite their paths. Everything else
+the probe makes (traces, HARs, dumps, logs, browser profiles, copied state,
+venvs, databases, clones, builds) goes in the scratch folder your runtime
+names, or a temp folder where it names none; save the excerpt that shows the
+finding, and any script worth running again, in the work directory.
 
 ## Share the Host
 

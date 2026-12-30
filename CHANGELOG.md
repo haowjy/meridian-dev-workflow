@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.41.2] - 2026-12-30
+
 ### Changed
 
 - `post-dev` now removes temp dirs only after `sweeper` has reported, and `dev-workflow`'s `ship.md` checks scratch folders alongside the work directory for completed research before closing a work item. ([#26](https://github.com/haowjy/meridian-dev-workflow/pull/26))

@@ -51,7 +51,8 @@ app rather than memory or old blog posts.
   yourself before reporting, and return exact capture paths; do not report
   visual findings from memory or text alone. Where markup, DOM structure, or
   layout mechanics matter, save raw HTML/DOM dumps or computed styles in the
-  work directory (keep raw dumps out of the shared reference library). Pair
+  scratch folder your runtime names (a temp folder where it names none) and
+  quote the part that matters in your notes. Pair
   live inspection with docs and changelogs for behavior the UI does not expose,
   and note any open-source repo whose code matters for the caller.
 - **Login walls and safety:** for apps behind a login, follow `/agent-browser`

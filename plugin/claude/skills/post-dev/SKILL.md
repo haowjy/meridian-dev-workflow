@@ -36,4 +36,4 @@ Run this when implementation is done, before the PR is ready for review.
 - **Cleanup.** No dead code, debug artifacts or stale files. Tests are
   kept or deleted as `/meridian-dev-workflow:testing` Which Tests Stay says. Dev stacks, browsers, scratch
   worktrees and temp dirs you or your spawns started are stopped and
-  removed, unless the human asked to keep one.
+  removed once `sweeper` has reported, unless the human asked to keep one.
