@@ -51,9 +51,9 @@ what it buys, is a finding.
 ## Run It
 
 Find out whether the code works by running it (`/probe`): the command,
-the endpoint, a throwaway test against the real stack, written in a scratch
-directory; for a plan, what tests its assumptions about the existing
-system. Go after how it fails, not how it succeeds: boundaries, ordering,
+the endpoint, or a throwaway repro script or test written in the scratch
+folder your runtime names (a temp folder where it names none); for a plan,
+what tests its assumptions about the existing system. Go after how it fails, not how it succeeds: boundaries, ordering,
 partial failure, bad input, an assumption nothing enforces. Then use it as
 its user would.
 
