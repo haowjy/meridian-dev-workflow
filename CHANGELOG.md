@@ -4,6 +4,12 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+### Changed
+
+- `product-lead` now treats reported bugs, friction, and rough edges as evidence of a shared underlying cause, holding them together until agreeing on the split with the user instead of kicking off work on each symptom. ([#24](https://github.com/haowjy/meridian-dev-workflow/pull/24))
+- `product-lead` now hands off build, investigation, and fix tracks via `/handoff` rather than spawning implementers unprompted, keeping spawning rare (research, `sweeper`, bounded `subagent`, unsteered `design-lead`/`retro-lead` reports, and explicit user requests). ([#24](https://github.com/haowjy/meridian-dev-workflow/pull/24))
+- `dev-workflow` leads (`tech-lead`, `solo-dev`, `ux-lead`) now look for the shared underlying design flaw — and sibling issues with the same cause — when several problems appear in one area before fixing symptoms one by one. ([#24](https://github.com/haowjy/meridian-dev-workflow/pull/24))
+
 ## [0.41.0] - 2026-12-30
 
 ### Changed
