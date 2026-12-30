@@ -7,7 +7,7 @@ description: >
   reference library. Not for changes inside an existing pattern.
 model-invocable: false
 skills:
-  available: [first-principles, agent-browser, research-web]
+  available: [prior-art-research, first-principles, agent-browser, research-web]
 metadata:
   type: mode-shift
 ---
@@ -25,20 +25,22 @@ and spawn a `browser` for that app again once they've signed in:
 
 1. **Check and refresh existing knowledge first.** Read the project's reference
    library (its `AGENTS.md` names it; if there is none, start one and link it
-   there), project KB, and any existing reference checkouts. Pull the latest on
-   relevant existing checkouts and restudy stale entries instead of trusting
-   old snapshots.
-2. **Map the field broadly.** List maintained shipped apps and open-source
-   projects that solve the job, not only the ones the human named.
+   there), project KB, and any existing reference checkouts. Refresh relevant
+   checkouts and restudy stale entries instead of trusting old snapshots.
+2. **Map the field broadly — and search.** Search for maintained shipped apps
+   and open-source projects that solve the job (`web-researcher` or web
+   search), not only what you remember or what the human named.
 3. **Gather primary evidence in parallel across whichever surfaces apply:**
-   - **Live apps and UX:** open `resources/live-apps.md`. Spawn one `browser`
-     per app, but give all apps that need the shared signed-in profile to a
-     single `browser` (else use `/agent-browser`).
-   - **Open-source codebases:** open `resources/source-code.md`. Spawn
-     `source-researcher` (or clone directly at `--depth 5` and spawn an
-     `explorer` per large repo).
-   - **Docs, changelogs, and write-ups:** spawn `web-researcher` (else
-     `/research-web`), especially for closed-source apps or login-walled flows.
+   - **Live apps and UX:** spawn one `browser` per app, but give all apps that
+     need the shared signed-in profile to a single `browser`. Tell each which
+     apps to study and where to save captures and notes.
+   - **Open-source codebases:** spawn `source-researcher` with the problem,
+     candidate repos, and output path.
+   - **Docs, changelogs, and write-ups:** spawn `web-researcher`, especially
+     for closed-source apps or login-walled flows.
+   - **Without subagents (skills-only hosts):** load `/prior-art-research`
+     directly in this chat (with `/agent-browser` and `/research-web` as
+     needed) and run the relevant surfaces yourself.
 4. **Synthesize through `/first-principles`.** Save reusable, product-neutral
    findings in the reference library by topic (dated, sourced, commit-cited
    where code was read, with clean stills and animations in its `media/`

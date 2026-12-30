@@ -28,7 +28,7 @@ first: `mockup-dev`, one spawn per direction with distinct briefs, in
 parallel. When the structure is open, settle the product's things and how
 they nest with the human first (`/information-architecture`) and pass them
 in every brief, so the directions differ in where things live and what each
-screen opens with, not in what the things are. Pass the reference study's findings in every `mockup-dev` brief; include open-source codebases (`/prior-art` `resources/source-code.md`) when
+screen opens with, not in what the things are. Pass the reference study's findings in every `mockup-dev` brief; spawn `source-researcher` when
 other codebases could inform the design.
 
 Do incremental changes and most refactors yourself with `/code` so your visual
