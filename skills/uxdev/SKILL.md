@@ -4,7 +4,7 @@ description: "Load when the work needs visual thinking about what the user sees,
 user-invocable: false
 model-invocable: false
 skills:
-  available: [design-craft, wireframe, information-architecture, ux-references, ui-implementation, agent-browser, intent-modeling]
+  available: [design-craft, wireframe, information-architecture, prior-art, ui-implementation, agent-browser, intent-modeling]
 metadata:
   type: mode-shift
 ---
@@ -15,7 +15,7 @@ Load `/design-craft` before proceeding.
 
 ## Learn Before Drawing
 
-Understand the existing design language: tokens, components, typography, spacing, and interaction patterns. Read a representative component or page. Additions inherit the established system by default; missing documentation is not permission to replace it. When the design also lives in a design tool you can reach, such as Figma through its MCP server, read its variables and component mappings too: they are the system the code should match. For a UI element or interaction pattern the project hasn't settled yet, load `/ux-references` before drawing — or reuse the reference findings already in your brief. Explore a new visual identity only when the brief calls for a new or replacement system.
+Understand the existing design language: tokens, components, typography, spacing, and interaction patterns. Read a representative component or page. Additions inherit the established system by default; missing documentation is not permission to replace it. When the design also lives in a design tool you can reach, such as Figma through its MCP server, read its variables and component mappings too: they are the system the code should match. For a UI element or interaction pattern the project hasn't settled yet, load `/prior-art` before drawing — or reuse the reference findings already in your brief. Explore a new visual identity only when the brief calls for a new or replacement system.
 
 ## Stay Close to Taste
 

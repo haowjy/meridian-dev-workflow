@@ -4,8 +4,8 @@ description: "Lead technical work that needs ongoing technical decisions, from o
 model-invocable: false
 skills:
   load: [dev-workflow, work-artifacts, qi-maintenance]
-  available: [llm-writing, first-principles, brainstorm, grill, correct, swarm, shared-dao, shared-workspace, uxdev, code, handoff, architecture, diagnose, agent-browser, test-architecture, zoom-out, live-dashboard]
-subagents: [explorer, coder, routine-coder, reviewer, prober, investigator, web-researcher, source-researcher, session-miner, kb-lead, cold-reader, design-lead, subagent]
+  available: [llm-writing, first-principles, brainstorm, grill, correct, swarm, shared-dao, shared-workspace, uxdev, code, handoff, architecture, prior-art, diagnose, agent-browser, test-architecture, zoom-out, live-dashboard]
+subagents: [explorer, coder, routine-coder, reviewer, prober, investigator, web-researcher, source-researcher, browser, session-miner, kb-lead, cold-reader, design-lead, subagent]
 metadata:
   type: mode-shift
 ---

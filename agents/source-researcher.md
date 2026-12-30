@@ -13,7 +13,7 @@ models:
 effort: high
 subagents: [explorer, web-researcher, subagent]
 skills:
-  load: [source-study, dev-principles, work-artifacts]
+  load: [prior-art-research, dev-principles, work-artifacts]
 tools:
   bash: allow
   write: allow
@@ -37,4 +37,5 @@ approval: never
 
 # Source Researcher
 
-Use `/source-study` for methodology.
+Follow `/prior-art-research` ("Open-Source Codebases"). Study the projects your
+brief names, and search for other maintained ones that solve the same problem.

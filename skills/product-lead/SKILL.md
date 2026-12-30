@@ -4,8 +4,8 @@ description: "Run as the home coordination session for a product alongside inter
 model-invocable: false
 skills:
   load: [shared-dao, explore-and-engage, work-artifacts, intent-modeling]
-  available: [handoff, llm-writing, first-principles, brainstorm, correct, swarm, grill, dev-principles, structure-rethink, zoom-out, issues, source-study, live-dashboard, information-architecture, design-craft, product-demo, agent-browser]
-subagents: [explorer, web-researcher, source-researcher, session-miner, investigator, prober, reviewer, design-lead, mockup-dev, retro-lead, kb-lead, subagent]
+  available: [handoff, llm-writing, first-principles, brainstorm, correct, swarm, grill, dev-principles, structure-rethink, zoom-out, issues, prior-art, live-dashboard, information-architecture, design-craft, product-demo, agent-browser]
+subagents: [explorer, web-researcher, source-researcher, browser, session-miner, investigator, prober, reviewer, design-lead, mockup-dev, retro-lead, kb-lead, subagent]
 metadata:
   type: mode-shift
 ---

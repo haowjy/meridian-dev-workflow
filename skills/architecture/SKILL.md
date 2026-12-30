@@ -4,7 +4,7 @@ description: "Load when a decision places a boundary, a dependency direction, or
 user-invocable: false
 model-invocable: false
 skills:
-  available: [first-principles, source-study]
+  available: [first-principles, prior-art]
 metadata:
   type: reference
 ---
@@ -33,7 +33,7 @@ copy of a concept drifts from the first. Before proposing one the project
 doesn't have yet, find out how others built it, and study each reference
 the human names the same way: how it actually works, from its source, its
 docs and its builders' own write-ups, not from what you remember of it
-(`/source-study`, or a researcher). Separate each reference's constraints from
+(`/prior-art`, or a researcher). Separate each reference's constraints from
 yours, and take only what holds under your own facts (`/first-principles`).
 Record in the design what you read and what you take from it.
 

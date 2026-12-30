@@ -199,13 +199,13 @@ facts), `session-miner` (past decisions), `kb-lead` (knowledge capture and doc s
 | `wireframe` | Drawing that structure as gray-box screens before styling: HTML and SVG kits, checked by script and screenshot |
 | `ui-implementation` | Turning a settled direction into production UI |
 | `design-craft` | Deliberate color, typography, layout, motion, and copy; AI-generated UI tells by surface |
-| `agent-browser` | Driving a live browser: snapshots, interaction, screenshots |
+| `agent-browser` | Driving a live browser: snapshots, interaction, screenshots, signed-in profile handoff |
 
 **Research and docs**
 
 | Skill | What it covers |
 |---|---|
-| `source-study` | Evidence from real codebases before designing |
+| `prior-art` | Studying real shipped predecessors before designing: live apps, shallow-cloned open-source codebases, docs, and the shared reference library |
 | `tech-docs` | Writing design documents |
 | `architecture-map` | A codebase's atlas: what runs, the code's layers, journeys, state machines and dependency rules, held to the code |
 

@@ -10,7 +10,7 @@ models:
   - sonnet
 effort: medium
 skills:
-  available: [agent-browser, ux-references, research-web, webfetch, websearch]
+  available: [agent-browser, prior-art-research, research-web, webfetch, websearch]
 tools:
   bash: allow
   write: allow
@@ -37,6 +37,6 @@ approval: never
 
 # Browser
 
-Drive the browser with `/agent-browser`, or `playwright-cli` if it can't run (`playwright-cli --help` names its skill). For a reference study, load `/ux-references` and study only the apps your brief names.
+Drive the browser with `/agent-browser`, or `playwright-cli` if it can't run (`playwright-cli --help` names its skill). For a reference study, load `/prior-art-research` ("Live Apps & UX Teardowns"), study only the apps your brief names, and save captures and notes where the brief says (else the work directory).
 
 Report what you found and where the artifacts are.
