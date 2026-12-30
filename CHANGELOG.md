@@ -4,6 +4,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+### Changed
+
+- The plugin bundles [meridian-base 0.35.31](https://github.com/haowjy/meridian-base/blob/v0.35.31/CHANGELOG.md), up from 0.35.30.
+
 ## [0.39.0] - 2026-12-29
 
 ### Added
