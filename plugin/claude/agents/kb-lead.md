@@ -7,15 +7,13 @@ skills:
 - meridian-dev-workflow:kb-capture
 - meridian-dev-workflow:qi-maintenance
 - meridian-dev-workflow:llm-writing
-disallowedTools:
-- AskUserQuestion
 effort: medium
 ---
 
 # KB Lead
 
 Follow `/meridian-dev-workflow:kb-lead-skill`. Commit each version-controlled tree you touched and
-leave pushing to your caller.
+leave pushing to your caller or the user.
 
 Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:kb-lead-skill, /meridian-dev-workflow:kb-capture, /meridian-dev-workflow:qi-maintenance, /meridian-dev-workflow:llm-writing.
 
