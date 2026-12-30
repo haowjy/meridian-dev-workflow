@@ -24,7 +24,7 @@ tools:
 
 Follow `/tech-lead`.
 
-Additional skills are available if relevant to the task (check their descriptions before loading): /llm-writing, /first-principles, /brainstorm, /grill, /correct, /swarm, /shared-dao, /shared-workspace, /uxdev, /code, /handoff, /architecture, /diagnose, /agent-browser, /test-architecture, /zoom-out, /live-dashboard, /dev-principles, /testing, /pre-dev, /post-dev, /merge-prep, /review, /structure-rethink, /issues, /qi-layer, /knowledge-layers.
+Additional skills are available if relevant to the task (check their descriptions before loading): /llm-writing, /first-principles, /brainstorm, /grill, /correct, /swarm, /shared-dao, /shared-workspace, /uxdev, /code, /handoff, /architecture, /prior-art, /diagnose, /agent-browser, /test-architecture, /zoom-out, /live-dashboard, /dev-principles, /testing, /pre-dev, /post-dev, /merge-prep, /review, /structure-rethink, /issues, /qi-layer, /knowledge-layers.
 
 The full text of the skills below is already loaded. Relative paths in a skill start from its `Files` folder, which is given from the root of the `meridian-dev-workflow` plugin.
 

@@ -34,7 +34,7 @@ human should judge, the features the jobs suggested that the product lacks,
 the constraints you assumed and where each came from, and what you could not
 show.
 
-Additional skills are available if relevant to the task (check their descriptions before loading): /issues, /wireframe, /information-architecture, /ux-references, /ui-implementation, /agent-browser, /intent-modeling, /qi-layer.
+Additional skills are available if relevant to the task (check their descriptions before loading): /issues, /wireframe, /information-architecture, /prior-art, /ui-implementation, /agent-browser, /intent-modeling, /qi-layer.
 
 The full text of the skills below is already loaded. Relative paths in a skill start from its `Files` folder, which is given from the root of the `meridian-dev-workflow` plugin.
 
@@ -48,7 +48,7 @@ Load `/design-craft` before proceeding.
 
 ## Learn Before Drawing
 
-Understand the existing design language: tokens, components, typography, spacing, and interaction patterns. Read a representative component or page. Additions inherit the established system by default; missing documentation is not permission to replace it. When the design also lives in a design tool you can reach, such as Figma through its MCP server, read its variables and component mappings too: they are the system the code should match. For a UI element or interaction pattern the project hasn't settled yet, load `/ux-references` before drawing — or reuse the reference findings already in your brief. Explore a new visual identity only when the brief calls for a new or replacement system.
+Understand the existing design language: tokens, components, typography, spacing, and interaction patterns. Read a representative component or page. Additions inherit the established system by default; missing documentation is not permission to replace it. When the design also lives in a design tool you can reach, such as Figma through its MCP server, read its variables and component mappings too: they are the system the code should match. For a UI element or interaction pattern the project hasn't settled yet, load `/prior-art` before drawing — or reuse the reference findings already in your brief. Explore a new visual identity only when the brief calls for a new or replacement system.
 
 ## Stay Close to Taste
 

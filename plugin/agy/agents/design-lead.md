@@ -24,7 +24,7 @@ tools:
 
 Follow `/design-lead`.
 
-Additional skills are available if relevant to the task (check their descriptions before loading): /llm-writing, /brainstorm, /grill, /correct, /swarm, /dev-workflow, /information-architecture, /wireframe, /architecture-map, /agent-browser, /design-craft, /dev-principles, /structure-rethink, /uxdev, /handoff, /tech-docs, /issues, /zoom-out, /live-dashboard, /md-validation, /first-principles, /source-study, /knowledge-layers, /qi-layer.
+Additional skills are available if relevant to the task (check their descriptions before loading): /llm-writing, /brainstorm, /grill, /correct, /swarm, /dev-workflow, /information-architecture, /wireframe, /architecture-map, /agent-browser, /design-craft, /dev-principles, /structure-rethink, /uxdev, /handoff, /tech-docs, /issues, /zoom-out, /live-dashboard, /md-validation, /first-principles, /prior-art, /knowledge-layers, /qi-layer.
 
 The full text of the skills below is already loaded. Relative paths in a skill start from its `Files` folder, which is given from the root of the `meridian-dev-workflow` plugin.
 
@@ -106,7 +106,7 @@ copy of a concept drifts from the first. Before proposing one the project
 doesn't have yet, find out how others built it, and study each reference
 the human names the same way: how it actually works, from its source, its
 docs and its builders' own write-ups, not from what you remember of it
-(`/source-study`, or a researcher). Separate each reference's constraints from
+(`/prior-art`, or a researcher). Separate each reference's constraints from
 yours, and take only what holds under your own facts (`/first-principles`).
 Record in the design what you read and what you take from it.
 

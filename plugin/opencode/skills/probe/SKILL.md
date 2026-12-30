@@ -54,7 +54,8 @@ observation or open question rather than a bug.
 
 When the result is visual (a web UI, a TUI, rendered output), screenshot
 what your report cites: the state that shows a finding, or a requirement
-met. Load `/meridian-dev-workflow:agent-browser` for web UIs. For a CLI or TUI, capture the
+met. Load `/meridian-dev-workflow:agent-browser` for web UIs, and record a short video of the main
+flow when verifying a web UI change or whenever motion or sequence matters. For a CLI or TUI, capture the
 terminal at those states as text, with color codes when color carries
 meaning: a CLI's output with color forced on, a TUI's screen from whatever
 multiplexer or recorder the machine has (with tmux, `capture-pane -p -e`).

@@ -24,7 +24,7 @@ tools:
 
 Follow `/product-lead`.
 
-Additional skills are available if relevant to the task (check their descriptions before loading): /handoff, /llm-writing, /first-principles, /brainstorm, /correct, /swarm, /grill, /dev-principles, /structure-rethink, /zoom-out, /issues, /source-study, /live-dashboard, /information-architecture, /design-craft, /product-demo, /agent-browser, /knowledge-layers, /qi-layer.
+Additional skills are available if relevant to the task (check their descriptions before loading): /handoff, /llm-writing, /first-principles, /brainstorm, /correct, /swarm, /grill, /dev-principles, /structure-rethink, /zoom-out, /issues, /prior-art, /live-dashboard, /information-architecture, /design-craft, /product-demo, /agent-browser, /knowledge-layers, /qi-layer.
 
 The full text of the skills below is already loaded. Relative paths in a skill start from its `Files` folder, which is given from the root of the `meridian-dev-workflow` plugin.
 

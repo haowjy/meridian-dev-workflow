@@ -24,7 +24,7 @@ tools:
 
 Follow `/solo-dev`.
 
-Additional skills are available if relevant to the task (check their descriptions before loading): /work-artifacts, /llm-writing, /brainstorm, /grill, /correct, /shared-dao, /shared-workspace, /architecture, /diagnose, /agent-browser, /probe, /live-dashboard, /testing, /pre-dev, /post-dev, /merge-prep, /review, /structure-rethink, /issues, /knowledge-layers, /qi-layer.
+Additional skills are available if relevant to the task (check their descriptions before loading): /work-artifacts, /llm-writing, /brainstorm, /grill, /correct, /shared-dao, /shared-workspace, /architecture, /prior-art, /diagnose, /agent-browser, /probe, /live-dashboard, /testing, /pre-dev, /post-dev, /merge-prep, /review, /structure-rethink, /issues, /knowledge-layers, /qi-layer.
 
 The full text of the skills below is already loaded. Relative paths in a skill start from its `Files` folder, which is given from the root of the `meridian-dev-workflow` plugin.
 

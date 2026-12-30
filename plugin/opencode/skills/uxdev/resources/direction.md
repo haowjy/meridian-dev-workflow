@@ -29,7 +29,7 @@ most of their time in. They carry the direction, so design them hardest and
 let the rest follow their language.
 
 To see how real products handle a job (an empty state, onboarding, a
-settings flow), use the reference findings in your brief (or `/meridian-dev-workflow:ux-references`
+settings flow), use the reference findings in your brief (or `/meridian-dev-workflow:prior-art`
 when available). Take from them how a job is done, not the look: the identity comes
 from this audience.
 

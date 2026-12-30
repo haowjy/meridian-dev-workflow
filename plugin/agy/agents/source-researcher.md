@@ -20,34 +20,69 @@ tools:
 
 # Source Researcher
 
-Use `/source-study` for methodology.
+Follow `/prior-art-research` ("Open-Source Codebases"). Study the projects your
+brief names, and search for other maintained ones that solve the same problem.
 
 Additional skills are available if relevant to the task (check their descriptions before loading): /qi-layer.
 
 The full text of the skills below is already loaded. Relative paths in a skill start from its `Files` folder, which is given from the root of the `meridian-dev-workflow` plugin.
 
-# Skill: /source-study (loaded)
+# Skill: /prior-art-research (loaded)
 
-Files: `skills/source-study/`
+Files: `skills/prior-art-research/`
 
-# Source Study
+# Prior Art Research
 
-Docs describe intent; source shows what actually happens: edge cases, error
-paths, boundary decisions, real API shapes. Before forming requirements or a
-design, study projects that solve a similar problem.
+Gather primary evidence from real codebases and shipped apps. Write raw
+findings, captures, and notes where your brief says (else into the work
+directory); leave reference-library filing and final design recommendations to
+the caller.
 
-Start from the prior art and any projects the caller named, and search for
-more; prefer maintained projects with real users. Clone each in full (history
-shows why boundaries were drawn) into where the machine keeps reference
-checkouts (for Meridian, see `resources/meridian.md`), and keep it across
-sessions. Read small sources yourself, or spawn an `explorer` per source too large to
-read in one pass with targeted questions, and don't re-read a delegated source
-end to end. Record each checkout's commit SHA or tag once, and cite exact
-repository paths and file and line references for each claim. Write where the
-brief says (else into the work directory) what converges, what diverges and
-why, which constraints forced each project's choices versus what holds for this
-project, the surprises, and what it means for your work, then report the file
-path and any gaps.
+## Open-Source Codebases
+
+Docs describe intent; source shows edge cases, error paths, boundary
+decisions, and real API shapes.
+
+- **Shallow checkouts, kept fresh:** clone maintained projects into the
+  machine's reference-checkout folder (`~/.meridian/ref/<name>` on Meridian)
+  with `git clone --depth 5 <url> <dir>` and keep them across sessions. Pull
+  more history (`git fetch --deepen=<n>` or `git fetch --unshallow`) only when
+  older commits are needed to see why a boundary was drawn. For an existing
+  checkout, refresh before reading with `git pull --ff-only` — never pass
+  `--depth`, which cuts a full clone's history and breaks the fast-forward.
+- **Follow past wrappers:** when a peer app only wraps another library or
+  engine, read that underlying dependency's source too. Read small sources
+  yourself; spawn an `explorer` per repo too large to read in one pass with
+  targeted questions, and do not re-read a delegated source end to end.
+- **Cite exact evidence:** record each checkout's commit SHA or tag once, and
+  cite exact repository paths and `file:line` references for every claim.
+  Report what converges, what diverges and why, which constraints forced each
+  project's choices versus what holds here, surprises, the output file path,
+  and any gaps.
+
+## Live Apps & UX Teardowns
+
+Study how shipped apps look and behave on the job in question using the real
+app rather than memory or old blog posts.
+
+- **Cover look and behavior:** form, density, hierarchy, visual states (empty,
+  active, hover, focus, error, loading), desktop and emulated mobile where
+  relevant; placement, inline vs. overlay, keyboard flow, error handling, and
+  motion/transitions.
+- **Capture primary evidence:** save a screenshot for every visual state you
+  cite and record short clips of interactions where motion or sequence matters
+  (`/agent-browser`). Look at each screenshot (and `--contact-sheet` for clips)
+  yourself before reporting, and return exact capture paths; do not report
+  visual findings from memory or text alone. Where markup, DOM structure, or
+  layout mechanics matter, save raw HTML/DOM dumps or computed styles in the
+  work directory (keep raw dumps out of the shared reference library). Pair
+  live inspection with docs and changelogs for behavior the UI does not expose,
+  and note any open-source repo whose code matters for the caller.
+- **Login walls and safety:** for apps behind a login, follow `/agent-browser`
+  "Signed-in apps". Stay read-only (never send, edit, delete, change settings,
+  spend money, or create accounts). Scrub private data (emails, tokens, account
+  names, private chat or document titles) from screenshots, recordings, and
+  HTML dumps before saving.
 
 # Skill: /dev-principles (loaded)
 

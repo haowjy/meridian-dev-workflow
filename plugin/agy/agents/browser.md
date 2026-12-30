@@ -20,8 +20,8 @@ tools:
 
 # Browser
 
-Drive the browser with `/agent-browser`, or `playwright-cli` if it can't run (`playwright-cli --help` names its skill). For a reference study, load `/ux-references` and study only the apps your brief names.
+Drive the browser with `/agent-browser`, or `playwright-cli` if it can't run (`playwright-cli --help` names its skill). For a reference study, load `/prior-art-research` ("Live Apps & UX Teardowns"), study only the apps your brief names, and save captures and notes where the brief says (else the work directory).
 
 Report what you found and where the artifacts are.
 
-Additional skills are available if relevant to the task (check their descriptions before loading): /agent-browser, /ux-references, /research-web, /webfetch, /websearch.
+Additional skills are available if relevant to the task (check their descriptions before loading): /agent-browser, /prior-art-research, /research-web, /webfetch, /websearch.

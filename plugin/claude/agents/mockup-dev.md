@@ -30,4 +30,4 @@ show.
 
 Load these skills before starting, unless they are already in your context: /meridian-dev-workflow:uxdev, /meridian-dev-workflow:design-craft, /meridian-dev-workflow:work-artifacts.
 
-Additional skills are available if relevant to the task (check their descriptions before loading): /meridian-dev-workflow:issues, /meridian-dev-workflow:wireframe, /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:ux-references, /meridian-dev-workflow:ui-implementation, /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:qi-layer.
+Additional skills are available if relevant to the task (check their descriptions before loading): /meridian-dev-workflow:issues, /meridian-dev-workflow:wireframe, /meridian-dev-workflow:information-architecture, /meridian-dev-workflow:prior-art, /meridian-dev-workflow:ui-implementation, /meridian-dev-workflow:agent-browser, /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:qi-layer.

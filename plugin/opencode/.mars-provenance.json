@@ -8,7 +8,7 @@
       "commit": "716192394a97293e95b85693822778ea29eefcd5"
     },
     "meridian-dev-workflow": {
-      "version": "0.39.1",
+      "version": "0.40.0",
       "repository": "https://github.com/haowjy/meridian-dev-workflow"
     },
     "openui-dashboard": {
@@ -74,6 +74,8 @@
     "skills/merge-prep": "meridian-dev-workflow",
     "skills/post-dev": "meridian-dev-workflow",
     "skills/pre-dev": "meridian-dev-workflow",
+    "skills/prior-art": "meridian-dev-workflow",
+    "skills/prior-art-research": "meridian-dev-workflow",
     "skills/probe": "meridian-dev-workflow",
     "skills/prober": "meridian-dev-workflow",
     "skills/product-demo": "meridian-dev-workflow",
@@ -90,7 +92,6 @@
     "skills/shared-dao": "meridian-base",
     "skills/shared-workspace": "meridian-base",
     "skills/solo-dev": "meridian-dev-workflow",
-    "skills/source-study": "meridian-dev-workflow",
     "skills/structure-rethink": "meridian-dev-workflow",
     "skills/swarm": "meridian-base",
     "skills/tech-docs": "meridian-dev-workflow",
@@ -99,7 +100,6 @@
     "skills/testing": "meridian-dev-workflow",
     "skills/ui-implementation": "meridian-dev-workflow",
     "skills/ux-lead": "meridian-dev-workflow",
-    "skills/ux-references": "meridian-dev-workflow",
     "skills/uxdev": "meridian-dev-workflow",
     "skills/web-researcher": "meridian-base",
     "skills/webfetch": "meridian-base",

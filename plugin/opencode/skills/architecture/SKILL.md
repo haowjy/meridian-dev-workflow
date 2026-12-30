@@ -29,7 +29,7 @@ copy of a concept drifts from the first. Before proposing one the project
 doesn't have yet, find out how others built it, and study each reference
 the human names the same way: how it actually works, from its source, its
 docs and its builders' own write-ups, not from what you remember of it
-(`/meridian-dev-workflow:source-study`, or a researcher). Separate each reference's constraints from
+(`/meridian-dev-workflow:prior-art`, or a researcher). Separate each reference's constraints from
 yours, and take only what holds under your own facts (`/meridian-dev-workflow:first-principles`).
 Record in the design what you read and what you take from it.
 

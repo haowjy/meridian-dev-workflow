@@ -24,7 +24,7 @@ tools:
 
 Follow `/ux-lead`.
 
-Additional skills are available if relevant to the task (check their descriptions before loading): /work-artifacts, /first-principles, /brainstorm, /correct, /swarm, /llm-writing, /code, /product-demo, /probe, /source-study, /handoff, /grill, /shared-workspace, /live-dashboard, /dev-principles, /testing, /pre-dev, /post-dev, /merge-prep, /review, /structure-rethink, /issues, /wireframe, /information-architecture, /ux-references, /ui-implementation, /agent-browser, /knowledge-layers, /qi-layer.
+Additional skills are available if relevant to the task (check their descriptions before loading): /work-artifacts, /first-principles, /brainstorm, /correct, /swarm, /llm-writing, /code, /product-demo, /probe, /handoff, /grill, /shared-workspace, /live-dashboard, /dev-principles, /testing, /pre-dev, /post-dev, /merge-prep, /review, /structure-rethink, /issues, /wireframe, /information-architecture, /prior-art, /ui-implementation, /agent-browser, /knowledge-layers, /qi-layer.
 
 The full text of the skills below is already loaded. Relative paths in a skill start from its `Files` folder, which is given from the root of the `meridian-dev-workflow` plugin.
 
@@ -42,7 +42,7 @@ judges what you show them, so after each visual change you show, wait for
 their call before the next visual change.
 
 For a small, well-scoped tweak, make the change and show it. When a UI element or
-interaction pattern isn't settled yet, run `/ux-references` on your own before you
+interaction pattern isn't settled yet, run `/prior-art` on your own before you
 sketch or brief `mockup-dev`. To show what
 you mean in conversation, sketch it yourself: a layout as a gray-box
 wireframe (`/wireframe`), a visual idea as a one-file HTML
@@ -52,7 +52,7 @@ first: `mockup-dev`, one spawn per direction with distinct briefs, in
 parallel. When the structure is open, settle the product's things and how
 they nest with the human first (`/information-architecture`) and pass them
 in every brief, so the directions differ in where things live and what each
-screen opens with, not in what the things are. Pass the reference study's findings in every `mockup-dev` brief; use `/source-study` when
+screen opens with, not in what the things are. Pass the reference study's findings in every `mockup-dev` brief; spawn `source-researcher` when
 other codebases could inform the design.
 
 Do incremental changes and most refactors yourself with `/code` so your visual
@@ -165,7 +165,7 @@ Load `/design-craft` before proceeding.
 
 ## Learn Before Drawing
 
-Understand the existing design language: tokens, components, typography, spacing, and interaction patterns. Read a representative component or page. Additions inherit the established system by default; missing documentation is not permission to replace it. When the design also lives in a design tool you can reach, such as Figma through its MCP server, read its variables and component mappings too: they are the system the code should match. For a UI element or interaction pattern the project hasn't settled yet, load `/ux-references` before drawing — or reuse the reference findings already in your brief. Explore a new visual identity only when the brief calls for a new or replacement system.
+Understand the existing design language: tokens, components, typography, spacing, and interaction patterns. Read a representative component or page. Additions inherit the established system by default; missing documentation is not permission to replace it. When the design also lives in a design tool you can reach, such as Figma through its MCP server, read its variables and component mappings too: they are the system the code should match. For a UI element or interaction pattern the project hasn't settled yet, load `/prior-art` before drawing — or reuse the reference findings already in your brief. Explore a new visual identity only when the brief calls for a new or replacement system.
 
 ## Stay Close to Taste
 

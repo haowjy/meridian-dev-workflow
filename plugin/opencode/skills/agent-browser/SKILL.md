@@ -34,6 +34,26 @@ Refs (`@e1`, `@e2`, …) are reassigned on every snapshot and go **stale the
 moment the page changes**: after navigation, submits, dynamic re-renders.
 Always re-snapshot before the next ref interaction.
 
+## Signed-in apps
+
+Use `--profile <path>` when machine or project instructions name a shared
+browser profile for signed-in apps.
+
+**On someone else's app, only the human signs in.** At its login wall or bot
+check, stop: don't enter credentials, create an account, or try to get past the
+check. (In the app you're building or testing, sign in with its test account.)
+Give the human the exact headed command to sign in:
+
+```bash
+agent-browser --profile <path> --headed open <url>   # omit --profile if none is configured
+```
+
+Only one browser can hold a profile at a time. Close your session before you
+send the command, and ask the human to quit that window once they're signed in.
+In an interactive session, send that command right away while continuing other
+work; in a non-interactive spawn, mark the app unverified live, fall back to
+docs or write-ups where useful, and include that command in your report.
+
 ## Commands you reach for
 
 ```bash

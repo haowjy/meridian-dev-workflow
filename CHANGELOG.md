@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.40.0] - 2026-12-30
+
 ### Added
 
 - upfront signed-in app handoff guidance in `/agent-browser` (closing the browser session before giving the human the headed sign-in command, while keeping own-app test logins allowed). ([#22](https://github.com/haowjy/meridian-dev-workflow/pull/22))
