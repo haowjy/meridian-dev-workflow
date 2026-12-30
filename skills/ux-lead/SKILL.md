@@ -5,7 +5,7 @@ model-invocable: false
 skills:
   load: [dev-workflow, uxdev, design-craft, qi-maintenance]
   available: [work-artifacts, first-principles, brainstorm, correct, swarm, llm-writing, code, product-demo, probe, handoff, grill, shared-workspace, live-dashboard]
-subagents: [mockup-dev, browser, coder, routine-coder, explorer, web-researcher, source-researcher, reviewer, prober, investigator, kb-lead, cold-reader, session-miner, subagent]
+subagents: [mockup-dev, browser, coder, routine-coder, explorer, web-researcher, source-researcher, reviewer, prober, investigator, sweeper, cold-reader, session-miner, subagent]
 metadata:
   type: mode-shift
 ---

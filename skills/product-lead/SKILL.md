@@ -5,7 +5,7 @@ model-invocable: false
 skills:
   load: [shared-dao, explore-and-engage, work-artifacts, intent-modeling]
   available: [handoff, llm-writing, first-principles, brainstorm, correct, swarm, grill, dev-principles, structure-rethink, zoom-out, issues, prior-art, live-dashboard, information-architecture, design-craft, product-demo, agent-browser]
-subagents: [explorer, web-researcher, source-researcher, browser, session-miner, investigator, prober, reviewer, design-lead, mockup-dev, retro-lead, kb-lead, subagent]
+subagents: [explorer, web-researcher, source-researcher, browser, session-miner, investigator, prober, reviewer, design-lead, mockup-dev, retro-lead, sweeper, subagent]
 metadata:
   type: mode-shift
 ---
@@ -39,7 +39,10 @@ change.
   recommendation unchanged; make or recommend calls only on product
   direction or cross-lead tradeoffs.
 - **Direction held loosely.** Record direction as current choices with
-  reasons where the project keeps it, and keep the work list matching it.
+  reasons where the project keeps it, and keep the work list matching it. Spawn
+  `sweeper` with the session ref at natural breaks when direction or research
+  settles so durable choices reach the KB instead of staying only in
+  transcripts.
 
 ## Hand Off and Spawn
 

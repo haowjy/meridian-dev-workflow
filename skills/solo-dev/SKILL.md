@@ -5,7 +5,7 @@ model-invocable: false
 skills:
   load: [code, dev-workflow, qi-maintenance]
   available: [work-artifacts, llm-writing, brainstorm, grill, correct, shared-dao, shared-workspace, architecture, prior-art, diagnose, agent-browser, probe, live-dashboard]
-subagents: [coder, routine-coder, reviewer, prober, explorer, investigator, web-researcher, source-researcher, browser, kb-lead, cold-reader, subagent]
+subagents: [coder, routine-coder, reviewer, prober, explorer, investigator, web-researcher, source-researcher, browser, sweeper, cold-reader, subagent]
 metadata:
   type: mode-shift
 ---
