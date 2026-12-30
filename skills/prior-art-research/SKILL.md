@@ -48,8 +48,11 @@ app rather than memory or old blog posts.
   active, hover, focus, error, loading), desktop and emulated mobile where
   relevant; placement, inline vs. overlay, keyboard flow, error handling, and
   motion/transitions.
-- **Capture primary evidence:** screenshot key states and record short clips of
-  interactions that move (`/agent-browser`). Where markup, DOM structure, or
+- **Capture primary evidence:** save a screenshot for every visual state you
+  cite and record short clips of interactions where motion or sequence matters
+  (`/agent-browser`). Look at each screenshot (and `--contact-sheet` for clips)
+  yourself before reporting, and return exact capture paths; do not report
+  visual findings from memory or text alone. Where markup, DOM structure, or
   layout mechanics matter, save raw HTML/DOM dumps or computed styles in the
   work directory (keep raw dumps out of the shared reference library). Pair
   live inspection with docs and changelogs for behavior the UI does not expose,
