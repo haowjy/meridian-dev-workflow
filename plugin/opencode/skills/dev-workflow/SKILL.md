@@ -75,7 +75,7 @@ being merged in, and tell the agent what matters from each side and where they c
 
 ## Knowledge Capture
 
-`/meridian-dev-workflow:post-dev` captures knowledge once the review fixes land. Spawn `kb-lead`
+`/meridian-dev-workflow:post-dev` captures knowledge once the review fixes land. Spawn `sweeper`
 earlier when a choice is made and the work will pause across sessions.
 
 ## Commit Discipline

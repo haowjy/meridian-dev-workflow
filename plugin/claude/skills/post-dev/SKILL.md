@@ -28,9 +28,9 @@ Run this when implementation is done, before the PR is ready for review.
 - **Deferred work** from the conversation, the touched files and the review
   findings is recorded per `/meridian-dev-workflow:issues`, and every `TODO` comment added or
   touched has an entry.
-- **Knowledge.** `kb-lead` is spawned after the review fixes land, briefed
+- **Knowledge.** `sweeper` is spawned after the review fixes land, briefed
   as its description asks. If the PR changes after it opens, brief
-  `kb-lead` again on what changed. Colocated
+  `sweeper` again on what changed. Colocated
   `AGENTS.md` and `.context/` updates pass `/meridian-dev-workflow:qi-maintenance`'s gap test and
   are on the branch.
 - **Cleanup.** No dead code, debug artifacts or stale files. Tests are

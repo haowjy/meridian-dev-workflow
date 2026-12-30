@@ -46,5 +46,5 @@ unmerged commits.
 
 After the merge, check that CI passed on the target branch. Once every agent
 you started for the work item has finished, check the work directory for
-research completed since the last capture. Brief `kb-lead` on any new findings
+research completed since the last capture. Brief `sweeper` on any new findings
 and wait for capture before closing the item.

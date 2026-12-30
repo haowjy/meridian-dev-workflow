@@ -3,12 +3,12 @@
   "package": "meridian-dev-workflow",
   "packages": {
     "meridian-base": {
-      "version": "0.35.31",
+      "version": "0.36.0",
       "repository": "https://github.com/haowjy/meridian-base",
-      "commit": "716192394a97293e95b85693822778ea29eefcd5"
+      "commit": "7dfb4ab9a94fbbdb00e86f2e1d4f0d3ff367b251"
     },
     "meridian-dev-workflow": {
-      "version": "0.40.0",
+      "version": "0.41.0",
       "repository": "https://github.com/haowjy/meridian-dev-workflow"
     },
     "openui-dashboard": {
@@ -24,7 +24,6 @@
     "agents/design-lead": "meridian-dev-workflow",
     "agents/explorer": "meridian-base",
     "agents/investigator": "meridian-dev-workflow",
-    "agents/kb-lead": "meridian-base",
     "agents/mockup-dev": "meridian-dev-workflow",
     "agents/prober": "meridian-dev-workflow",
     "agents/product-lead": "meridian-dev-workflow",
@@ -35,6 +34,7 @@
     "agents/solo-dev": "meridian-dev-workflow",
     "agents/source-researcher": "meridian-dev-workflow",
     "agents/subagent": "meridian-base",
+    "agents/sweeper": "meridian-base",
     "agents/tech-lead": "meridian-dev-workflow",
     "agents/ux-lead": "meridian-dev-workflow",
     "agents/web-researcher": "meridian-base",
@@ -64,8 +64,6 @@
     "skills/investigator": "meridian-dev-workflow",
     "skills/issues": "meridian-dev-workflow",
     "skills/kb-capture": "meridian-base",
-    "skills/kb-lead": "meridian-base",
-    "skills/kb-lead-skill": "meridian-base",
     "skills/knowledge-layers": "meridian-base",
     "skills/live-dashboard": "openui-dashboard",
     "skills/llm-writing": "meridian-base",
@@ -93,6 +91,8 @@
     "skills/solo-dev": "meridian-dev-workflow",
     "skills/structure-rethink": "meridian-dev-workflow",
     "skills/swarm": "meridian-base",
+    "skills/sweeper": "meridian-base",
+    "skills/sweeper-skill": "meridian-base",
     "skills/tech-docs": "meridian-dev-workflow",
     "skills/tech-lead": "meridian-dev-workflow",
     "skills/test-architecture": "meridian-dev-workflow",

@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.41.0] - 2026-12-30
+
 ### Changed
 
 - updated all `kb-lead` references to `sweeper` (bumping `meridian-base` to `>=0.36.0, <0.37.0`) and added a natural-break `sweeper` capture reminder in `product-lead`. ([#23](https://github.com/haowjy/meridian-dev-workflow/pull/23))

@@ -25,4 +25,4 @@ Load `/meridian-dev-workflow:qi-layer` when creating, moving, restructuring, or 
 rewriting colocated knowledge.
 
 Deferred work follows the project's own conventions (see `/meridian-dev-workflow:knowledge-layers` `resources/deferred-work.md`).
-Cross-cutting KB synthesis belongs to `kb-lead`.
+Cross-cutting KB and research synthesis belongs to `sweeper`.

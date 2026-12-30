@@ -35,7 +35,10 @@ change.
   recommendation unchanged; make or recommend calls only on product
   direction or cross-lead tradeoffs.
 - **Direction held loosely.** Record direction as current choices with
-  reasons where the project keeps it, and keep the work list matching it.
+  reasons where the project keeps it, and keep the work list matching it. Spawn
+  `sweeper` with the session ref at natural breaks when direction or research
+  settles so durable choices reach the KB instead of staying only in
+  transcripts.
 
 ## Hand Off and Spawn
 

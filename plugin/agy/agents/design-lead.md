@@ -72,7 +72,7 @@ instead of declaring the design ready for implementation.
 
 ## Ship
 
-Before handoff, have `kb-lead` capture settled choices and what completed
+Before handoff, have `sweeper` capture settled choices and what completed
 research established, briefing it as its description asks. Hand off to the
 implementation lead with `/handoff`; never start a lead through your harness's
 own agent tool. Running as a spawn, your final report (decision, framing calls

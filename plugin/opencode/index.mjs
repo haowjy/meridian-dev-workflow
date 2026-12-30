@@ -141,16 +141,6 @@ const DATA = {
       "description": "Use when capturing what holds now into the KB, and leaving its work item current."
     },
     {
-      "directory": "kb-lead",
-      "name": "kb-lead",
-      "description": "Capture settled choices into the project KB or sweep/restructure a docs tree: briefs and spawns `kb-lead` by default, hands off an interactive `kb-lead` session via `/handoff` when requested, or runs `/kb-lead-skill` inline where subagents aren't available.\n"
-    },
-    {
-      "directory": "kb-lead-skill",
-      "name": "kb-lead-skill",
-      "description": "Worker method for the `kb-lead` agent, or for `/kb-lead` where subagents aren't available: organizes secondary docs for empty-context agent retrieval using `/kb-capture`, `/qi-maintenance`, and `/llm-writing`.\n"
-    },
-    {
       "directory": "knowledge-layers",
       "name": "knowledge-layers",
       "description": "Use when deciding where knowledge goes or reading/writing durable docs: AGENTS.md and .context/ beside what they describe, the KB, and work directories."
@@ -284,6 +274,16 @@ const DATA = {
       "directory": "swarm",
       "name": "swarm",
       "description": "Fan out N parallel workers, drain them, and return one report. Use for /swarm, 'swarm this', or parallel coverage, races, gauntlets, and exploration too wide for a few ad-hoc spawns."
+    },
+    {
+      "directory": "sweeper",
+      "name": "sweeper",
+      "description": "Organize project memory after work finishes or settles choices or research: briefs and spawns `sweeper` by default, hands off an interactive `sweeper` session via `/handoff` when requested, or runs `/sweeper-skill` inline where subagents aren't available.\n"
+    },
+    {
+      "directory": "sweeper-skill",
+      "name": "sweeper-skill",
+      "description": "Worker method for the `sweeper` agent, or for `/sweeper` where subagents aren't available: organizes project memory (KB, research notes and primary sources, colocated docs, and work directories) for empty-context agent retrieval using `/kb-capture`, `/qi-maintenance`, and `/llm-writing`.\n"
     },
     {
       "directory": "tech-docs",
@@ -737,65 +737,6 @@ const DATA = {
         {
           "action": "skill",
           "resource": "init",
-          "effect": "deny"
-        },
-        {
-          "action": "execute",
-          "resource": "*",
-          "effect": "deny"
-        }
-      ]
-    },
-    {
-      "id": "meridian-dev-workflow:kb-lead",
-      "name": "kb-lead",
-      "description": "Spawn as a secretary for the main agent: records current choices and what finished work established in the project's secondary docs (its knowledge base, the work item's notes) and keeps them organized; or pass it a docs tree to sweep for stale content or restructure. Pass the work and session refs, what changed, and the trees to update. Returns what it changed, what its cold read flagged, contradictions and gaps.",
-      "mode": "primary",
-      "system": "\n# KB Lead\n\nFollow `/meridian-dev-workflow:kb-lead-skill`. Commit each version-controlled tree you touched and\nleave pushing to your caller or the user.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:kb-lead-skill, /meridian-dev-workflow:kb-capture, /meridian-dev-workflow:qi-maintenance, /meridian-dev-workflow:llm-writing.\n\nAdditional skills are available if relevant to the task (check their descriptions before loading): /meridian-dev-workflow:knowledge-layers, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:shared-dao, /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:shared-workspace, /meridian-dev-workflow:md-validation.\n",
-      "permissions": [
-        {
-          "action": "shell",
-          "resource": "git revert *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git checkout *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git switch *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git stash *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git restore *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git reset --hard *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "git clean *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "killall *",
-          "effect": "deny"
-        },
-        {
-          "action": "shell",
-          "resource": "pkill -f *",
           "effect": "deny"
         },
         {
@@ -1433,6 +1374,75 @@ const DATA = {
       "mode": "subagent",
       "system": "",
       "permissions": [
+        {
+          "action": "shell",
+          "resource": "killall *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "pkill -f *",
+          "effect": "deny"
+        },
+        {
+          "action": "execute",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    },
+    {
+      "id": "meridian-dev-workflow:sweeper",
+      "name": "sweeper",
+      "description": "Spawn once a piece of work finishes, or at a natural break after choices or research settle: owns the artifacts around the primary output, mining work and session history to organize durable notes (KB, research and primary sources, colocated docs) and prune stale pages and work-directory clutter. Or pass it a docs tree to sweep or restructure. Pass the work and session refs, what changed, and the trees to update. Returns what it changed, what its cold read flagged, contradictions and gaps.",
+      "mode": "primary",
+      "system": "\n# Sweeper\n\nFollow `/meridian-dev-workflow:sweeper-skill`. Commit each version-controlled tree you touched and\nleave pushing to your caller or the user.\n\nLoad these skills before starting, unless they are already in your context: /meridian-dev-workflow:sweeper-skill, /meridian-dev-workflow:kb-capture, /meridian-dev-workflow:qi-maintenance, /meridian-dev-workflow:llm-writing.\n\nAdditional skills are available if relevant to the task (check their descriptions before loading): /meridian-dev-workflow:knowledge-layers, /meridian-dev-workflow:work-artifacts, /meridian-dev-workflow:qi-layer, /meridian-dev-workflow:shared-dao, /meridian-dev-workflow:intent-modeling, /meridian-dev-workflow:shared-workspace, /meridian-dev-workflow:md-validation.\n",
+      "permissions": [
+        {
+          "action": "shell",
+          "resource": "git revert *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git checkout *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git switch *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git stash *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git restore *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git reset --hard *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git clean *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git worktree remove *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "wt remove *",
+          "effect": "deny"
+        },
         {
           "action": "shell",
           "resource": "killall *",
