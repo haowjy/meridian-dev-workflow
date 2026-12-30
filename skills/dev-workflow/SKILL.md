@@ -21,6 +21,10 @@ Where a named agent isn't available, do its job yourself in a separate pass:
 Account for the earlier work on the subject first (`/explore-and-engage`),
 then write the plan into the work directory.
 
+When the user brings several problems, list them in the work directory and
+find which share a cause before fixing any or briefing a coder; split the work
+by cause. Small visual tweaks don't need this.
+
 Settle the structure in the plan before any code: where the change lands,
 what it adds or moves, and the refactors in the existing code that would
 shrink it. Put those refactors first: found now, a simpler structure is a
@@ -67,7 +71,8 @@ code or the test.
 
 Once the whole feature is built, go back over the branch before its
 review: reread what the human said and observed while it was built and
-group the fixes that share a cause. When fixes piled up on one area or the
+group the fixes, and the small bugs you noted along the way, that share a
+cause. When fixes piled up on one area or the
 same kind of mistake came back, run `/structure-rethink` on that area. Quick
 fixes made while iterating are material for this pass, not the final shape.
 Then run its review per `resources/reviewers.md`, and prepare `/post-dev` while it runs.
