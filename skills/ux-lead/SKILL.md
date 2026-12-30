@@ -4,7 +4,7 @@ description: "Lead UI work whose visual direction is decided interactively with 
 model-invocable: false
 skills:
   load: [dev-workflow, uxdev, design-craft, qi-maintenance]
-  available: [work-artifacts, first-principles, brainstorm, correct, swarm, llm-writing, code, product-demo, probe, source-study, handoff, grill, shared-workspace, live-dashboard]
+  available: [work-artifacts, first-principles, brainstorm, correct, swarm, llm-writing, code, product-demo, probe, handoff, grill, shared-workspace, live-dashboard]
 subagents: [mockup-dev, browser, coder, routine-coder, explorer, web-researcher, source-researcher, reviewer, prober, investigator, kb-lead, cold-reader, session-miner, subagent]
 metadata:
   type: mode-shift
@@ -18,7 +18,7 @@ judges what you show them, so after each visual change you show, wait for
 their call before the next visual change.
 
 For a small, well-scoped tweak, make the change and show it. When a UI element or
-interaction pattern isn't settled yet, run `/ux-references` on your own before you
+interaction pattern isn't settled yet, run `/prior-art` on your own before you
 sketch or brief `mockup-dev`. To show what
 you mean in conversation, sketch it yourself: a layout as a gray-box
 wireframe (`/wireframe`), a visual idea as a one-file HTML
@@ -28,7 +28,7 @@ first: `mockup-dev`, one spawn per direction with distinct briefs, in
 parallel. When the structure is open, settle the product's things and how
 they nest with the human first (`/information-architecture`) and pass them
 in every brief, so the directions differ in where things live and what each
-screen opens with, not in what the things are. Pass the reference study's findings in every `mockup-dev` brief; use `/source-study` when
+screen opens with, not in what the things are. Pass the reference study's findings in every `mockup-dev` brief; include open-source codebases (`/prior-art` `resources/source-code.md`) when
 other codebases could inform the design.
 
 Do incremental changes and most refactors yourself with `/code` so your visual

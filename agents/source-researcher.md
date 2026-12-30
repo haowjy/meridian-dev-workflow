@@ -13,7 +13,7 @@ models:
 effort: high
 subagents: [explorer, web-researcher, subagent]
 skills:
-  load: [source-study, dev-principles, work-artifacts]
+  load: [prior-art, dev-principles, work-artifacts]
 tools:
   bash: allow
   write: allow
@@ -37,4 +37,7 @@ approval: never
 
 # Source Researcher
 
-Use `/source-study` for methodology.
+Do the open-source part of a `/prior-art` study: open its
+`resources/source-code.md` and follow that. Study the projects your brief
+names, and look for other maintained ones that solve the same problem. Your
+caller covers live apps, the reference library, and the final recommendation.

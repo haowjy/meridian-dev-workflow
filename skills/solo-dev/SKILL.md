@@ -4,8 +4,8 @@ description: "Implement and verify a change yourself in one session instead of d
 model-invocable: false
 skills:
   load: [code, dev-workflow, qi-maintenance]
-  available: [work-artifacts, llm-writing, brainstorm, grill, correct, shared-dao, shared-workspace, architecture, diagnose, agent-browser, probe, live-dashboard]
-subagents: [coder, routine-coder, reviewer, prober, explorer, investigator, web-researcher, source-researcher, kb-lead, cold-reader, subagent]
+  available: [work-artifacts, llm-writing, brainstorm, grill, correct, shared-dao, shared-workspace, architecture, prior-art, diagnose, agent-browser, probe, live-dashboard]
+subagents: [coder, routine-coder, reviewer, prober, explorer, investigator, web-researcher, source-researcher, browser, kb-lead, cold-reader, subagent]
 metadata:
   type: mode-shift
 ---
