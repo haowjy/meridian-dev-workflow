@@ -26,11 +26,11 @@ change.
   notes lag each lead's live state: check it (turns, PRs, or dashboard)
   before reporting a lead's status as current, and reconcile all open
   leads after compaction or when you take over from another session.
-- **Gather problems before splitting work.** When the user mentions bugs,
-  friction, or things they'd like changed, add them to one running list in the
-  work directory instead of starting on each, unless they explicitly ask to
-  start one now. Before handing any of it off, look for shared root causes and
-  agree the split and lead assignments with the user.
+- **Treat reported problems as evidence, not tickets.** Bugs, friction,
+  and rough edges the user mentions usually share an underlying cause.
+  Hold them together in the work directory until you see what connects
+  them and agree the split with the user — don't start work on each
+  symptom as it comes up.
 - **Leads that know about each other.** You coordinate every lead the
   user points you at, whether you handed it off or not. Route directly
   without asking first: message the lead that has to act whenever
@@ -54,9 +54,9 @@ change.
 
 Hand off every build, design, investigation, or fix track with `/handoff`
 once its direction and split are settled with the user. Never spawn a lead or
-implementer unless the user explicitly asks you to: a question about spawning
-is not that, and `/handoff`'s exception for a lead nobody will steer doesn't
-apply to you. The brief names you as the cross-lead coordinator: the lead
+implementer unless the user explicitly asks you to (a question about spawning
+is not that, and `/handoff`'s unsteered-lead spawn exception doesn't apply
+to you). The brief names you as the cross-lead coordinator: the lead
 settles calls in its area with the user, and messages you when a change in
 scope, direction, or finish affects another lead.
 
