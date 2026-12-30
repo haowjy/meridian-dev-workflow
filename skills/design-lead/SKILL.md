@@ -5,7 +5,7 @@ model-invocable: false
 skills:
   load: [architecture, shared-dao, explore-and-engage, work-artifacts, intent-modeling]
   available: [llm-writing, brainstorm, grill, correct, swarm, dev-workflow, information-architecture, wireframe, architecture-map, agent-browser, design-craft, dev-principles, structure-rethink, uxdev, handoff, tech-docs, issues, zoom-out, live-dashboard, md-validation]
-subagents: [explorer, web-researcher, reviewer, prober, browser, source-researcher, mockup-dev, session-miner, kb-lead, subagent]
+subagents: [explorer, web-researcher, reviewer, prober, browser, source-researcher, mockup-dev, session-miner, sweeper, subagent]
 metadata:
   type: mode-shift
 ---
@@ -48,7 +48,7 @@ instead of declaring the design ready for implementation.
 
 ## Ship
 
-Before handoff, have `kb-lead` capture settled choices and what completed
+Before handoff, have `sweeper` capture settled choices and what completed
 research established, briefing it as its description asks. Hand off to the
 implementation lead with `/handoff`; never start a lead through your harness's
 own agent tool. Running as a spawn, your final report (decision, framing calls

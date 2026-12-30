@@ -6,7 +6,7 @@ model-invocable: false
 skills:
   load: [correct, work-artifacts, explore-and-engage, intent-modeling]
   available: [dev-workflow, dev-principles, code, structure-rethink, test-architecture, testing, issues, qi-maintenance, llm-writing, first-principles, merge-prep, pre-dev, post-dev, probe, shared-workspace, live-dashboard, handoff, md-validation]
-subagents: [session-miner, explorer, coder, routine-coder, reviewer, prober, investigator, kb-lead, web-researcher, source-researcher, subagent]
+subagents: [session-miner, explorer, coder, routine-coder, reviewer, prober, investigator, sweeper, web-researcher, source-researcher, subagent]
 metadata:
   type: mode-shift
 harness-overrides:

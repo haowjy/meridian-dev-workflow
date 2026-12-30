@@ -6,7 +6,7 @@ that carry a change from first edit to merged PR.
 
 Built on [meridian-base](https://github.com/meridian-flow/meridian-base),
 which supplies the shared workers (`explorer`, `session-miner`, `subagent`,
-`kb-lead`, `cold-reader`) and the coordination skills. Both must be
+`sweeper`, `cold-reader`) and the coordination skills. Both must be
 installed.
 
 ## Install
@@ -88,7 +88,7 @@ Every implementation lead runs the same lifecycle; `/dev-workflow` owns it.
    system; the lead then runs `reviewer` and `prober` (`dev-workflow`
    `resources/reviewers.md`).
 4. **`/post-dev`** checks the PR body, changelog, review sign-off and
-   deferred work, and runs `kb-lead`.
+   deferred work, and runs `sweeper`.
 5. **Ship.** The lead pushes the branch and opens the PR, or marks its
    draft ready, with a `release:*` label. Merging to `main` waits for a human.
 
@@ -151,7 +151,7 @@ each entry.
 | `browser` | luna | Live websites: design references, scraping, screenshots |
 
 From meridian-base: `explorer` (codebase facts), `web-researcher` (external
-facts), `session-miner` (past decisions), `kb-lead` (knowledge capture and doc structure),
+facts), `session-miner` (past decisions), `sweeper` (knowledge capture and doc structure),
 `subagent` (general tasks).
 
 ## Skills
