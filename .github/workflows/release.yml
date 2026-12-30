@@ -1,0 +1,26 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: Version bump (auto uses release:minor / release:major labels, defaulting to patch)
+        type: choice
+        options: [auto, patch, minor, major]
+        default: auto
+
+permissions:
+  contents: write
+  pull-requests: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    uses: haowjy/meridian-base/.github/workflows/prompt-package-release.yml@main
+    with:
+      bump: ${{ inputs.bump || 'auto' }}
