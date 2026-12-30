@@ -47,7 +47,7 @@ shipped change, tracked in work items.
 session open: it tracks every lead you point it at, tells you what needs
 you, settles direction with you, and connects leads whose work overlaps. It
 hands work to interactive leads, which you launch as their own sessions so
-you can steer them, and spawns research, reviews and mockups. It does not
+you can steer them, and spawns research and knowledge capture. It does not
 build.
 
 **design-lead** settles technical framing and structure when they are open:

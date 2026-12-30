@@ -21,6 +21,10 @@ Where a named agent isn't available, do its job yourself in a separate pass:
 Account for the earlier work on the subject first (`/explore-and-engage`),
 then write the plan into the work directory.
 
+Several problems in one area usually point to one design flaw: find what
+in the underlying design produces all of them — and what else shares the
+same cause — before fixing symptoms one by one.
+
 Settle the structure in the plan before any code: where the change lands,
 what it adds or moves, and the refactors in the existing code that would
 shrink it. Put those refactors first: found now, a simpler structure is a
