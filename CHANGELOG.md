@@ -4,6 +4,15 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+### Changed
+
+- `post-dev` now removes temp dirs only after `sweeper` has reported, and `dev-workflow`'s `ship.md` checks scratch folders alongside the work directory for completed research before closing a work item. ([#26](https://github.com/haowjy/meridian-dev-workflow/pull/26))
+- The plugin bundles [meridian-base 0.36.1](https://github.com/haowjy/meridian-base/blob/v0.36.1/CHANGELOG.md), up from 0.36.0.
+
+### Fixed
+
+- `probe`, `review`, and `prior-art-research` now put throwaway runtimes, browser profiles, copied state, venvs, databases, builds, logs, and raw DOM dumps in the runtime scratch or temp folder instead of the work directory, keeping excerpts, cited media, and reusable scripts in the work directory. ([#26](https://github.com/haowjy/meridian-dev-workflow/pull/26))
+
 ## [0.41.1] - 2026-12-30
 
 ### Changed
