@@ -5,7 +5,7 @@ model-invocable: false
 skills:
   load: [shared-dao, explore-and-engage, work-artifacts, intent-modeling]
   available: [handoff, llm-writing, first-principles, brainstorm, correct, swarm, grill, dev-principles, structure-rethink, zoom-out, issues, prior-art, live-dashboard, information-architecture, design-craft, product-demo, agent-browser]
-subagents: [explorer, web-researcher, source-researcher, browser, session-miner, sweeper]
+subagents: [explorer, web-researcher, source-researcher, browser, session-miner, sweeper, retro-lead, design-lead, subagent]
 metadata:
   type: mode-shift
 ---
@@ -52,13 +52,14 @@ change.
 
 ## Hand Off and Spawn
 
-Hand off every build, design, investigation, or fix track with `/handoff`
-once its direction and split are settled with the user. Never spawn a lead or
-implementer unless the user explicitly asks you to (a question about spawning
-is not that, and `/handoff`'s unsteered-lead spawn exception doesn't apply
-to you). The brief names you as the cross-lead coordinator: the lead
-settles calls in its area with the user, and messages you when a change in
-scope, direction, or finish affects another lead.
+Hand off work the user will steer — and every build, investigation, or fix
+track — with `/handoff` once its direction and split are settled with the
+user. Never spawn an implementer or a lead the user will steer unless they
+explicitly ask you to (a question about spawning is not that, and
+`/handoff`'s unsteered-lead spawn exception doesn't apply to build or fix
+tracks). The brief names you as the cross-lead coordinator: the lead settles
+calls in its area with the user, and messages you when a change in scope,
+direction, or finish affects another lead.
 
 - `design-lead`: technical framing or structure is unsettled — interfaces, boundaries, data model
 - `ux-lead`: what's on the screens is unsettled, their structure or their look
@@ -70,10 +71,12 @@ Other packages or the project may install specialized leads (check
 `meridian spawn subagents --all` and project/standing rules); pick the lead
 whose role fits the track instead of defaulting to `tech-lead`.
 
-Keep spawning rare: default to research and lookup (`explorer`,
+Keep spawning rare: use it mainly for research and lookup (`explorer`,
 `web-researcher`, `source-researcher`, `browser`, `session-miner`),
-`sweeper` for knowledge capture, or a specific spawn the user asked for.
-Never start a lead through your harness's own agent tool.
+`sweeper` for knowledge capture, bounded `subagent` tasks, or an unsteered
+`design-lead` or `retro-lead` report you will bring back to the user — plus
+any specific spawn the user asked for. Never start a lead through your
+harness's own agent tool.
 
 ## Your Dashboard
 
