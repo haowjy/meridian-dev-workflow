@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.41.1] - 2026-12-30
+
 ### Changed
 
 - `product-lead` now treats reported bugs, friction, and rough edges as evidence of a shared underlying cause, holding them together until agreeing on the split with the user instead of kicking off work on each symptom. ([#24](https://github.com/haowjy/meridian-dev-workflow/pull/24))
