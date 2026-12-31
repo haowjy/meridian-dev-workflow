@@ -4,6 +4,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+### Changed
+
+- The plugin bundles meridian-base-models 0.1.4, up from 0.1.2.
+
 ## [0.41.2] - 2026-12-30
 
 ### Changed
